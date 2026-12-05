@@ -7,6 +7,18 @@ vì mọi dịch vụ hosting đều tìm đúng tên đó làm trang chủ.
 Bản này có bảy mục: Lộ trình, Chia động từ, Kho diễn đạt, Luyện Nghe,
 Luyện Nói, Đọc Báo và Phòng thực hành.
 
+LUYỆN NÓI THEO CẤP A1–C1 (bản mới)
+Mục Luyện Nói không chỉ còn phần đọc theo để tập phát âm. Chọn cấp từ A1
+đến C1, rồi luyện diễn đạt ý của mình qua các dạng bài: nhập vai theo tình
+huống, nói theo đề (có giờ chuẩn bị và hẹn giờ), hỏi - đáp như với giám
+khảo, mô tả số liệu, tóm tắt một bài rồi nêu ý kiến (có chế độ nghe, ẩn
+chữ như khi phiên dịch), khung câu theo chức năng giao tiếp và thi thử.
+Máy dò ý chính, thời lượng, từ nối và lặp từ; ngữ pháp và độ tự nhiên thì
+người học tự chấm theo bảng tiêu chí. Số liệu trong các biểu đồ và các bài
+đọc ngắn là nội dung tự soạn để luyện, không phải thống kê hay báo thật.
+Phần ghi âm cần micro và trình duyệt hỗ trợ nhận giọng nói (Chrome, Edge);
+nếu không có, bạn tự bấm giờ rồi gõ lại phần đã nói.
+
 CHIA ĐỘNG TỪ VÀ TỪ ĐIỂN (bản mới)
 Mục Chia động từ cho gõ bất kỳ động từ hay dạng chia nào (tuviéramos,
 vuelvo, dímelo...) và ra bảng đủ 18 thì, mệnh lệnh, dạng không ngôi, vos
