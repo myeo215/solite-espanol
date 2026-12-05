@@ -7,6 +7,14 @@ vì mọi dịch vụ hosting đều tìm đúng tên đó làm trang chủ.
 Bản này có bảy mục: Lộ trình, Chia động từ, Kho diễn đạt, Luyện Nghe,
 Luyện Nói, Đọc Báo và Phòng thực hành.
 
+CHIA ĐỘNG TỪ VÀ TỪ ĐIỂN (bản mới)
+Mục Chia động từ cho gõ bất kỳ động từ hay dạng chia nào (tuviéramos,
+vuelvo, dímelo...) và ra bảng đủ 18 thì, mệnh lệnh, dạng không ngôi, vos
+và động từ phản thân. Từ điển cài sẵn có khoảng 24.000 từ và 8.400 động
+từ, lấy từ Wiktionary (giấy phép CC BY-SA, nghĩa tiếng Anh). Các nút tra
+thêm trên Wiktionary, dịch máy sang tiếng Việt và mở RAE / WordReference /
+Linguee cần có mạng. RAE không có API công khai nên chỉ mở bằng liên kết.
+
 Mục Đọc Báo có thêm tab "Tin hôm nay" lấy tin thật từ báo Tây Ban Nha.
 Tab đó cần một Cloudflare Worker nhỏ, hướng dẫn nằm ở hai file gửi riêng
 là worker.js và HUONG-DAN-WORKER.txt. KHÔNG upload hai file đó lên GitHub
