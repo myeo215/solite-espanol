@@ -4,6 +4,9 @@ SOLITE ESPAÑOL — THƯ MỤC TRIỂN KHAI WEB
 Thư mục này đã sẵn sàng để đưa lên mạng. Đừng đổi tên file index.html,
 vì mọi dịch vụ hosting đều tìm đúng tên đó làm trang chủ.
 
+Bản này có bảy mục: Lộ trình, Chia động từ, Kho diễn đạt, Luyện Nghe,
+Luyện Nói, Đọc Báo và Phòng thực hành.
+
 Gồm có:
   index.html                 trang web, chứa toàn bộ ứng dụng và dữ liệu
   manifest.webmanifest       thông tin để cài lên màn hình chính điện thoại
@@ -33,8 +36,11 @@ CÁCH 2 — GITHUB PAGES (ổn định, miễn phí lâu dài)
 1. Đăng nhập GitHub, bấm New repository. Đặt tên  solite-espanol,
    chọn Public, bấm Create repository.
 2. Trong repo vừa tạo, bấm Add file > Upload files.
-3. Kéo TẤT CẢ các file trong thư mục này vào (index.html, sw.js,
-   manifest.webmanifest và các file icon), rồi bấm Commit changes.
+3. Mở thư mục đã giải nén, chọn TẤT CẢ các file BÊN TRONG nó
+   (index.html, sw.js, manifest.webmanifest và các file icon) rồi kéo
+   vào khung upload. Đừng kéo cả thư mục cha: index.html phải nằm ngay
+   ngoài cùng của repo, nếu không link sẽ báo lỗi 404.
+   Xong thì bấm Commit changes.
 4. Vào Settings > Pages. Mục Source chọn Deploy from a branch,
    branch chọn  main, thư mục chọn  / (root), bấm Save.
 5. Chờ một đến hai phút. Link sẽ là
@@ -58,5 +64,20 @@ Chỉ cần tải lại file index.html mới lên (Netlify thì thả lại th�
 GitHub thì upload đè). Service worker được đặt ở chế độ ưu tiên mạng cho
 trang chính, nên người dùng sẽ nhận bản mới ngay lần mở kế tiếp.
 
-Nếu bạn sửa cả sw.js, hãy đổi dòng  const VERSION = 'solite-v1';
-thành  'solite-v2'  để các máy cũ dọn sạch bộ nhớ đệm cũ.
+Nếu bạn sửa cả sw.js, hãy tăng số ở dòng  const VERSION = 'solite-v2';
+lên  'solite-v3'  để các máy cũ dọn sạch bộ nhớ đệm cũ.
+
+Nếu mở link mà vẫn thấy bản cũ: trên máy tính bấm Ctrl+Shift+R, trên
+điện thoại đóng hẳn tab rồi mở lại.
+
+
+MICRO Ở MỤC LUYỆN NÓI
+---------------------
+Nút ghi âm dùng chức năng nhận giọng nói của trình duyệt. Nó chỉ chạy khi
+trang mở qua địa chỉ https, nên khi web đã lên Netlify hoặc GitHub Pages
+là dùng được. Chrome và Edge hỗ trợ tốt nhất; Safari và Firefox có thể
+không có. Nếu mở thẳng file index.html trên máy (địa chỉ bắt đầu bằng
+file://) thì micro thường bị chặn — khi đó dùng "Chế độ tự kiểm" ngay
+trong mỗi câu: đọc to rồi gõ lại, máy vẫn chấm điểm như thường.
+
+Lần đầu bấm ghi âm, trình duyệt sẽ hỏi quyền dùng micro; phải bấm Cho phép.

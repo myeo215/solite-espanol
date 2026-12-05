@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Solite Español · Học tiếng Tây Ban Nha A1–C1</title>
-<meta name="description" content="Lộ trình A1–C1, bộ chia động từ, kho colocaciones – locuciones – refranes và phòng luyện biên – phiên dịch Tây Ban Nha – Việt. Học ngay trên trình duyệt, dùng được cả khi không có mạng.">
+<meta name="description" content="Lộ trình A1–C1, chia động từ, kho diễn đạt, 10 bài luyện nghe, 40 câu luyện nói, 8 bài đọc báo song ngữ và phòng luyện biên – phiên dịch Tây Ban Nha – Việt. Dùng được cả khi không có mạng.">
 <meta name="theme-color" content="#C65D3B">
 <meta name="color-scheme" content="light">
 <link rel="manifest" href="manifest.webmanifest">
@@ -16,7 +16,7 @@
 <meta name="apple-mobile-web-app-title" content="Solite">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Solite Español · Học tiếng Tây Ban Nha A1–C1">
-<meta property="og:description" content="90 bài học A1–C1, 175 động từ, 240 mục diễn đạt và 70 bài luyện biên – phiên dịch.">
+<meta property="og:description" content="90 bài học A1–C1, 175 động từ, 240 mục diễn đạt, 10 bài luyện nghe, 40 câu luyện nói, 8 bài đọc báo và 70 bài luyện dịch.">
 <meta property="og:image" content="icon-512.png">
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary">
@@ -334,7 +334,65 @@ body.gated{overflow:hidden}
 .note-legacy{background:var(--sun-l);border:2px solid var(--sun);border-radius:10px;padding:.4rem .6rem;color:#8A5A00;margin-top:.5rem!important}
 .dim{color:var(--mut)}
 .gate-foot{color:var(--mut);font-size:.76rem;margin-top:.8rem;border-top:1px dashed var(--line);padding-top:.6rem;text-align:left}
+/* ---------- E. Luyện Nghe ---------- */
+.nshort{display:none}
+.lsbox{background:var(--paper);border:2px solid var(--line);border-radius:var(--r);padding:.9rem 1rem;margin:.8rem 0;box-shadow:var(--sh)}
+.lsbox h3{margin-top:.1em}
+.lsbox.c{text-align:center}
+.lsbox.c .row{justify-content:center}
+.lsplay{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:.6rem 0}
+.spk.big{padding:.5rem 1.1rem;font-size:1rem;background:var(--sun);border-color:#D9A100;color:var(--ink);box-shadow:0 3px 0 #D9A100}
+.seg.lsrate button,.seg.lssub button{padding:.3rem .7rem;font-size:.86rem}
+.script{display:flex;flex-direction:column;gap:.5rem;margin:.6rem 0}
+.sline{background:#fff;border:2px solid var(--line);border-radius:14px;padding:.6rem .8rem}
+.sline .es{font-size:1.05rem}
+.hidden-sub{color:var(--mut);font-style:italic;background:#F7EFE0;border-radius:8px;padding:.25rem .55rem;display:inline-block}
+.d-no{background:var(--no-l);color:var(--no);padding:0 .3rem;border-radius:5px;font-weight:700}
+.legend span{display:inline-block;margin-right:.4rem}
+.gt tr.cur td{background:var(--sun-l)}
+.btn.dis{opacity:.45;pointer-events:none}
+.btn.xs{padding:.15rem .6rem;font-size:.8rem;border-radius:10px;box-shadow:none}
+/* ---------- F. Luyện Nói ---------- */
+.spcard{background:var(--paper);border:2px solid var(--terra-l);border-radius:20px;padding:1rem 1.1rem;margin:.8rem 0;box-shadow:var(--sh)}
+.sp-es{font-family:'Fraunces',Georgia,serif;font-size:1.5rem;font-weight:800;line-height:1.3;margin:.3rem 0}
+.sp-stress{margin:.2rem 0 .5rem}
+.sp-vi{font-size:1rem;margin-bottom:.4rem}
+.sp-tip{margin:.5rem 0}
+.btn.mic{min-width:13rem}
+.btn.mic.rec{background:var(--no);border-color:#8E2B1E;color:#fff;box-shadow:0 3px 0 #8E2B1E;animation:pulse 1.1s infinite}
+.spres{display:flex;align-items:center;gap:.9rem;border-radius:16px;padding:.7rem .9rem;margin:.8rem 0;border:2px solid var(--line);background:#fff}
+.spres.ok{background:var(--ok-l);border-color:var(--ok)}
+.spres.mid{background:var(--sun-l);border-color:var(--sun)}
+.spres.no{background:var(--no-l);border-color:var(--no)}
+.sppct{font-family:'Fraunces',serif;font-size:2.2rem;font-weight:800;line-height:1}
+.spmeta{font-size:.95rem}
+.spmeta small{display:block;color:var(--mut);font-size:.86rem;margin-top:.15rem}
+.spwords{font-size:1.15rem;line-height:2;margin:.5rem 0}
+.spman{margin:.6rem 0;border:2px dashed var(--line);border-radius:14px;padding:.5rem .8rem;background:#FFFCF4}
+.spman>summary{font-weight:800;color:var(--terra-d);cursor:pointer;font-size:.92rem}
+.spman[open]>summary{margin-bottom:.4rem}
+/* ---------- G. Đọc Báo ---------- */
+.nwcard .nwdate{font-size:.76rem;font-weight:800;letter-spacing:.06em;color:var(--terra);margin:0 0 .2em}
+.nwart{background:var(--paper);border:2px solid var(--line);border-radius:var(--r);padding:1rem 1.1rem;margin:.6rem 0;box-shadow:var(--sh);max-width:44rem}
+.nwart .nwdate{font-size:.8rem;font-weight:800;letter-spacing:.07em;color:var(--terra);margin:0 0 .5em}
+.nwlead{font-family:'Fraunces',Georgia,serif;font-size:1.12rem;font-weight:600;line-height:1.5;border-left:5px solid var(--sun);padding-left:.8rem;margin:0 0 1rem}
+.nwp{border-bottom:1px dashed var(--line);padding:.45rem 0 .55rem}
+.nwp:last-child{border-bottom:0}
+.nwp .es{font-size:1.06rem;line-height:1.75}
+.nwpbtn{display:flex;gap:.35rem;align-items:center;margin:.25rem 0 0}
+.nwvi{background:#FBF2E2;border-radius:10px;padding:.4rem .7rem;margin-top:.35rem!important;font-size:.97rem}
+.nwnote{border-top:1px dashed var(--line);padding-top:.5rem}
 @media(max-width:760px){
+  .nlong{display:none}
+  .nshort{display:inline}
+  nav#nav button{padding:.5rem .1rem;font-size:.74rem;letter-spacing:-.01em}
+  .sp-es{font-size:1.2rem}
+  .spres{gap:.6rem}
+  .sppct{font-size:1.7rem}
+  .nwart{padding:.8rem .75rem}
+  .nwlead{font-size:1.02rem}
+  .lsbox{padding:.8rem .75rem}
+  .btn.mic{min-width:100%}
   .top-in{flex-wrap:wrap;gap:.4rem;padding:.4rem .7rem}
   .brand{font-size:1.1rem}.brand small{display:none}
   .tools{margin-left:auto}
@@ -371,10 +429,13 @@ body.gated{overflow:hidden}
 <header class="top"><div class="top-in">
   <div class="brand"><svg viewBox="0 0 120 120" aria-hidden="true"><g stroke="#F2A900" stroke-width="7" stroke-linecap="round"><line x1="60" y1="8" x2="60" y2="22"/><line x1="60" y1="98" x2="60" y2="112"/><line x1="8" y1="60" x2="22" y2="60"/><line x1="98" y1="60" x2="112" y2="60"/><line x1="23" y1="23" x2="33" y2="33"/><line x1="87" y1="87" x2="97" y2="97"/><line x1="23" y1="97" x2="33" y2="87"/><line x1="87" y1="33" x2="97" y2="23"/></g><circle cx="60" cy="60" r="32" fill="#FFC933"/><circle cx="50" cy="56" r="4" fill="#3A2A20"/><circle cx="70" cy="56" r="4" fill="#3A2A20"/><path d="M49 68 Q60 79 71 68" stroke="#3A2A20" stroke-width="4" fill="none" stroke-linecap="round"/></svg><div>Solite Español<small>Lộ trình A1 → C1</small></div></div>
   <nav id="nav" aria-label="Điều hướng chính">
-    <button data-act="nav" data-r="learn">Lộ trình</button>
-    <button data-act="nav" data-r="verbs">Chia động từ</button>
-    <button data-act="nav" data-r="expr">Kho diễn đạt</button>
-    <button data-act="nav" data-r="lab">Phòng thực hành</button>
+    <button data-act="nav" data-r="learn"><span class="nlong">Lộ trình</span><span class="nshort">Lộ trình</span></button>
+    <button data-act="nav" data-r="verbs"><span class="nlong">Chia động từ</span><span class="nshort">Động từ</span></button>
+    <button data-act="nav" data-r="expr"><span class="nlong">Kho diễn đạt</span><span class="nshort">Diễn đạt</span></button>
+    <button data-act="nav" data-r="listen"><span class="nlong">Luyện Nghe</span><span class="nshort">Nghe</span></button>
+    <button data-act="nav" data-r="speak"><span class="nlong">Luyện Nói</span><span class="nshort">Nói</span></button>
+    <button data-act="nav" data-r="news"><span class="nlong">Đọc Báo</span><span class="nshort">Đọc báo</span></button>
+    <button data-act="nav" data-r="lab"><span class="nlong">Phòng thực hành</span><span class="nshort">Dịch</span></button>
   </nav>
   <div class="tools">
     <button class="ubtn" id="userBtn" data-act="userMenu" hidden><span class="uav" id="uAv">?</span><span class="unm" id="uNm"></span><span class="ucar" aria-hidden="true">▾</span></button>
@@ -51490,7 +51551,7 @@ const GLOSS_DATA = {
   "adj."
  ],
  "anunciar": [
-  "thông báo, nêu trước",
+  "thông báo, loan tin",
   "v."
  ],
  "aparecen": [
@@ -53285,8 +53346,4947 @@ const GLOSS_DATA = {
   "dùng nó đi",
   "v.imp.",
   "usar"
+ ],
+ "durante": [
+  "trong suốt, trong khoảng",
+  "giới từ"
+ ],
+ "servicio": [
+  "dịch vụ; bộ phận phục vụ",
+  "n.m."
+ ],
+ "coinciden": [
+  "trùng nhau; nhất trí với nhau",
+  "v.",
+  "coincidir"
+ ],
+ "coincidir": [
+  "trùng nhau, nhất trí",
+  "v."
+ ],
+ "donde": [
+  "nơi mà",
+  "trạng từ quan hệ"
+ ],
+ "mil": [
+  "một nghìn",
+  "số"
+ ],
+ "miles": [
+  "hàng nghìn",
+  "n.m.pl",
+  "mil"
+ ],
+ "primer": [
+  "thứ nhất, đầu tiên",
+  "adj.",
+  "primero"
+ ],
+ "resume": [
+  "tóm lại, gói lại",
+  "v.",
+  "resumir"
+ ],
+ "resumir": [
+  "tóm lại, gói lại",
+  "v."
+ ],
+ "resumirlo": [
+  "gói nó lại trong một câu",
+  "v.",
+  "resumir"
+ ],
+ "sencillo": [
+  "đơn giản",
+  "adj."
+ ],
+ "últimos": [
+  "cuối cùng, gần nhất",
+  "adj.",
+  "último"
+ ],
+ "aseguran": [
+  "khẳng định, cam đoan",
+  "v.",
+  "asegurar"
+ ],
+ "asegurar": [
+  "khẳng định, bảo đảm",
+  "v."
+ ],
+ "asociación": [
+  "hiệp hội",
+  "n.f."
+ ],
+ "asociaciones": [
+  "hiệp hội",
+  "n.f.pl",
+  "asociación"
+ ],
+ "casos": [
+  "trường hợp",
+  "n.m.pl",
+  "caso"
+ ],
+ "caso": [
+  "trường hợp",
+  "n.m."
+ ],
+ "catorce": [
+  "mười bốn",
+  "số"
+ ],
+ "cosa": [
+  "thứ, việc",
+  "n.f."
+ ],
+ "década": [
+  "thập niên, mười năm",
+  "n.f."
+ ],
+ "décadas": [
+  "thập niên",
+  "n.f.pl",
+  "década"
+ ],
+ "distinto": [
+  "khác, khác biệt",
+  "adj."
+ ],
+ "distintas": [
+  "khác nhau",
+  "adj.",
+  "distinto"
+ ],
+ "habitaciones": [
+  "phòng (ngủ)",
+  "n.f.pl",
+  "habitación"
+ ],
+ "idioma": [
+  "ngôn ngữ, tiếng",
+  "n.m."
+ ],
+ "lengua": [
+  "ngôn ngữ, tiếng; cái lưỡi",
+  "n.f."
+ ],
+ "movilidad": [
+  "sự di chuyển, giao thông đô thị",
+  "n.f."
+ ],
+ "municipal": [
+  "của thành phố, của chính quyền địa phương",
+  "adj."
+ ],
+ "municipios": [
+  "xã, đơn vị hành chính cơ sở",
+  "n.m.pl",
+  "municipio"
+ ],
+ "negocio": [
+  "cửa hàng; việc kinh doanh",
+  "n.m."
+ ],
+ "negocios": [
+  "cửa hàng, hộ kinh doanh",
+  "n.m.pl",
+  "negocio"
+ ],
+ "ochenta": [
+  "tám mươi",
+  "số"
+ ],
+ "noventa": [
+  "chín mươi",
+  "số"
+ ],
+ "setenta": [
+  "bảy mươi",
+  "số"
+ ],
+ "cien": [
+  "một trăm",
+  "số"
+ ],
+ "doscientos": [
+  "hai trăm",
+  "số"
+ ],
+ "trescientas": [
+  "ba trăm (giống nữ)",
+  "số"
+ ],
+ "veinticuatro": [
+  "hai mươi bốn",
+  "số"
+ ],
+ "diecisiete": [
+  "mười bảy",
+  "số"
+ ],
+ "plan": [
+  "kế hoạch",
+  "n.m."
+ ],
+ "recoge": [
+  "thu thập, tập hợp; đón",
+  "v.",
+  "recoger"
+ ],
+ "recoger": [
+  "thu thập, nhận, đón",
+  "v."
+ ],
+ "recogen": [
+  "nhận, lấy, thu",
+  "v.",
+  "recoger"
+ ],
+ "resiste": [
+  "trụ lại, chống đỡ được",
+  "v.",
+  "resistir"
+ ],
+ "resistir": [
+  "trụ lại, chịu được",
+  "v."
+ ],
+ "sala": [
+  "gian phòng; phòng chiếu",
+  "n.f."
+ ],
+ "sus": [
+  "của anh ấy / cô ấy / họ / quý vị",
+  "sở hữu"
+ ],
+ "vecino": [
+  "người cùng khu phố, dân cư",
+  "n.m."
+ ],
+ "vecinos": [
+  "người trong khu phố, dân cư",
+  "n.m.pl",
+  "vecino"
+ ],
+ "absorber": [
+  "hấp thụ; chịu đựng được",
+  "v."
+ ],
+ "acabado": [
+  "đã kết thúc; «acabar por» = cuối cùng thì",
+  "v.",
+  "acabar"
+ ],
+ "acompañada": [
+  "có người bên cạnh",
+  "adj.",
+  "acompañar"
+ ],
+ "acompañar": [
+  "đi cùng, ở bên cạnh",
+  "v."
+ ],
+ "acostumbrado": [
+  "đã quen",
+  "adj.",
+  "acostumbrarse"
+ ],
+ "acostumbrarse": [
+  "quen dần với",
+  "v."
+ ],
+ "actuales": [
+  "hiện nay, đương thời",
+  "adj.",
+  "actual"
+ ],
+ "actual": [
+  "hiện nay",
+  "adj."
+ ],
+ "además": [
+  "hơn nữa, ngoài ra",
+  "trạng từ"
+ ],
+ "admite": [
+  "thừa nhận; cho vào",
+  "v.",
+  "admitir"
+ ],
+ "admitir": [
+  "thừa nhận, tiếp nhận",
+  "v."
+ ],
+ "agrupándose": [
+  "liên kết lại với nhau",
+  "v.",
+  "agruparse"
+ ],
+ "agruparse": [
+  "liên kết lại, tập hợp thành nhóm",
+  "v."
+ ],
+ "aguantan": [
+  "trụ được, chịu được",
+  "v.",
+  "aguantar"
+ ],
+ "aguantar": [
+  "trụ được, chịu đựng",
+  "v."
+ ],
+ "ahorrado": [
+  "đã tiết kiệm, đã đỡ được",
+  "v.",
+  "ahorrar"
+ ],
+ "ahorrar": [
+  "tiết kiệm, đỡ được",
+  "v."
+ ],
+ "alarga": [
+  "kéo dài ra",
+  "v.",
+  "alargar"
+ ],
+ "alargar": [
+  "kéo dài",
+  "v."
+ ],
+ "algunos": [
+  "một số",
+  "adj./đại từ",
+  "alguno"
+ ],
+ "alquilan": [
+  "cho thuê",
+  "v.",
+  "alquilar"
+ ],
+ "alquilar": [
+  "thuê; cho thuê",
+  "v."
+ ],
+ "alumnos": [
+  "học sinh",
+  "n.m.pl",
+  "alumno"
+ ],
+ "alumno": [
+  "học sinh",
+  "n.m."
+ ],
+ "amplíe": [
+  "mở rộng (dạng subjuntivo)",
+  "v.",
+  "ampliar"
+ ],
+ "ampliar": [
+  "mở rộng",
+  "v."
+ ],
+ "añadidas": [
+  "được thêm vào",
+  "adj.",
+  "añadir"
+ ],
+ "añadir": [
+  "thêm vào",
+  "v."
+ ],
+ "anunciado": [
+  "đã thông báo",
+  "v.",
+  "anunciar"
+ ],
+ "apetece": [
+  "thấy thèm, thấy muốn",
+  "v.",
+  "apetecer"
+ ],
+ "apetecer": [
+  "khiến thấy thèm, thấy muốn",
+  "v."
+ ],
+ "aplicación": [
+  "ứng dụng (điện thoại, máy tính)",
+  "n.f."
+ ],
+ "aplicaciones": [
+  "ứng dụng",
+  "n.f.pl",
+  "aplicación"
+ ],
+ "apostado": [
+  "đã chọn hướng, đã đặt cược",
+  "v.",
+  "apostar"
+ ],
+ "apuesta": [
+  "sự chọn hướng, việc đặt cược",
+  "n.f."
+ ],
+ "aprendizaje": [
+  "việc học, sự tiếp thu",
+  "n.m."
+ ],
+ "arábica": [
+  "giống cà phê arabica",
+  "n.f./adj."
+ ],
+ "robusta": [
+  "giống cà phê robusta",
+  "n.f."
+ ],
+ "arreglamos": [
+  "chúng tôi sắp xếp, dàn xếp",
+  "v.",
+  "arreglar"
+ ],
+ "arreglar": [
+  "sắp xếp, sửa, dàn xếp",
+  "v."
+ ],
+ "asistentes": [
+  "người tham dự",
+  "n.m.pl",
+  "asistente"
+ ],
+ "asumo": [
+  "tôi nhận trách nhiệm",
+  "v.",
+  "asumir"
+ ],
+ "asumir": [
+  "nhận trách nhiệm, đảm nhận",
+  "v."
+ ],
+ "autobús": [
+  "xe buýt",
+  "n.m."
+ ],
+ "avisamos": [
+  "chúng tôi báo tin",
+  "v.",
+  "avisar"
+ ],
+ "avisar": [
+  "báo tin, nhắc",
+  "v."
+ ],
+ "avísenos": [
+  "xin hãy báo cho chúng tôi (mệnh lệnh usted)",
+  "v.",
+  "avisar"
+ ],
+ "avisos": [
+  "thông báo, lời nhắc",
+  "n.m.pl",
+  "aviso"
+ ],
+ "ayudaría": [
+  "sẽ giúp (thể điều kiện)",
+  "v.",
+  "ayudar"
+ ],
+ "azul": [
+  "màu xanh (xanh dương)",
+  "adj."
+ ],
+ "baje": [
+  "xin hãy xuống (mệnh lệnh usted)",
+  "v.",
+  "bajar"
+ ],
+ "balcón": [
+  "ban công",
+  "n.m."
+ ],
+ "basa": [
+  "dựa trên",
+  "v.",
+  "basarse"
+ ],
+ "basarse": [
+  "dựa trên",
+  "v."
+ ],
+ "bibliotecas": [
+  "thư viện",
+  "n.f.pl",
+  "biblioteca"
+ ],
+ "biblioteca": [
+  "thư viện",
+  "n.f."
+ ],
+ "bienvenida": [
+  "sự chào mừng; chào mừng (giống nữ)",
+  "n.f./adj."
+ ],
+ "boletín": [
+  "bản tin",
+  "n.m."
+ ],
+ "botón": [
+  "cái nút",
+  "n.m."
+ ],
+ "brusca": [
+  "đột ngột",
+  "adj.",
+  "brusco"
+ ],
+ "cacao": [
+  "ca cao",
+  "n.m."
+ ],
+ "cadenas": [
+  "chuỗi (cửa hàng); dây chuyền",
+  "n.f.pl",
+  "cadena"
+ ],
+ "cafeterías": [
+  "quán cà phê",
+  "n.f.pl",
+  "cafetería"
+ ],
+ "cafetería": [
+  "quán cà phê",
+  "n.f."
+ ],
+ "calcula": [
+  "tính, ước tính",
+  "v.",
+  "calcular"
+ ],
+ "calculan": [
+  "tính, ước tính",
+  "v.",
+  "calcular"
+ ],
+ "calcular": [
+  "tính toán, ước tính",
+  "v."
+ ],
+ "cambiado": [
+  "đã thay đổi",
+  "v.",
+  "cambiar"
+ ],
+ "cambiando": [
+  "đang thay đổi",
+  "v.",
+  "cambiar"
+ ],
+ "camino": [
+  "con đường; đường hành hương",
+  "n.m."
+ ],
+ "capacidad": [
+  "khả năng, năng lực; sức chứa",
+  "n.f."
+ ],
+ "capitales": [
+  "thủ phủ, thành phố lớn",
+  "n.f.pl",
+  "capital"
+ ],
+ "cartas": [
+  "thực đơn; thư",
+  "n.f.pl",
+  "carta"
+ ],
+ "casualidad": [
+  "sự tình cờ",
+  "n.f."
+ ],
+ "catálogo": [
+  "danh mục (sách, hàng)",
+  "n.m."
+ ],
+ "cebollas": [
+  "hành tây",
+  "n.f.pl",
+  "cebolla"
+ ],
+ "cebolla": [
+  "hành tây",
+  "n.f."
+ ],
+ "celebra": [
+  "mừng, hoan nghênh; tổ chức",
+  "v.",
+  "celebrar"
+ ],
+ "celebran": [
+  "mừng, hoan nghênh",
+  "v.",
+  "celebrar"
+ ],
+ "celebrado": [
+  "được tổ chức",
+  "v.",
+  "celebrar"
+ ],
+ "celebrar": [
+  "tổ chức; mừng",
+  "v."
+ ],
+ "cenar": [
+  "ăn tối",
+  "v."
+ ],
+ "cercano": [
+  "gần",
+  "adj."
+ ],
+ "chiste": [
+  "chuyện cười, câu đùa",
+  "n.m."
+ ],
+ "cielo": [
+  "trời, bầu trời",
+  "n.m."
+ ],
+ "clubes": [
+  "câu lạc bộ",
+  "n.m.pl",
+  "club"
+ ],
+ "coche": [
+  "xe hơi",
+  "n.m."
+ ],
+ "cocinar": [
+  "nấu ăn",
+  "v."
+ ],
+ "código": [
+  "mã nguồn; bộ luật",
+  "n.m."
+ ],
+ "cojo": [
+  "tôi đi (tàu, xe), tôi lấy",
+  "v.",
+  "coger"
+ ],
+ "colaborativo": [
+  "cộng tác, do nhiều người cùng làm",
+  "adj."
+ ],
+ "combina": [
+  "kết hợp",
+  "v.",
+  "combinar"
+ ],
+ "combinar": [
+  "kết hợp",
+  "v."
+ ],
+ "comedor": [
+  "phòng ăn",
+  "n.m."
+ ],
+ "compañía": [
+  "sự có người bên cạnh; công ty",
+  "n.f."
+ ],
+ "comparte": [
+  "chia sẻ, dùng chung",
+  "v.",
+  "compartir"
+ ],
+ "comparten": [
+  "dùng chung",
+  "v.",
+  "compartir"
+ ],
+ "compartir": [
+  "chia sẻ, dùng chung",
+  "v."
+ ],
+ "comunicación": [
+  "việc truyền thông, sự liên lạc",
+  "n.f."
+ ],
+ "concentra": [
+  "tập trung vào",
+  "v.",
+  "concentrarse"
+ ],
+ "concentrarse": [
+  "tập trung",
+  "v."
+ ],
+ "concretado": [
+  "đã chốt cụ thể",
+  "v.",
+  "concretar"
+ ],
+ "conexión": [
+  "kết nối",
+  "n.f."
+ ],
+ "conflicto": [
+  "xung đột",
+  "n.m."
+ ],
+ "conocerte": [
+  "gặp bạn, làm quen với bạn",
+  "v.",
+  "conocer"
+ ],
+ "constantemente": [
+  "liên tục",
+  "trạng từ"
+ ],
+ "constantes": [
+  "đều đặn, không đổi",
+  "adj.",
+  "constante"
+ ],
+ "contexto": [
+  "ngữ cảnh",
+  "n.m."
+ ],
+ "contrasta": [
+  "trái ngược với",
+  "v.",
+  "contrastar"
+ ],
+ "contrastar": [
+  "trái ngược, đối chiếu",
+  "v."
+ ],
+ "controlada": [
+  "có kiểm soát",
+  "adj.",
+  "controlar"
+ ],
+ "controlar": [
+  "kiểm soát",
+  "v."
+ ],
+ "convencer": [
+  "thuyết phục",
+  "v."
+ ],
+ "convenció": [
+  "đã thuyết phục",
+  "v.",
+  "convencer"
+ ],
+ "convencional": [
+  "thông thường, phổ thông",
+  "adj."
+ ],
+ "conversación": [
+  "cuộc trò chuyện",
+  "n.f."
+ ],
+ "coordinadora": [
+  "người phụ trách (nữ)",
+  "n.f."
+ ],
+ "copien": [
+  "dùng lại, sao lại (subjuntivo)",
+  "v.",
+  "copiar"
+ ],
+ "copiar": [
+  "sao lại, chép",
+  "v."
+ ],
+ "costa": [
+  "vùng ven biển",
+  "n.f."
+ ],
+ "coste": [
+  "chi phí",
+  "n.m."
+ ],
+ "creado": [
+  "đã tạo ra",
+  "v.",
+  "crear"
+ ],
+ "crear": [
+  "tạo ra",
+  "v."
+ ],
+ "creciente": [
+  "đang tăng, ngày càng đông",
+  "adj."
+ ],
+ "cuales": [
+  "mà, những cái mà",
+  "đại từ quan hệ",
+  "cual"
+ ],
+ "cualquiera": [
+  "bất kỳ ai",
+  "đại từ"
+ ],
+ "cuidados": [
+  "sự chăm sóc",
+  "n.m.pl",
+  "cuidado"
+ ],
+ "culturales": [
+  "về văn hóa",
+  "adj.",
+  "cultural"
+ ],
+ "declara": [
+  "khai, tuyên bố",
+  "v.",
+  "declarar"
+ ],
+ "declarar": [
+  "khai, tuyên bố",
+  "v."
+ ],
+ "déjalo": [
+  "thôi để đó, bỏ đi",
+  "v.",
+  "dejar"
+ ],
+ "densas": [
+  "dày, đậm",
+  "adj.",
+  "denso"
+ ],
+ "dental": [
+  "về răng, nha khoa",
+  "adj."
+ ],
+ "dentro": [
+  "bên trong",
+  "trạng từ"
+ ],
+ "deportes": [
+  "thể thao",
+  "n.m.pl",
+  "deporte"
+ ],
+ "deporte": [
+  "thể thao",
+  "n.m."
+ ],
+ "deportivos": [
+  "về thể thao",
+  "adj.",
+  "deportivo"
+ ],
+ "desacuerdo": [
+  "sự không đồng tình",
+  "n.m."
+ ],
+ "desaparece": [
+  "biến mất",
+  "v.",
+  "desaparecer"
+ ],
+ "desaparecer": [
+  "biến mất",
+  "v."
+ ],
+ "desastre": [
+  "thảm họa; thất bại nặng",
+  "n.m."
+ ],
+ "desconcierta": [
+  "làm bối rối, làm thấy lạ",
+  "v.",
+  "desconcertar"
+ ],
+ "desconcertar": [
+  "làm bối rối",
+  "v."
+ ],
+ "destinada": [
+  "được dành cho",
+  "adj.",
+  "destinar"
+ ],
+ "destinar": [
+  "dành cho, phân cho",
+  "v."
+ ],
+ "destinos": [
+  "điểm đến; số phận",
+  "n.m.pl",
+  "destino"
+ ],
+ "destino": [
+  "điểm đến",
+  "n.m."
+ ],
+ "diagnóstico": [
+  "nhận định, chẩn đoán",
+  "n.m."
+ ],
+ "diario": [
+  "hằng ngày; tờ báo",
+  "adj./n.m."
+ ],
+ "discusión": [
+  "cuộc tranh luận",
+  "n.f."
+ ],
+ "disponible": [
+  "có thể bắt đầu, sẵn sàng; còn chỗ",
+  "adj."
+ ],
+ "doblada": [
+  "được lồng tiếng",
+  "adj.",
+  "doblar"
+ ],
+ "doblar": [
+  "lồng tiếng; gấp đôi; rẽ",
+  "v."
+ ],
+ "domine": [
+  "thạo, nắm vững (subjuntivo)",
+  "v.",
+  "dominar"
+ ],
+ "dominar": [
+  "thạo, nắm vững",
+  "v."
+ ],
+ "dueña": [
+  "bà chủ",
+  "n.f."
+ ],
+ "dueños": [
+  "người chủ",
+  "n.m.pl",
+  "dueño"
+ ],
+ "dueño": [
+  "người chủ",
+  "n.m."
+ ],
+ "eme": [
+  "chữ M (tên chữ cái)",
+  "n.f."
+ ],
+ "pe": [
+  "chữ P (tên chữ cái)",
+  "n.f."
+ ],
+ "hache": [
+  "chữ H (tên chữ cái)",
+  "n.f."
+ ],
+ "empezara": [
+  "bắt đầu (subjuntivo quá khứ)",
+  "v.",
+  "empezar"
+ ],
+ "empezaría": [
+  "tôi sẽ bắt đầu (thể điều kiện)",
+  "v.",
+  "empezar"
+ ],
+ "empujado": [
+  "đã đẩy",
+  "v.",
+  "empujar"
+ ],
+ "empujar": [
+  "đẩy",
+  "v."
+ ],
+ "encaja": [
+  "khớp, phù hợp với",
+  "v.",
+  "encajar"
+ ],
+ "encajar": [
+  "khớp, vừa",
+  "v."
+ ],
+ "encargan": [
+  "đặt hàng, nhờ làm",
+  "v.",
+  "encargar"
+ ],
+ "encargar": [
+  "đặt hàng, giao việc",
+  "v."
+ ],
+ "escaleras": [
+  "thang, bậc thang",
+  "n.f.pl",
+  "escalera"
+ ],
+ "escalera": [
+  "thang, bậc thang",
+  "n.f."
+ ],
+ "escuela": [
+  "trường học",
+  "n.f."
+ ],
+ "escuelas": [
+  "trường học",
+  "n.f.pl",
+  "escuela"
+ ],
+ "esencial": [
+  "cốt yếu, căn bản",
+  "adj."
+ ],
+ "especialidad": [
+  "đặc sản; chuyên môn",
+  "n.f."
+ ],
+ "estación": [
+  "nhà ga; mùa",
+  "n.f."
+ ],
+ "estrictamente": [
+  "một cách thuần túy, nghiêm ngặt",
+  "trạng từ"
+ ],
+ "europeo": [
+  "châu Âu",
+  "adj."
+ ],
+ "evitable": [
+  "có thể tránh được",
+  "adj."
+ ],
+ "exportador": [
+  "nước xuất khẩu, nhà xuất khẩu",
+  "n.m."
+ ],
+ "importador": [
+  "nhà nhập khẩu",
+  "n.m."
+ ],
+ "factores": [
+  "yếu tố",
+  "n.m.pl",
+  "factor"
+ ],
+ "factor": [
+  "yếu tố",
+  "n.m."
+ ],
+ "faltan": [
+  "còn thiếu",
+  "v.",
+  "faltar"
+ ],
+ "faltar": [
+  "thiếu, còn thiếu",
+  "v."
+ ],
+ "federación": [
+  "liên đoàn",
+  "n.f."
+ ],
+ "ferias": [
+  "hội chợ",
+  "n.f.pl",
+  "feria"
+ ],
+ "feria": [
+  "hội chợ",
+  "n.f."
+ ],
+ "fermentación": [
+  "sự lên men",
+  "n.f."
+ ],
+ "física": [
+  "thể chất; môn vật lý",
+  "adj./n.f."
+ ],
+ "fortaleza": [
+  "điểm mạnh; pháo đài",
+  "n.f."
+ ],
+ "fracasan": [
+  "thất bại",
+  "v.",
+  "fracasar"
+ ],
+ "fracasar": [
+  "thất bại",
+  "v."
+ ],
+ "fracción": [
+  "một phần nhỏ, phân số",
+  "n.f."
+ ],
+ "funcionan": [
+  "chạy được, hoạt động",
+  "v.",
+  "funcionar"
+ ],
+ "funcionara": [
+  "còn hoạt động (subjuntivo)",
+  "v.",
+  "funcionar"
+ ],
+ "funcionar": [
+  "hoạt động, chạy được",
+  "v."
+ ],
+ "ganamos": [
+  "chúng tôi được, chúng tôi thắng",
+  "v.",
+  "ganar"
+ ],
+ "genial": [
+  "hay quá, tuyệt",
+  "adj."
+ ],
+ "gestionan": [
+  "quản lý, điều hành",
+  "v.",
+  "gestionar"
+ ],
+ "gestionar": [
+  "quản lý, điều hành",
+  "v."
+ ],
+ "grano": [
+  "hạt (cà phê, ngũ cốc)",
+  "n.m."
+ ],
+ "gratis": [
+  "miễn phí",
+  "adj./trạng từ"
+ ],
+ "gremio": [
+  "hội nghề, nghiệp đoàn",
+  "n.m."
+ ],
+ "guerra": [
+  "cuộc chiến",
+  "n.f."
+ ],
+ "heroica": [
+  "hào hùng",
+  "adj.",
+  "heroico"
+ ],
+ "histórico": [
+  "lịch sử; cổ",
+  "adj."
+ ],
+ "hotel": [
+  "khách sạn",
+  "n.m."
+ ],
+ "idea": [
+  "ý tưởng",
+  "n.f."
+ ],
+ "importa": [
+  "quan trọng; «si no le importa» = nếu anh/chị không thấy bất tiện",
+  "v.",
+  "importar"
+ ],
+ "importar": [
+  "quan trọng; nhập khẩu",
+  "v."
+ ],
+ "imposible": [
+  "bất khả thi, không thể",
+  "adj."
+ ],
+ "impulsada": [
+  "được thúc đẩy",
+  "adj.",
+  "impulsar"
+ ],
+ "impulsadas": [
+  "được thúc đẩy",
+  "adj.",
+  "impulsar"
+ ],
+ "impulsar": [
+  "thúc đẩy",
+  "v."
+ ],
+ "incorpora": [
+  "vào làm, nhập vào",
+  "v.",
+  "incorporarse"
+ ],
+ "incorporarse": [
+  "vào làm, nhập vào một nhóm",
+  "v."
+ ],
+ "independientes": [
+  "độc lập",
+  "adj.",
+  "independiente"
+ ],
+ "independiente": [
+  "độc lập",
+  "adj."
+ ],
+ "individual": [
+  "riêng từng người, cá nhân",
+  "adj."
+ ],
+ "industria": [
+  "ngành công nghiệp",
+  "n.f."
+ ],
+ "industriales": [
+  "công nghiệp",
+  "adj.",
+  "industrial"
+ ],
+ "infantiles": [
+  "thiếu nhi, dành cho trẻ em",
+  "adj.",
+  "infantil"
+ ],
+ "iniciadas": [
+  "đã bắt đầu",
+  "adj.",
+  "iniciar"
+ ],
+ "iniciar": [
+  "bắt đầu, khởi sự",
+  "v."
+ ],
+ "innecesario": [
+  "không cần thiết",
+  "adj."
+ ],
+ "instalaron": [
+  "họ đã chuyển đến ở",
+  "v.",
+  "instalarse"
+ ],
+ "instalarse": [
+  "chuyển đến ở, định cư",
+  "v."
+ ],
+ "intercambio": [
+  "sự trao đổi",
+  "n.m."
+ ],
+ "intergeneracional": [
+  "giữa các thế hệ",
+  "adj."
+ ],
+ "interior": [
+  "vùng nội địa; bên trong",
+  "n.m./adj."
+ ],
+ "inversión": [
+  "sự đầu tư",
+  "n.f."
+ ],
+ "invitan": [
+  "mời",
+  "v.",
+  "invitar"
+ ],
+ "invitar": [
+  "mời",
+  "v."
+ ],
+ "jueves": [
+  "thứ Năm",
+  "n.m."
+ ],
+ "miércoles": [
+  "thứ Tư",
+  "n.m."
+ ],
+ "septiembre": [
+  "tháng Chín",
+  "n.m."
+ ],
+ "octubre": [
+  "tháng Mười",
+  "n.m."
+ ],
+ "juntado": [
+  "đã ghép lại, đã kết nối",
+  "v.",
+  "juntar"
+ ],
+ "juntar": [
+  "ghép lại, gom lại",
+  "v."
+ ],
+ "justo": [
+  "công bằng; vừa đúng",
+  "adj."
+ ],
+ "juzgar": [
+  "đánh giá, phán xét",
+  "v."
+ ],
+ "kilómetro": [
+  "kilômét",
+  "n.m."
+ ],
+ "kilómetros": [
+  "kilômét",
+  "n.m.pl",
+  "kilómetro"
+ ],
+ "lejana": [
+  "xa vời, xa xôi",
+  "adj.",
+  "lejano"
+ ],
+ "libreros": [
+  "người bán sách",
+  "n.m.pl",
+  "librero"
+ ],
+ "librero": [
+  "người bán sách",
+  "n.m."
+ ],
+ "licencié": [
+  "tôi đã tốt nghiệp đại học",
+  "v.",
+  "licenciarse"
+ ],
+ "licenciarse": [
+  "tốt nghiệp đại học",
+  "v."
+ ],
+ "llamando": [
+  "đang gọi",
+  "v.",
+  "llamar"
+ ],
+ "llenando": [
+  "lấp, làm đầy",
+  "v.",
+  "llenar"
+ ],
+ "llenar": [
+  "lấp đầy, làm đầy",
+  "v."
+ ],
+ "local": [
+  "địa phương",
+  "adj."
+ ],
+ "localiza": [
+  "định vị, tìm ra vị trí",
+  "v.",
+  "localizar"
+ ],
+ "localizar": [
+  "định vị, tìm ra",
+  "v."
+ ],
+ "maestra": [
+  "cô giáo (tiểu học)",
+  "n.f."
+ ],
+ "malo": [
+  "dở, tệ, xấu",
+  "adj."
+ ],
+ "mando": [
+  "tôi gửi",
+  "v.",
+  "mandar"
+ ],
+ "mandar": [
+  "gửi; ra lệnh",
+  "v."
+ ],
+ "mantenerla": [
+  "duy trì nó",
+  "v.",
+  "mantener"
+ ],
+ "manual": [
+  "tài liệu hướng dẫn; bằng tay",
+  "n.m./adj."
+ ],
+ "mapa": [
+  "bản đồ",
+  "n.m."
+ ],
+ "máquina": [
+  "cái máy",
+  "n.f."
+ ],
+ "material": [
+  "tài liệu; vật liệu",
+  "n.m."
+ ],
+ "menores": [
+  "người dưới tuổi; nhỏ hơn",
+  "n./adj.",
+  "menor"
+ ],
+ "mesa": [
+  "cái bàn",
+  "n.f."
+ ],
+ "metro": [
+  "tàu điện ngầm; mét",
+  "n.m."
+ ],
+ "mezclas": [
+  "hỗn hợp, loại pha trộn",
+  "n.f.pl",
+  "mezcla"
+ ],
+ "mezcla": [
+  "hỗn hợp, sự pha trộn",
+  "n.f."
+ ],
+ "mínima": [
+  "rất nhỏ, tối thiểu",
+  "adj.",
+  "mínimo"
+ ],
+ "ministerio": [
+  "bộ (cơ quan nhà nước)",
+  "n.m."
+ ],
+ "mochilas": [
+  "ba lô",
+  "n.f.pl",
+  "mochila"
+ ],
+ "mochila": [
+  "ba lô",
+  "n.f."
+ ],
+ "motivos": [
+  "lý do, động cơ",
+  "n.m.pl",
+  "motivo"
+ ],
+ "motivo": [
+  "lý do, động cơ",
+  "n.m."
+ ],
+ "móvil": [
+  "điện thoại di động",
+  "n.m."
+ ],
+ "movimiento": [
+  "xu hướng; sự chuyển động",
+  "n.m."
+ ],
+ "movimientos": [
+  "dòng chảy, sự chuyển động",
+  "n.m.pl",
+  "movimiento"
+ ],
+ "multiplicado": [
+  "đã nhân lên nhiều lần",
+  "v.",
+  "multiplicar"
+ ],
+ "multiplican": [
+  "nhân lên gấp",
+  "v.",
+  "multiplicar"
+ ],
+ "multiplicar": [
+  "nhân lên",
+  "v."
+ ],
+ "triplican": [
+  "nhân gấp ba",
+  "v.",
+  "triplicar"
+ ],
+ "triplicar": [
+  "nhân gấp ba",
+  "v."
+ ],
+ "mundial": [
+  "thế giới, toàn cầu",
+  "adj."
+ ],
+ "necesariamente": [
+  "nhất thiết",
+  "trạng từ"
+ ],
+ "negociación": [
+  "cuộc đàm phán",
+  "n.f."
+ ],
+ "niños": [
+  "trẻ con",
+  "n.m.pl",
+  "niño"
+ ],
+ "niveles": [
+  "trình độ, mức",
+  "n.m.pl",
+  "nivel"
+ ],
+ "nivel": [
+  "trình độ, mức",
+  "n.m."
+ ],
+ "nocturno": [
+  "ban đêm",
+  "adj."
+ ],
+ "noticia": [
+  "tin, tin tức",
+  "n.f."
+ ],
+ "objetivo": [
+  "mục tiêu",
+  "n.m."
+ ],
+ "observatorio": [
+  "cơ quan quan sát, đài quan sát",
+  "n.m."
+ ],
+ "oficio": [
+  "nghề, tay nghề",
+  "n.m."
+ ],
+ "opción": [
+  "lựa chọn",
+  "n.f."
+ ],
+ "opinión": [
+  "ý kiến",
+  "n.f."
+ ],
+ "orador": [
+  "người phát biểu, diễn giả",
+  "n.m."
+ ],
+ "panaderías": [
+  "lò bánh, tiệm bánh",
+  "n.f.pl",
+  "panadería"
+ ],
+ "panadería": [
+  "lò bánh, tiệm bánh",
+  "n.f."
+ ],
+ "participaba": [
+  "đã tham gia (quá khứ chưa hoàn thành)",
+  "v.",
+  "participar"
+ ],
+ "participar": [
+  "tham gia",
+  "v."
+ ],
+ "partida": [
+  "cuộc đấu, trận; sự khởi hành",
+  "n.f."
+ ],
+ "pasajeros": [
+  "hành khách",
+  "n.m.pl",
+  "pasajero"
+ ],
+ "pasajero": [
+  "hành khách",
+  "n.m."
+ ],
+ "pedirte": [
+  "nhờ bạn, xin bạn",
+  "v.",
+  "pedir"
+ ],
+ "peligro": [
+  "sự nguy hiểm",
+  "n.m."
+ ],
+ "perfectamente": [
+  "hoàn toàn, rất ổn",
+  "trạng từ"
+ ],
+ "personales": [
+  "cá nhân, riêng tư",
+  "adj.",
+  "personal"
+ ],
+ "placer": [
+  "niềm vui, sự hân hạnh",
+  "n.m."
+ ],
+ "plataformas": [
+  "nền tảng trực tuyến",
+  "n.f.pl",
+  "plataforma"
+ ],
+ "plataforma": [
+  "nền tảng trực tuyến; sân ga",
+  "n.f."
+ ],
+ "platos": [
+  "bát đĩa; món ăn",
+  "n.m.pl",
+  "plato"
+ ],
+ "población": [
+  "dân số, dân cư",
+  "n.f."
+ ],
+ "política": [
+  "chính trị; chính sách",
+  "n.f."
+ ],
+ "polvo": [
+  "bụi; «hecho polvo» = rã rời",
+  "n.m."
+ ],
+ "póngame": [
+  "cho tôi (mệnh lệnh usted)",
+  "v.",
+  "poner"
+ ],
+ "pongámonos": [
+  "chúng ta hãy (đặt mình vào)",
+  "v.",
+  "ponerse"
+ ],
+ "portavoz": [
+  "người phát ngôn",
+  "n.m./f."
+ ],
+ "positivo": [
+  "dương, tích cực",
+  "adj."
+ ],
+ "práctica": [
+  "thực tế; sự thực hành",
+  "adj./n.f."
+ ],
+ "presentar": [
+  "trình, giới thiệu",
+  "v."
+ ],
+ "presento": [
+  "tôi giới thiệu",
+  "v.",
+  "presentar"
+ ],
+ "presión": [
+  "áp lực",
+  "n.f."
+ ],
+ "prevé": [
+  "dự kiến, lường trước",
+  "v.",
+  "prever"
+ ],
+ "prever": [
+  "dự kiến, lường trước",
+  "v."
+ ],
+ "probablemente": [
+  "có lẽ, chắc là",
+  "trạng từ"
+ ],
+ "procesos": [
+  "quy trình",
+  "n.m.pl",
+  "proceso"
+ ],
+ "proceso": [
+  "quy trình, quá trình",
+  "n.m."
+ ],
+ "productores": [
+  "người sản xuất, người trồng",
+  "n.m.pl",
+  "productor"
+ ],
+ "productor": [
+  "người sản xuất",
+  "n.m."
+ ],
+ "profesional": [
+  "chuyên môn; người làm nghề",
+  "adj./n."
+ ],
+ "profesionales": [
+  "giới làm nghề; chuyên môn",
+  "n./adj.",
+  "profesional"
+ ],
+ "programa": [
+  "chương trình",
+  "n.m."
+ ],
+ "programador": [
+  "người lên lịch chiếu; lập trình viên",
+  "n.m."
+ ],
+ "prohibimos": [
+  "chúng tôi cấm",
+  "v.",
+  "prohibir"
+ ],
+ "prohibir": [
+  "cấm",
+  "v."
+ ],
+ "propietarios": [
+  "chủ sở hữu",
+  "n.m.pl",
+  "propietario"
+ ],
+ "propietario": [
+  "chủ sở hữu",
+  "n.m."
+ ],
+ "provincia": [
+  "tỉnh",
+  "n.f."
+ ],
+ "próximo": [
+  "tới, kế tiếp",
+  "adj."
+ ],
+ "prudentes": [
+  "dè dặt, thận trọng",
+  "adj.",
+  "prudente"
+ ],
+ "publica": [
+  "công bố, đăng",
+  "v.",
+  "publicar"
+ ],
+ "publicado": [
+  "đã công bố",
+  "v.",
+  "publicar"
+ ],
+ "publicamos": [
+  "chúng tôi đăng",
+  "v.",
+  "publicar"
+ ],
+ "publicarlos": [
+  "đăng chúng",
+  "v.",
+  "publicar"
+ ],
+ "publicar": [
+  "công bố, đăng",
+  "v."
+ ],
+ "puristas": [
+  "người theo thuần túy, người bảo thủ",
+  "n.pl",
+  "purista"
+ ],
+ "quédate": [
+  "bạn cứ ở lại, ngồi yên",
+  "v.",
+  "quedarse"
+ ],
+ "quedo": [
+  "tôi xin (chờ); tôi còn lại",
+  "v.",
+  "quedar"
+ ],
+ "quejan": [
+  "phàn nàn",
+  "v.",
+  "quejarse"
+ ],
+ "quejarse": [
+  "phàn nàn",
+  "v."
+ ],
+ "quitado": [
+  "đã lấy đi, đã bỏ đi",
+  "v.",
+  "quitar"
+ ],
+ "rato": [
+  "khoảng thời gian ngắn, lúc",
+  "n.m."
+ ],
+ "reabierto": [
+  "đã mở lại",
+  "v.",
+  "reabrir"
+ ],
+ "reaccionado": [
+  "đã phản ứng",
+  "v.",
+  "reaccionar"
+ ],
+ "reaccionar": [
+  "phản ứng",
+  "v."
+ ],
+ "real": [
+  "thật, thực tế; hoàng gia",
+  "adj."
+ ],
+ "recibirme": [
+  "tiếp tôi, nhận tôi",
+  "v.",
+  "recibir"
+ ],
+ "reclaman": [
+  "đòi hỏi, yêu cầu",
+  "v.",
+  "reclamar"
+ ],
+ "recortando": [
+  "đang cắt ngắn",
+  "v.",
+  "recortar"
+ ],
+ "recortará": [
+  "sẽ rút ngắn",
+  "v.",
+  "recortar"
+ ],
+ "recortar": [
+  "cắt ngắn, rút ngắn",
+  "v."
+ ],
+ "región": [
+  "vùng, khu vực",
+  "n.f."
+ ],
+ "religiosa": [
+  "tôn giáo",
+  "adj.",
+  "religioso"
+ ],
+ "reparación": [
+  "việc sửa chữa",
+  "n.f."
+ ],
+ "representa": [
+  "chiếm; đại diện cho",
+  "v.",
+  "representar"
+ ],
+ "representar": [
+  "đại diện; chiếm tỷ lệ",
+  "v."
+ ],
+ "respuesta": [
+  "câu trả lời, phản hồi",
+  "n.f."
+ ],
+ "resultado": [
+  "kết quả",
+  "n.m."
+ ],
+ "risas": [
+  "tiếng cười",
+  "n.f.pl",
+  "risa"
+ ],
+ "risa": [
+  "tiếng cười",
+  "n.f."
+ ],
+ "romperse": [
+  "đổ vỡ, bị vỡ",
+  "v."
+ ],
+ "ruta": [
+  "tuyến đường, lộ trình",
+  "n.f."
+ ],
+ "sanitario": [
+  "y tế",
+  "adj."
+ ],
+ "santo": [
+  "vị thánh; «se me fue el santo al cielo» = tôi quên mất đang nói gì",
+  "n.m."
+ ],
+ "seleccionado": [
+  "được chọn kỹ",
+  "adj.",
+  "seleccionar"
+ ],
+ "seleccionar": [
+  "chọn lọc",
+  "v."
+ ],
+ "señalan": [
+  "chỉ ra, báo",
+  "v.",
+  "señalar"
+ ],
+ "señalar": [
+  "chỉ ra, đánh dấu",
+  "v."
+ ],
+ "sería": [
+  "sẽ là (thể điều kiện)",
+  "v.",
+  "ser"
+ ],
+ "sesiones": [
+  "suất chiếu, buổi",
+  "n.f.pl",
+  "sesión"
+ ],
+ "sesión": [
+  "suất chiếu, buổi, phiên",
+  "n.f."
+ ],
+ "siglos": [
+  "thế kỷ",
+  "n.m.pl",
+  "siglo"
+ ],
+ "siglo": [
+  "thế kỷ",
+  "n.m."
+ ],
+ "simplemente": [
+  "đơn giản là, chỉ là",
+  "trạng từ"
+ ],
+ "sobrevivirían": [
+  "sẽ sống được (thể điều kiện)",
+  "v.",
+  "sobrevivir"
+ ],
+ "sobrevivir": [
+  "sống sót, trụ được",
+  "v."
+ ],
+ "sostiene": [
+  "trụ được, chống đỡ; cho rằng",
+  "v.",
+  "sostenerse"
+ ],
+ "sostenerse": [
+  "trụ được, tự đứng vững",
+  "v."
+ ],
+ "subtítulo": [
+  "phụ đề",
+  "n.m."
+ ],
+ "subtítulos": [
+  "phụ đề",
+  "n.m.pl",
+  "subtítulo"
+ ],
+ "supera": [
+  "vượt quá",
+  "v.",
+  "superar"
+ ],
+ "superar": [
+  "vượt quá, vượt qua",
+  "v."
+ ],
+ "sur": [
+  "phía nam",
+  "n.m."
+ ],
+ "sustituirlo": [
+  "thay thế nó",
+  "v.",
+  "sustituir"
+ ],
+ "tarda": [
+  "mất (bao lâu)",
+  "v.",
+  "tardar"
+ ],
+ "tardamos": [
+  "chúng tôi mất (bao lâu)",
+  "v.",
+  "tardar"
+ ],
+ "tardar": [
+  "mất thời gian, chậm",
+  "v."
+ ],
+ "tardísimo": [
+  "trễ lắm",
+  "adj./trạng từ",
+  "tarde"
+ ],
+ "teletrabajo": [
+  "việc làm từ xa",
+  "n.m."
+ ],
+ "tienda": [
+  "cửa hàng",
+  "n.f."
+ ],
+ "total": [
+  "tổng; toàn bộ",
+  "n.m./adj."
+ ],
+ "trasladará": [
+  "sẽ chuyên chở",
+  "v.",
+  "trasladar"
+ ],
+ "turismo": [
+  "du lịch",
+  "n.m."
+ ],
+ "urbanas": [
+  "thành thị, đô thị",
+  "adj.",
+  "urbano"
+ ],
+ "usuarios": [
+  "người dùng",
+  "n.m.pl",
+  "usuario"
+ ],
+ "usuario": [
+  "người dùng",
+  "n.m."
+ ],
+ "vacías": [
+  "trống, rỗng",
+  "adj.",
+  "vacío"
+ ],
+ "valora": [
+  "coi trọng, đánh giá",
+  "v.",
+  "valorar"
+ ],
+ "valorar": [
+  "coi trọng, định giá",
+  "v."
+ ],
+ "venta": [
+  "việc bán, sự tiêu thụ",
+  "n.f."
+ ],
+ "vida": [
+  "cuộc sống, đời",
+  "n.f."
+ ],
+ "visita": [
+  "lần ghé, chuyến thăm",
+  "n.f."
+ ],
+ "volumen": [
+  "khối lượng; âm lượng",
+  "n.m."
+ ],
+ "wifi": [
+  "wifi, mạng không dây",
+  "n.m."
+ ],
+ "zona": [
+  "khu vực, vùng",
+  "n.f."
  ]
 };
+
+/* ---------- LISTEN_DATA: kho bài Luyện Nghe ----------
+   { id, title, topic, level, kind ("dialogo"|"noticia"|"mono"|"entrevista"), intro, note, rate,
+     lines:[{ sp (bỏ trống nếu độc thoại), es, vi }],
+     quiz:[{ q, o[], a (chỉ số đáp án đúng), why }],
+     vocab:[{ es, pos, vi }], tip }
+   Để THÊM bài: chép một phần tử, đổi "id". Chủ đề mới tự xuất hiện trong bộ lọc. */
+const LISTEN_DATA = [
+ {
+  "id": "ls-01",
+  "title": "En la recepción del hotel",
+  "topic": "Du lịch",
+  "level": "A1",
+  "kind": "dialogo",
+  "rate": 0.9,
+  "intro": "Mai nhận phòng khách sạn ở Sevilla. Hãy để ý số phòng, giờ ăn sáng và giờ trả phòng.",
+  "lines": [
+   {
+    "sp": "Recepcionista",
+    "es": "Buenas tardes. Bienvenida al Hotel Sol de Triana. ¿Tiene una reserva?",
+    "vi": "Chào chị. Hoan nghênh chị đến khách sạn Sol de Triana. Chị có đặt phòng trước không?"
+   },
+   {
+    "sp": "Mai",
+    "es": "Buenas tardes. Sí, tengo una reserva a nombre de Mai Nguyen, para tres noches.",
+    "vi": "Chào anh. Có, tôi có đặt phòng dưới tên Mai Nguyen, cho ba đêm."
+   },
+   {
+    "sp": "Recepcionista",
+    "es": "Un momento, por favor. Aquí está: una habitación doble con balcón, del martes al viernes.",
+    "vi": "Chị đợi một chút. Đây rồi: một phòng đôi có ban công, từ thứ Ba đến thứ Sáu."
+   },
+   {
+    "sp": "Mai",
+    "es": "Perfecto. ¿El desayuno está incluido?",
+    "vi": "Tuyệt. Bữa sáng có bao gồm trong giá phòng không ạ?"
+   },
+   {
+    "sp": "Recepcionista",
+    "es": "Sí, de siete a diez y media, en el comedor de la planta baja.",
+    "vi": "Có, từ bảy giờ đến mười giờ rưỡi, ở phòng ăn tầng một."
+   },
+   {
+    "sp": "Mai",
+    "es": "Muy bien. ¿Y a qué hora tengo que dejar la habitación el viernes?",
+    "vi": "Được ạ. Thứ Sáu tôi phải trả phòng lúc mấy giờ?"
+   },
+   {
+    "sp": "Recepcionista",
+    "es": "Antes de las doce. Si necesita más tiempo, avísenos y lo arreglamos.",
+    "vi": "Trước mười hai giờ. Nếu chị cần thêm thời gian, chị nói với chúng tôi, chúng tôi sẽ sắp xếp."
+   },
+   {
+    "sp": "Mai",
+    "es": "Gracias. Una última cosa: ¿hay wifi en las habitaciones?",
+    "vi": "Cảm ơn anh. Một điều cuối: trong phòng có wifi không?"
+   },
+   {
+    "sp": "Recepcionista",
+    "es": "Sí, la contraseña está en la tarjeta. Aquí tiene su llave: habitación doscientos cuatro.",
+    "vi": "Có, mật khẩu ghi trên thẻ. Đây là chìa khóa của chị: phòng hai trăm lẻ bốn."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "¿Para cuántas noches es la reserva?",
+    "o": [
+     "Para dos noches",
+     "Para tres noches",
+     "Para cuatro noches"
+    ],
+    "a": 1,
+    "why": "Mai nói rõ «para tres noches», và lễ tân nhắc lại «del martes al viernes»."
+   },
+   {
+    "q": "¿Hasta qué hora se sirve el desayuno?",
+    "o": [
+     "Hasta las diez",
+     "Hasta las diez y media",
+     "Hasta las once"
+    ],
+    "a": 1,
+    "why": "«De siete a diez y media» — bảy giờ đến mười giờ rưỡi."
+   },
+   {
+    "q": "¿Dónde está la contraseña del wifi?",
+    "o": [
+     "En la puerta de la habitación",
+     "En la tarjeta",
+     "En el comedor"
+    ],
+    "a": 1,
+    "why": "«La contraseña está en la tarjeta»."
+   }
+  ],
+  "vocab": [
+   {
+    "es": "la reserva",
+    "pos": "n.f.",
+    "vi": "việc đặt chỗ, đặt phòng"
+   },
+   {
+    "es": "a nombre de",
+    "pos": "cụm",
+    "vi": "dưới tên của"
+   },
+   {
+    "es": "la habitación doble",
+    "pos": "n.f.",
+    "vi": "phòng đôi"
+   },
+   {
+    "es": "el desayuno incluido",
+    "pos": "cụm",
+    "vi": "bữa sáng đã bao gồm"
+   },
+   {
+    "es": "la planta baja",
+    "pos": "n.f.",
+    "vi": "tầng một (tầng trệt)"
+   },
+   {
+    "es": "dejar la habitación",
+    "pos": "cụm",
+    "vi": "trả phòng"
+   },
+   {
+    "es": "la contraseña",
+    "pos": "n.f.",
+    "vi": "mật khẩu"
+   },
+   {
+    "es": "la llave",
+    "pos": "n.f.",
+    "vi": "chìa khóa"
+   }
+  ],
+  "tip": "Số và giờ là chỗ trôi nhanh nhất. Lần nghe thứ hai, bạn hãy bỏ qua nội dung và chỉ bắt con số: 3, 7:00, 10:30, 12:00, 204."
+ },
+ {
+  "id": "ls-02",
+  "title": "La compra en el mercado",
+  "topic": "Giao tiếp hàng ngày",
+  "level": "A1",
+  "kind": "dialogo",
+  "rate": 0.9,
+  "intro": "Mua rau quả ở chợ. Bài này dày giá cả và số lượng, rất tốt để luyện nghe số.",
+  "lines": [
+   {
+    "sp": "Vendedor",
+    "es": "¡Buenos días! ¿Qué le pongo?",
+    "vi": "Chào chị! Chị lấy gì ạ?"
+   },
+   {
+    "sp": "Clienta",
+    "es": "Buenos días. ¿A cómo están los tomates hoy?",
+    "vi": "Chào anh. Hôm nay cà chua giá bao nhiêu ạ?"
+   },
+   {
+    "sp": "Vendedor",
+    "es": "A dos euros con veinte el kilo. Están muy buenos, son de la huerta.",
+    "vi": "Hai euro hai mươi một kilo. Cà chua ngon lắm, hàng vườn đấy."
+   },
+   {
+    "sp": "Clienta",
+    "es": "Pues póngame un kilo. Y medio kilo de cebollas.",
+    "vi": "Vậy anh cho tôi một kilo. Với nửa kilo hành tây."
+   },
+   {
+    "sp": "Vendedor",
+    "es": "Marchando. ¿Algo más?",
+    "vi": "Có ngay. Chị lấy gì nữa không?"
+   },
+   {
+    "sp": "Clienta",
+    "es": "Sí, ¿tiene naranjas para zumo?",
+    "vi": "Có, anh có cam để vắt nước không?"
+   },
+   {
+    "sp": "Vendedor",
+    "es": "Claro, estas son las mejores: tres kilos por cuatro euros.",
+    "vi": "Có chứ, loại này ngon nhất: ba kilo bốn euro."
+   },
+   {
+    "sp": "Clienta",
+    "es": "Vale, me llevo tres kilos. ¿Cuánto es todo?",
+    "vi": "Được, tôi lấy ba kilo. Tất cả bao nhiêu ạ?"
+   },
+   {
+    "sp": "Vendedor",
+    "es": "Son siete euros con diez. ¿Le va bien en efectivo?",
+    "vi": "Hết bảy euro mười. Chị trả tiền mặt được không?"
+   },
+   {
+    "sp": "Clienta",
+    "es": "Pago con tarjeta, si no le importa.",
+    "vi": "Tôi trả thẻ, nếu anh không thấy bất tiện."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "¿Cuánto cuesta el kilo de tomates?",
+    "o": [
+     "2,20 €",
+     "2,10 €",
+     "3,20 €"
+    ],
+    "a": 0,
+    "why": "«A dos euros con veinte el kilo» = 2,20 € một kilo."
+   },
+   {
+    "q": "¿Qué cantidad de naranjas compra la clienta?",
+    "o": [
+     "Un kilo",
+     "Dos kilos",
+     "Tres kilos"
+    ],
+    "a": 2,
+    "why": "«Me llevo tres kilos», giá bốn euro."
+   },
+   {
+    "q": "¿Cómo paga al final?",
+    "o": [
+     "En efectivo",
+     "Con tarjeta",
+     "No paga, vuelve mañana"
+    ],
+    "a": 1,
+    "why": "Người bán hỏi tiền mặt, nhưng khách đáp «pago con tarjeta»."
+   }
+  ],
+  "vocab": [
+   {
+    "es": "¿A cómo están…?",
+    "pos": "cụm",
+    "vi": "… giá bao nhiêu? (hỏi giá ở chợ)"
+   },
+   {
+    "es": "¿Qué le pongo?",
+    "pos": "cụm",
+    "vi": "Chị/anh lấy gì ạ? (câu người bán hay mở đầu)"
+   },
+   {
+    "es": "la huerta",
+    "pos": "n.f.",
+    "vi": "vườn rau, đất trồng rau"
+   },
+   {
+    "es": "marchando",
+    "pos": "thán từ",
+    "vi": "có ngay, làm liền (khẩu ngữ hàng quán)"
+   },
+   {
+    "es": "medio kilo",
+    "pos": "cụm",
+    "vi": "nửa kilo"
+   },
+   {
+    "es": "el zumo",
+    "pos": "n.m.",
+    "vi": "nước ép (Mỹ Latinh: el jugo)"
+   },
+   {
+    "es": "me llevo",
+    "pos": "v.",
+    "vi": "tôi lấy, tôi mua (llevarse)"
+   },
+   {
+    "es": "en efectivo",
+    "pos": "cụm",
+    "vi": "bằng tiền mặt"
+   }
+  ],
+  "tip": "Người bán hàng nói nhanh và lược âm nhiều. Hai câu bạn nên học thuộc để không bị bất ngờ là «¿Qué le pongo?» và «¿Algo más?»."
+ },
+ {
+  "id": "ls-03",
+  "title": "Perdidos en el metro de Madrid",
+  "topic": "Du lịch",
+  "level": "A2",
+  "kind": "dialogo",
+  "rate": 0.95,
+  "intro": "Hỏi đường trong ga tàu điện ngầm. Người đối thoại dùng dạng «usted» suốt bài.",
+  "lines": [
+   {
+    "sp": "Mai",
+    "es": "Perdone, ¿sabe si este metro va a Atocha?",
+    "vi": "Xin lỗi, ông có biết tàu này có đi Atocha không ạ?"
+   },
+   {
+    "sp": "Señor",
+    "es": "No, este va en dirección contraria. Tiene que cambiar en Sol.",
+    "vi": "Không, tàu này đi chiều ngược lại. Cô phải đổi tàu ở Sol."
+   },
+   {
+    "sp": "Mai",
+    "es": "¿Y en Sol qué línea cojo?",
+    "vi": "Thế ở Sol tôi đi tuyến nào ạ?"
+   },
+   {
+    "sp": "Señor",
+    "es": "La línea uno, la azul. Baje las escaleras y siga los carteles de «Atocha Renfe».",
+    "vi": "Tuyến một, tuyến màu xanh. Cô xuống thang rồi đi theo biển chỉ dẫn «Atocha Renfe»."
+   },
+   {
+    "sp": "Mai",
+    "es": "¿Son muchas paradas?",
+    "vi": "Có nhiều bến không ạ?"
+   },
+   {
+    "sp": "Señor",
+    "es": "Desde Sol, unas cinco o seis. Quince minutos como mucho.",
+    "vi": "Từ Sol thì khoảng năm sáu bến. Nhiều nhất là mười lăm phút."
+   },
+   {
+    "sp": "Mai",
+    "es": "Muchísimas gracias. ¿Y el billete me sirve igual?",
+    "vi": "Cảm ơn ông nhiều. Thế vé của tôi vẫn dùng được chứ ạ?"
+   },
+   {
+    "sp": "Señor",
+    "es": "Sí, mientras no salga del metro no paga otra vez.",
+    "vi": "Được, miễn là cô không ra khỏi ga thì không phải trả thêm."
+   },
+   {
+    "sp": "Mai",
+    "es": "Qué alivio. Gracias, muy amable.",
+    "vi": "May quá. Cảm ơn ông, ông thật tốt."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "¿Qué tiene que hacer Mai en Sol?",
+    "o": [
+     "Salir del metro y coger un autobús",
+     "Cambiar a la línea uno",
+     "Esperar el siguiente tren en el mismo andén"
+    ],
+    "a": 1,
+    "why": "«Tiene que cambiar en Sol» và «la línea uno, la azul»."
+   },
+   {
+    "q": "¿Cuánto dura el viaje desde Sol?",
+    "o": [
+     "Cinco minutos",
+     "Quince minutos como mucho",
+     "Media hora"
+    ],
+    "a": 1,
+    "why": "«Quince minutos como mucho» — nhiều nhất mười lăm phút."
+   },
+   {
+    "q": "¿Tiene que comprar otro billete?",
+    "o": [
+     "Sí, uno por cada línea",
+     "No, si no sale del metro",
+     "Sí, porque cambia de línea"
+    ],
+    "a": 1,
+    "why": "«Mientras no salga del metro no paga otra vez»."
+   }
+  ],
+  "vocab": [
+   {
+    "es": "en dirección contraria",
+    "pos": "cụm",
+    "vi": "theo chiều ngược lại"
+   },
+   {
+    "es": "cambiar (de línea)",
+    "pos": "v.",
+    "vi": "đổi tuyến, chuyển tàu"
+   },
+   {
+    "es": "coger la línea",
+    "pos": "cụm",
+    "vi": "đi tuyến… (Mỹ Latinh dùng «tomar»)"
+   },
+   {
+    "es": "el cartel",
+    "pos": "n.m.",
+    "vi": "biển chỉ dẫn, áp phích"
+   },
+   {
+    "es": "la parada",
+    "pos": "n.f.",
+    "vi": "bến, điểm dừng"
+   },
+   {
+    "es": "el billete",
+    "pos": "n.m.",
+    "vi": "vé (Mỹ Latinh: el boleto / el pasaje)"
+   },
+   {
+    "es": "como mucho",
+    "pos": "cụm",
+    "vi": "nhiều nhất là"
+   },
+   {
+    "es": "qué alivio",
+    "pos": "cụm",
+    "vi": "may quá, nhẹ cả người"
+   }
+  ],
+  "tip": "Để ý ba dạng mệnh lệnh lịch sự: «baje», «siga», «no salga». Đó là usted, không phải tú. Nếu nghe ra «baja», «sigue» thì người nói đang dùng tú."
+ },
+ {
+  "id": "ls-04",
+  "title": "Una llamada para cambiar la cita",
+  "topic": "Công việc",
+  "level": "A2",
+  "kind": "dialogo",
+  "rate": 0.95,
+  "intro": "Gọi điện đổi hẹn. Qua điện thoại không có hình, nên tên riêng thường phải đánh vần.",
+  "lines": [
+   {
+    "sp": "Recepción",
+    "es": "Clínica Dental Arenal, buenos días.",
+    "vi": "Phòng khám nha khoa Arenal xin nghe, chào anh."
+   },
+   {
+    "sp": "Carlos",
+    "es": "Buenos días. Llamo para cambiar una cita. La tengo el jueves a las diez.",
+    "vi": "Chào chị. Tôi gọi để đổi lịch hẹn. Hẹn của tôi là thứ Năm lúc mười giờ."
+   },
+   {
+    "sp": "Recepción",
+    "es": "¿Me dice su nombre, por favor?",
+    "vi": "Anh cho tôi xin tên ạ?"
+   },
+   {
+    "sp": "Carlos",
+    "es": "Carlos Pham. Pham se escribe pe, hache, a, eme.",
+    "vi": "Carlos Pham. Pham viết là pê, hát, a, em-mơ."
+   },
+   {
+    "sp": "Recepción",
+    "es": "Gracias. Sí, aquí la veo: jueves diecisiete, a las diez. ¿Qué día le viene mejor?",
+    "vi": "Cảm ơn anh. Vâng, tôi thấy rồi: thứ Năm ngày mười bảy, mười giờ. Anh thấy ngày nào thuận hơn?"
+   },
+   {
+    "sp": "Carlos",
+    "es": "Si pudiera ser el viernes por la tarde, mejor. Es que ese jueves tengo una reunión que no puedo mover.",
+    "vi": "Nếu được thứ Sáu buổi chiều thì tốt hơn. Là vì thứ Năm đó tôi có một cuộc họp không dời được."
+   },
+   {
+    "sp": "Recepción",
+    "es": "El viernes tengo un hueco a las cinco y cuarto. ¿Le sirve?",
+    "vi": "Thứ Sáu tôi còn một chỗ trống lúc năm giờ mười lăm. Anh thấy được không?"
+   },
+   {
+    "sp": "Carlos",
+    "es": "Me sirve perfectamente.",
+    "vi": "Được lắm ạ."
+   },
+   {
+    "sp": "Recepción",
+    "es": "Pues se la cambio. Le mando un mensaje con los datos nuevos.",
+    "vi": "Vậy tôi đổi cho anh. Tôi sẽ gửi tin nhắn kèm thông tin mới."
+   },
+   {
+    "sp": "Carlos",
+    "es": "Se lo agradezco. Hasta el viernes.",
+    "vi": "Cảm ơn chị. Hẹn thứ Sáu."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "¿Cuándo es la cita nueva?",
+    "o": [
+     "El jueves a las diez",
+     "El viernes a las cinco y cuarto",
+     "El viernes a las cuatro y cuarto"
+    ],
+    "a": 1,
+    "why": "«Un hueco a las cinco y cuarto» vào thứ Sáu, và Carlos nhận."
+   },
+   {
+    "q": "¿Por qué quiere cambiar la cita?",
+    "o": [
+     "Porque está enfermo",
+     "Porque tiene una reunión que no puede mover",
+     "Porque se va de viaje"
+    ],
+    "a": 1,
+    "why": "«Tengo una reunión que no puedo mover»."
+   },
+   {
+    "q": "¿Cómo le confirmarán la cita?",
+    "o": [
+     "Con una llamada",
+     "Con un mensaje",
+     "Por correo postal"
+    ],
+    "a": 1,
+    "why": "«Le mando un mensaje con los datos nuevos»."
+   }
+  ],
+  "vocab": [
+   {
+    "es": "la cita",
+    "pos": "n.f.",
+    "vi": "lịch hẹn, cuộc hẹn"
+   },
+   {
+    "es": "¿Qué día le viene mejor?",
+    "pos": "cụm",
+    "vi": "Ngày nào thuận cho anh/chị hơn?"
+   },
+   {
+    "es": "un hueco",
+    "pos": "n.m.",
+    "vi": "một chỗ trống trong lịch"
+   },
+   {
+    "es": "mover (una reunión)",
+    "pos": "v.",
+    "vi": "dời, đổi giờ (cuộc họp)"
+   },
+   {
+    "es": "si pudiera ser",
+    "pos": "cụm",
+    "vi": "nếu có thể được (cách nói lịch sự)"
+   },
+   {
+    "es": "¿Le sirve?",
+    "pos": "cụm",
+    "vi": "Thế có được cho anh/chị không?"
+   },
+   {
+    "es": "los datos",
+    "pos": "n.m.pl",
+    "vi": "thông tin, dữ liệu"
+   },
+   {
+    "es": "se lo agradezco",
+    "pos": "cụm",
+    "vi": "tôi cảm ơn anh/chị về việc đó"
+   }
+  ],
+  "tip": "Nghe điện thoại tiếng Tây Ban Nha, hai chỗ hay vướng là đánh vần tên và giờ kiểu «y cuarto / y media / menos cuarto». Hãy tập đọc bảng chữ cái: a, be, ce, de, e, efe, ge, hache…"
+ },
+ {
+  "id": "ls-05",
+  "title": "Boletín: el tranvía vuelve al centro",
+  "topic": "Tin ngắn",
+  "level": "B1",
+  "kind": "noticia",
+  "rate": 1,
+  "intro": "Một bản tin phát thanh ngắn. Giọng đọc tin nhanh và đều, câu dài hơn hội thoại.",
+  "note": "Bản tin mô phỏng, do Solite tự biên soạn để luyện nghe. Số liệu và tên tổ chức trong bài là giả định, không phải tin thật.",
+  "lines": [
+   {
+    "es": "Boletín de las ocho.",
+    "vi": "Bản tin tám giờ."
+   },
+   {
+    "es": "El tranvía volverá a cruzar el centro a partir del próximo lunes, después de catorce meses de obras.",
+    "vi": "Tàu điện sẽ chạy lại qua trung tâm kể từ thứ Hai tới, sau mười bốn tháng thi công."
+   },
+   {
+    "es": "El Observatorio Municipal de Movilidad calcula que la nueva línea trasladará a unos cuarenta mil pasajeros al día y recortará en doce minutos el trayecto entre la estación y el barrio alto.",
+    "vi": "Cơ quan quan sát giao thông thành phố tính rằng tuyến mới sẽ chuyên chở khoảng bốn mươi nghìn lượt khách mỗi ngày và rút ngắn mười hai phút cho hành trình từ nhà ga lên khu phố trên."
+   },
+   {
+    "es": "Los comerciantes de la zona reciben la noticia con alivio, aunque recuerdan que las obras les costaron más de un año de pérdidas.",
+    "vi": "Giới tiểu thương trong khu vực đón tin này với tâm trạng nhẹ nhõm, dù họ nhắc lại rằng công trình đã khiến họ lỗ hơn một năm."
+   },
+   {
+    "es": "El ayuntamiento ha anunciado que el billete costará lo mismo que el autobús y que los menores de doce años viajarán gratis durante el primer mes.",
+    "vi": "Chính quyền thành phố đã thông báo giá vé sẽ bằng giá xe buýt và trẻ dưới mười hai tuổi được đi miễn phí trong tháng đầu."
+   },
+   {
+    "es": "La asociación de vecinos, en cambio, pide que se amplíe el horario nocturno los fines de semana.",
+    "vi": "Ngược lại, hội dân cư đề nghị mở rộng giờ chạy đêm vào cuối tuần."
+   },
+   {
+    "es": "Y pasamos a los deportes.",
+    "vi": "Và chúng ta chuyển sang phần thể thao."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "¿Cuántos pasajeros al día se calculan para la nueva línea?",
+    "o": [
+     "Catorce mil",
+     "Cuarenta mil",
+     "Cuatrocientos mil"
+    ],
+    "a": 1,
+    "why": "«Unos cuarenta mil pasajeros al día». Chú ý phân biệt «cuarenta» với «catorce» ở câu trước."
+   },
+   {
+    "q": "¿Qué pide la asociación de vecinos?",
+    "o": [
+     "Que el billete sea más barato",
+     "Que se amplíe el horario nocturno los fines de semana",
+     "Que el tranvía no pase por el centro"
+    ],
+    "a": 1,
+    "why": "«Pide que se amplíe el horario nocturno los fines de semana»."
+   },
+   {
+    "q": "¿Quién viajará gratis el primer mes?",
+    "o": [
+     "Los mayores de sesenta y cinco",
+     "Los menores de doce años",
+     "Los comerciantes de la zona"
+    ],
+    "a": 1,
+    "why": "«Los menores de doce años viajarán gratis durante el primer mes»."
+   }
+  ],
+  "vocab": [
+   {
+    "es": "el tranvía",
+    "pos": "n.m.",
+    "vi": "tàu điện mặt đất"
+   },
+   {
+    "es": "las obras",
+    "pos": "n.f.pl",
+    "vi": "công trình thi công"
+   },
+   {
+    "es": "trasladar",
+    "pos": "v.",
+    "vi": "chuyên chở, di chuyển"
+   },
+   {
+    "es": "recortar el trayecto",
+    "pos": "cụm",
+    "vi": "rút ngắn hành trình"
+   },
+   {
+    "es": "el comerciante",
+    "pos": "n.m./f.",
+    "vi": "tiểu thương, người buôn bán"
+   },
+   {
+    "es": "las pérdidas",
+    "pos": "n.f.pl",
+    "vi": "khoản lỗ, thiệt hại"
+   },
+   {
+    "es": "el ayuntamiento",
+    "pos": "n.m.",
+    "vi": "chính quyền thành phố, tòa thị chính"
+   },
+   {
+    "es": "ampliar el horario",
+    "pos": "cụm",
+    "vi": "mở rộng giờ hoạt động"
+   }
+  ],
+  "tip": "Tin tức hay dùng tương lai đơn («volverá», «trasladará», «viajarán») và thể bị động phản thân («se amplíe»). Nghe đuôi -rá, -rán là biết đang nói chuyện sắp tới."
+ },
+ {
+  "id": "ls-06",
+  "title": "La sobremesa, una costumbre que resiste",
+  "topic": "Văn hóa",
+  "level": "B1",
+  "kind": "mono",
+  "rate": 1,
+  "intro": "Một đoạn độc thoại kiểu tạp chí phát thanh về phong tục ngồi lại sau bữa ăn.",
+  "lines": [
+   {
+    "es": "Hay una costumbre española que desconcierta a mucha gente de fuera: la sobremesa.",
+    "vi": "Có một phong tục Tây Ban Nha làm nhiều người nước ngoài thấy lạ: chuyện ngồi lại sau bữa ăn."
+   },
+   {
+    "es": "Se termina de comer, los platos siguen en la mesa, nadie se levanta y la conversación se alarga media hora, una hora, lo que haga falta.",
+    "vi": "Ăn xong rồi, bát đĩa vẫn để trên bàn, không ai đứng lên, và câu chuyện kéo dài nửa tiếng, một tiếng, bao lâu cũng được."
+   },
+   {
+    "es": "No es pereza. Es el momento en el que de verdad se habla: del trabajo, de la familia, de política si hay confianza.",
+    "vi": "Đó không phải là lười. Đó là lúc người ta thật sự nói chuyện: về công việc, về gia đình, về chính trị nếu đã thân."
+   },
+   {
+    "es": "En los últimos años, las jornadas laborales más largas y las comidas rápidas han ido recortando ese rato, sobre todo en las ciudades grandes.",
+    "vi": "Những năm gần đây, ngày làm việc dài hơn và những bữa ăn vội đã dần cắt ngắn khoảng thời gian đó, nhất là ở các thành phố lớn."
+   },
+   {
+    "es": "Pero el fin de semana la sobremesa resiste, y en muchas casas sigue siendo intocable.",
+    "vi": "Nhưng cuối tuần thì phong tục ấy vẫn trụ lại, và trong nhiều gia đình nó vẫn là điều không ai được xâm phạm."
+   },
+   {
+    "es": "Si alguna vez te invitan a comer en España y a los diez minutos del postre miras el reloj, te van a mirar raro.",
+    "vi": "Nếu có lần bạn được mời ăn cơm ở Tây Ban Nha mà mới ăn tráng miệng mười phút đã xem giờ, người ta sẽ nhìn bạn lạ lắm."
+   },
+   {
+    "es": "Quédate sentado: la mejor parte todavía no ha empezado.",
+    "vi": "Bạn cứ ngồi yên đó: phần hay nhất vẫn chưa bắt đầu."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "¿Qué es la sobremesa?",
+    "o": [
+     "El plato principal de la comida",
+     "El rato de conversación después de comer",
+     "Una comida rápida de fin de semana"
+    ],
+    "a": 1,
+    "why": "Người nói miêu tả: ăn xong, không ai đứng lên, câu chuyện kéo dài."
+   },
+   {
+    "q": "Según el texto, ¿por qué se ha ido acortando la sobremesa?",
+    "o": [
+     "Porque a la gente joven no le gusta hablar",
+     "Por las jornadas laborales largas y las comidas rápidas",
+     "Porque los restaurantes cierran antes"
+    ],
+    "a": 1,
+    "why": "«Las jornadas laborales más largas y las comidas rápidas han ido recortando ese rato»."
+   },
+   {
+    "q": "¿Qué aconseja el narrador al final?",
+    "o": [
+     "Irse pronto para no molestar",
+     "Quedarse sentado",
+     "Pedir el postre cuanto antes"
+    ],
+    "a": 1,
+    "why": "«Quédate sentado: la mejor parte todavía no ha empezado»."
+   }
+  ],
+  "vocab": [
+   {
+    "es": "la sobremesa",
+    "pos": "n.f.",
+    "vi": "khoảng ngồi lại chuyện trò sau bữa ăn"
+   },
+   {
+    "es": "desconcertar",
+    "pos": "v.",
+    "vi": "làm bối rối, làm thấy lạ"
+   },
+   {
+    "es": "alargarse",
+    "pos": "v.",
+    "vi": "kéo dài ra"
+   },
+   {
+    "es": "la pereza",
+    "pos": "n.f.",
+    "vi": "sự lười nhác"
+   },
+   {
+    "es": "la jornada laboral",
+    "pos": "n.f.",
+    "vi": "ngày làm việc"
+   },
+   {
+    "es": "intocable",
+    "pos": "adj.",
+    "vi": "không ai được xâm phạm, bất khả xâm phạm"
+   },
+   {
+    "es": "mirar raro",
+    "pos": "cụm",
+    "vi": "nhìn với vẻ lạ lùng"
+   },
+   {
+    "es": "lo que haga falta",
+    "pos": "cụm",
+    "vi": "bao lâu cũng được, bao nhiêu cũng được"
+   }
+  ],
+  "tip": "Đoạn này dùng «se» vô nhân xưng rất nhiều: «se termina de comer», «se habla». Dịch sang tiếng Việt thường thành câu không chủ ngữ: «ăn xong rồi», «người ta nói chuyện»."
+ },
+ {
+  "id": "ls-07",
+  "title": "Primera reunión con el equipo",
+  "topic": "Công việc",
+  "level": "B1",
+  "kind": "dialogo",
+  "rate": 1,
+  "intro": "Buổi họp đầu tiên của người mới. Cả nhóm dùng dạng «vosotros» như ở Tây Ban Nha.",
+  "lines": [
+   {
+    "sp": "Laura",
+    "es": "Buenos días a todos. Antes de empezar, os presento a Mai, que se incorpora hoy al equipo de contenidos.",
+    "vi": "Chào cả nhóm. Trước khi bắt đầu, tôi giới thiệu Mai, hôm nay bạn ấy vào nhóm nội dung."
+   },
+   {
+    "sp": "Mai",
+    "es": "Hola, encantada. Vengo de una agencia de traducción; llevo cuatro años trabajando con español y vietnamita.",
+    "vi": "Chào mọi người, rất vui được gặp. Em từ một công ty dịch thuật sang; em làm với tiếng Tây Ban Nha và tiếng Việt được bốn năm rồi."
+   },
+   {
+    "sp": "Laura",
+    "es": "Perfecto, nos va a venir muy bien. Mai, tu parte será revisar los textos antes de publicarlos.",
+    "vi": "Tốt quá, việc đó rất có ích cho nhóm. Mai, phần của em là soát lại văn bản trước khi đăng."
+   },
+   {
+    "sp": "Mai",
+    "es": "¿Con qué plazos trabajáis normalmente?",
+    "vi": "Bình thường các anh chị làm theo thời hạn thế nào ạ?"
+   },
+   {
+    "sp": "Laura",
+    "es": "Cerramos los contenidos el miércoles y publicamos el viernes. Si algo se retrasa, avisamos en el grupo.",
+    "vi": "Chúng ta chốt nội dung thứ Tư và đăng thứ Sáu. Nếu có gì trễ thì báo trong nhóm chat."
+   },
+   {
+    "sp": "Diego",
+    "es": "Yo te paso hoy el acceso a la carpeta compartida y el calendario.",
+    "vi": "Hôm nay anh sẽ gửi em quyền vào thư mục dùng chung và lịch làm việc."
+   },
+   {
+    "sp": "Mai",
+    "es": "Genial. Y si tengo dudas sobre el estilo, ¿a quién pregunto?",
+    "vi": "Hay quá. Nếu em thắc mắc về văn phong thì hỏi ai ạ?"
+   },
+   {
+    "sp": "Laura",
+    "es": "A Diego o a mí, sin problema. Preferimos que preguntes a que lo dejes a medias.",
+    "vi": "Hỏi Diego hoặc hỏi tôi, không sao cả. Chúng tôi thích em hỏi hơn là để việc nửa vời."
+   },
+   {
+    "sp": "Mai",
+    "es": "Tomo nota. Gracias por el recibimiento.",
+    "vi": "Em ghi nhớ. Cảm ơn mọi người đã đón em."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "¿Cuál será la tarea principal de Mai?",
+    "o": [
+     "Publicar en redes sociales",
+     "Revisar los textos antes de publicarlos",
+     "Organizar el calendario del equipo"
+    ],
+    "a": 1,
+    "why": "«Tu parte será revisar los textos antes de publicarlos»."
+   },
+   {
+    "q": "¿Cuándo se publican los contenidos?",
+    "o": [
+     "El miércoles",
+     "El jueves",
+     "El viernes"
+    ],
+    "a": 2,
+    "why": "«Cerramos los contenidos el miércoles y publicamos el viernes». Thứ Tư là chốt, thứ Sáu mới đăng."
+   },
+   {
+    "q": "¿Qué prefiere Laura?",
+    "o": [
+     "Que Mai pregunte si tiene dudas",
+     "Que Mai resuelva todo sola",
+     "Que Mai escriba al grupo solo los viernes"
+    ],
+    "a": 0,
+    "why": "«Preferimos que preguntes a que lo dejes a medias»."
+   }
+  ],
+  "vocab": [
+   {
+    "es": "incorporarse",
+    "pos": "v.",
+    "vi": "vào làm, nhập vào (một nhóm)"
+   },
+   {
+    "es": "el plazo",
+    "pos": "n.m.",
+    "vi": "thời hạn, hạn chót"
+   },
+   {
+    "es": "retrasarse",
+    "pos": "v.",
+    "vi": "bị trễ, bị chậm"
+   },
+   {
+    "es": "la carpeta compartida",
+    "pos": "n.f.",
+    "vi": "thư mục dùng chung"
+   },
+   {
+    "es": "a medias",
+    "pos": "cụm",
+    "vi": "nửa vời, chưa xong"
+   },
+   {
+    "es": "tomar nota",
+    "pos": "cụm",
+    "vi": "ghi nhớ, ghi chép lại"
+   },
+   {
+    "es": "el recibimiento",
+    "pos": "n.m.",
+    "vi": "sự tiếp đón"
+   },
+   {
+    "es": "venir bien",
+    "pos": "cụm",
+    "vi": "có ích, hợp, tiện"
+   }
+  ],
+  "tip": "Ở Tây Ban Nha, trong công việc người ta vẫn dùng «vosotros» rất nhiều: «trabajáis», «os presento». Ở Mỹ Latinh câu tương ứng sẽ là «trabajan», «les presento»."
+ },
+ {
+  "id": "ls-08",
+  "title": "Boletín económico: el turismo rural crece",
+  "topic": "Tin ngắn",
+  "level": "B2",
+  "kind": "noticia",
+  "rate": 1,
+  "intro": "Tin kinh tế, nhiều số liệu và cấu trúc phức. Hãy nghe một lần lấy ý rồi mới chép số.",
+  "note": "Bản tin mô phỏng, do Solite tự biên soạn để luyện nghe. Số liệu và tên tổ chức là giả định, không phải tin thật.",
+  "lines": [
+   {
+    "es": "En economía.",
+    "vi": "Phần kinh tế."
+   },
+   {
+    "es": "El turismo rural cerró el año con un crecimiento del nueve por ciento, según el informe anual de la Asociación de Alojamientos de Interior.",
+    "vi": "Du lịch nông thôn kết thúc năm với mức tăng chín phần trăm, theo báo cáo thường niên của Hiệp hội Cơ sở Lưu trú Nội địa."
+   },
+   {
+    "es": "El dato contrasta con el estancamiento de la costa, donde la ocupación apenas se movió.",
+    "vi": "Con số này trái ngược với sự trì trệ ở vùng ven biển, nơi tỷ lệ lấp phòng gần như không nhích lên."
+   },
+   {
+    "es": "Detrás de la subida hay dos factores: el teletrabajo, que permite alargar las estancias fuera de temporada, y la subida de precios en los destinos de playa, que ha empujado a muchas familias hacia el interior.",
+    "vi": "Đằng sau mức tăng đó có hai yếu tố: làm việc từ xa, cho phép kéo dài kỳ lưu trú ngoài mùa cao điểm, và giá cả tăng ở các điểm đến biển, đã đẩy nhiều gia đình vào vùng nội địa."
+   },
+   {
+    "es": "El informe advierte, sin embargo, de que el crecimiento se concentra en apenas cinco comarcas y que el resto sigue perdiendo población.",
+    "vi": "Tuy vậy, báo cáo cảnh báo rằng mức tăng chỉ tập trung ở vỏn vẹn năm vùng và phần còn lại vẫn tiếp tục mất dân."
+   },
+   {
+    "es": "Los propietarios reclaman mejor conexión a internet y transporte público, sin los cuales, dicen, el teletrabajo no se sostiene.",
+    "vi": "Các chủ cơ sở lưu trú đòi hỏi kết nối internet và giao thông công cộng tốt hơn, mà theo họ, không có những thứ đó thì làm việc từ xa không trụ được."
+   },
+   {
+    "es": "El Ministerio prevé presentar en primavera un plan de inversión, aunque todavía no ha concretado la cifra.",
+    "vi": "Bộ dự kiến trình kế hoạch đầu tư vào mùa xuân, dù vẫn chưa chốt con số cụ thể."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "¿Cuánto creció el turismo rural?",
+    "o": [
+     "Un cinco por ciento",
+     "Un nueve por ciento",
+     "Un diecinueve por ciento"
+    ],
+    "a": 1,
+    "why": "«Un crecimiento del nueve por ciento»."
+   },
+   {
+    "q": "¿Cuáles son los dos factores del crecimiento?",
+    "o": [
+     "El teletrabajo y la subida de precios en la playa",
+     "Las ayudas públicas y el buen tiempo",
+     "Los nuevos trenes y la bajada de impuestos"
+    ],
+    "a": 0,
+    "why": "Bản tin nêu rõ hai yếu tố: «el teletrabajo» và «la subida de precios en los destinos de playa»."
+   },
+   {
+    "q": "¿Qué reclaman los propietarios?",
+    "o": [
+     "Menos impuestos",
+     "Mejor internet y transporte público",
+     "Más publicidad en el extranjero"
+    ],
+    "a": 1,
+    "why": "«Reclaman mejor conexión a internet y transporte público»."
+   }
+  ],
+  "vocab": [
+   {
+    "es": "el estancamiento",
+    "pos": "n.m.",
+    "vi": "sự trì trệ, đứng yên"
+   },
+   {
+    "es": "la ocupación",
+    "pos": "n.f.",
+    "vi": "tỷ lệ lấp phòng, công suất sử dụng"
+   },
+   {
+    "es": "la estancia",
+    "pos": "n.f.",
+    "vi": "kỳ lưu trú"
+   },
+   {
+    "es": "fuera de temporada",
+    "pos": "cụm",
+    "vi": "ngoài mùa cao điểm"
+   },
+   {
+    "es": "empujar hacia",
+    "pos": "v.",
+    "vi": "đẩy về phía"
+   },
+   {
+    "es": "la comarca",
+    "pos": "n.f.",
+    "vi": "vùng, khu (đơn vị địa lý nhỏ hơn tỉnh)"
+   },
+   {
+    "es": "reclamar",
+    "pos": "v.",
+    "vi": "đòi hỏi, yêu cầu"
+   },
+   {
+    "es": "concretar la cifra",
+    "pos": "cụm",
+    "vi": "chốt con số cụ thể"
+   }
+  ],
+  "tip": "Mệnh đề quan hệ chèn giữa câu là đặc sản của tin kinh tế: «el teletrabajo, que permite…, y la subida de precios…, que ha empujado…». Khi nghe, bạn hãy bám lấy danh từ đầu tiên của mỗi mệnh đề rồi mới lắp phần mô tả vào."
+ },
+ {
+  "id": "ls-09",
+  "title": "El Camino de Santiago hoy",
+  "topic": "Văn hóa",
+  "level": "B2",
+  "kind": "mono",
+  "rate": 1,
+  "intro": "Phóng sự ngắn về đường hành hương Santiago thời nay, có đối lập quan điểm.",
+  "lines": [
+   {
+    "es": "El Camino de Santiago ya no es lo que era, y eso no es necesariamente malo.",
+    "vi": "Đường Santiago giờ không còn như xưa nữa, và điều đó không hẳn là dở."
+   },
+   {
+    "es": "Durante siglos fue una ruta de peregrinación estrictamente religiosa; hoy, de los cientos de miles de personas que recogen la credencial cada año, una buena parte declara motivos culturales, deportivos o simplemente personales.",
+    "vi": "Trong nhiều thế kỷ, đó là một tuyến hành hương thuần tôn giáo; ngày nay, trong hàng trăm nghìn người nhận thẻ hành hương mỗi năm, một phần lớn khai lý do văn hóa, thể thao hoặc đơn giản là chuyện riêng."
+   },
+   {
+    "es": "Los albergues se han multiplicado, hay servicio de transporte de mochilas y aplicaciones que calculan cada etapa al kilómetro.",
+    "vi": "Nhà trọ hành hương mọc lên gấp nhiều lần, có dịch vụ chuyển ba lô và ứng dụng tính từng chặng tới từng kilômét."
+   },
+   {
+    "es": "Los puristas se quejan de que todo esto le ha quitado dureza al camino.",
+    "vi": "Những người bảo thủ phàn nàn rằng tất cả những thứ đó đã lấy đi cái khắc nghiệt của con đường."
+   },
+   {
+    "es": "Quienes lo gestionan responden que ha permitido que gente mayor, o con menos forma física, llegue también a Compostela.",
+    "vi": "Những người quản lý đáp lại rằng nhờ vậy mà người lớn tuổi, hoặc người ít sức, cũng tới được Compostela."
+   },
+   {
+    "es": "Lo que nadie discute es el efecto en los pueblos de paso: panaderías que habían cerrado han vuelto a abrir, y casas vacías se han convertido en alojamientos.",
+    "vi": "Điều không ai tranh cãi là tác động lên các làng trên đường đi: những lò bánh từng đóng cửa đã mở lại, và nhà bỏ trống đã thành nơi lưu trú."
+   },
+   {
+    "es": "El riesgo, dicen los alcaldes, es depender de una única temporada.",
+    "vi": "Rủi ro, như các thị trưởng nói, là phụ thuộc vào một mùa duy nhất."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "¿Qué ha cambiado en los motivos de los peregrinos?",
+    "o": [
+     "Ahora todos van por religión",
+     "Muchos van por motivos culturales, deportivos o personales",
+     "Casi nadie recoge ya la credencial"
+    ],
+    "a": 1,
+    "why": "«Una buena parte declara motivos culturales, deportivos o simplemente personales»."
+   },
+   {
+    "q": "¿De qué se quejan los puristas?",
+    "o": [
+     "De que hay pocos albergues",
+     "De que el camino ha perdido dureza",
+     "De que los pueblos están vacíos"
+    ],
+    "a": 1,
+    "why": "«Todo esto le ha quitado dureza al camino»."
+   },
+   {
+    "q": "¿Cuál es el riesgo que señalan los alcaldes?",
+    "o": [
+     "Que lleguen demasiados peregrinos extranjeros",
+     "Que los albergues suban los precios",
+     "Que los pueblos dependan de una sola temporada"
+    ],
+    "a": 2,
+    "why": "«El riesgo… es depender de una única temporada»."
+   }
+  ],
+  "vocab": [
+   {
+    "es": "la peregrinación",
+    "pos": "n.f.",
+    "vi": "cuộc hành hương"
+   },
+   {
+    "es": "la credencial",
+    "pos": "n.f.",
+    "vi": "thẻ hành hương (đóng dấu từng chặng)"
+   },
+   {
+    "es": "el albergue",
+    "pos": "n.m.",
+    "vi": "nhà trọ bình dân, nhà nghỉ hành hương"
+   },
+   {
+    "es": "la etapa",
+    "pos": "n.f.",
+    "vi": "chặng đường"
+   },
+   {
+    "es": "quitarle dureza a algo",
+    "pos": "cụm",
+    "vi": "làm cho cái gì bớt khắc nghiệt"
+   },
+   {
+    "es": "los pueblos de paso",
+    "pos": "cụm",
+    "vi": "những làng nằm trên đường đi"
+   },
+   {
+    "es": "el alcalde",
+    "pos": "n.m.",
+    "vi": "thị trưởng"
+   },
+   {
+    "es": "depender de",
+    "pos": "v.",
+    "vi": "phụ thuộc vào"
+   }
+  ],
+  "tip": "Hãy để ý cặp đối lập «Los puristas se quejan… / Quienes lo gestionan responden…». Trong bài nghe trình độ B2 trở lên, bắt được ai nói gì quan trọng hơn là hiểu từng từ."
+ },
+ {
+  "id": "ls-10",
+  "title": "Entrevista: una ciudad con menos coches",
+  "topic": "Tin ngắn",
+  "level": "C1",
+  "kind": "entrevista",
+  "rate": 1,
+  "intro": "Phỏng vấn một kỹ sư giao thông. Người trả lời nói thẳng, có thừa nhận sai, nhiều subjuntivo.",
+  "note": "Cuộc phỏng vấn mô phỏng, do Solite tự biên soạn. Nhân vật và số liệu là giả định, không phải phỏng vấn thật.",
+  "lines": [
+   {
+    "sp": "Periodista",
+    "es": "Usted lleva seis años al frente del plan de movilidad. Si tuviera que resumirlo en una frase, ¿cuál sería?",
+    "vi": "Bà đứng đầu kế hoạch giao thông đã sáu năm. Nếu phải gói lại trong một câu, câu đó là gì?"
+   },
+   {
+    "sp": "Ingeniera",
+    "es": "Que el coche deje de ser la opción por defecto. No lo prohibimos: lo volvemos innecesario.",
+    "vi": "Là để xe hơi thôi làm lựa chọn mặc định. Chúng tôi không cấm nó: chúng tôi làm cho nó thành không cần thiết."
+   },
+   {
+    "sp": "Periodista",
+    "es": "Suena bien, pero los comerciantes del centro no lo vieron así al principio.",
+    "vi": "Nghe hay đấy, nhưng giới tiểu thương ở trung tâm ban đầu không nghĩ vậy."
+   },
+   {
+    "sp": "Ingeniera",
+    "es": "Y con razón, porque nadie les explicó nada. Los primeros seis meses fueron un desastre de comunicación, lo asumo.",
+    "vi": "Và họ có lý, vì chẳng ai giải thích gì cho họ. Sáu tháng đầu là một thất bại về truyền thông, tôi nhận trách nhiệm."
+   },
+   {
+    "sp": "Ingeniera",
+    "es": "Luego les enseñamos los datos: el ochenta por ciento de sus clientes llegaba a pie o en transporte público, no en coche.",
+    "vi": "Sau đó chúng tôi cho họ xem số liệu: tám mươi phần trăm khách của họ đến bằng cách đi bộ hoặc giao thông công cộng, không phải bằng xe hơi."
+   },
+   {
+    "sp": "Periodista",
+    "es": "¿Y eso les convenció?",
+    "vi": "Thế điều đó có thuyết phục được họ không?"
+   },
+   {
+    "sp": "Ingeniera",
+    "es": "A unos sí y a otros no. Convencer no es el objetivo; el objetivo es que la ciudad funcione mejor y que, cinco años después, nadie quiera volver atrás.",
+    "vi": "Người thì có, người thì không. Thuyết phục không phải là mục tiêu; mục tiêu là để thành phố vận hành tốt hơn và để năm năm sau không ai muốn quay lại như cũ."
+   },
+   {
+    "sp": "Periodista",
+    "es": "¿Qué haría distinto si empezara hoy?",
+    "vi": "Nếu bắt đầu lại hôm nay, bà sẽ làm gì khác?"
+   },
+   {
+    "sp": "Ingeniera",
+    "es": "Empezaría por los barrios, no por el centro. Es menos vistoso y da menos titulares, pero habría ahorrado mucho conflicto.",
+    "vi": "Tôi sẽ bắt đầu từ các khu dân cư, không phải từ trung tâm. Cách đó ít hào nhoáng và ít lên báo hơn, nhưng đã đỡ được nhiều xung đột."
+   },
+   {
+    "sp": "Periodista",
+    "es": "Última pregunta: ¿hay algo del plan que no haya salido como esperaba?",
+    "vi": "Câu cuối: có điều gì trong kế hoạch không diễn ra như bà mong không?"
+   },
+   {
+    "sp": "Ingeniera",
+    "es": "El reparto de mercancías. Seguimos sin una solución buena, y lo digo sin rodeos.",
+    "vi": "Việc giao nhận hàng hóa. Chúng tôi vẫn chưa có giải pháp tốt, và tôi nói không vòng vo."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "¿Cuál es la idea central del plan, según la ingeniera?",
+    "o": [
+     "Prohibir el coche en toda la ciudad",
+     "Hacer que el coche deje de ser la opción por defecto",
+     "Subir el precio del aparcamiento en el centro"
+    ],
+    "a": 1,
+    "why": "«Que el coche deje de ser la opción por defecto. No lo prohibimos: lo volvemos innecesario»."
+   },
+   {
+    "q": "¿Qué haría distinto si empezara hoy?",
+    "o": [
+     "Empezaría por los barrios, no por el centro",
+     "Hablaría primero con los periodistas",
+     "No cambiaría nada"
+    ],
+    "a": 0,
+    "why": "«Empezaría por los barrios, no por el centro»."
+   },
+   {
+    "q": "¿Qué reconoce que todavía no funciona?",
+    "o": [
+     "El transporte público nocturno",
+     "El reparto de mercancías",
+     "Las zonas peatonales"
+    ],
+    "a": 1,
+    "why": "«El reparto de mercancías. Seguimos sin una solución buena»."
+   }
+  ],
+  "vocab": [
+   {
+    "es": "al frente de",
+    "pos": "cụm",
+    "vi": "đứng đầu, phụ trách"
+   },
+   {
+    "es": "por defecto",
+    "pos": "cụm",
+    "vi": "mặc định"
+   },
+   {
+    "es": "con razón",
+    "pos": "cụm",
+    "vi": "có lý, phải lắm"
+   },
+   {
+    "es": "asumir (un error)",
+    "pos": "v.",
+    "vi": "nhận trách nhiệm (về một sai sót)"
+   },
+   {
+    "es": "volver atrás",
+    "pos": "cụm",
+    "vi": "quay lại như cũ"
+   },
+   {
+    "es": "vistoso",
+    "pos": "adj.",
+    "vi": "hào nhoáng, bắt mắt"
+   },
+   {
+    "es": "dar titulares",
+    "pos": "cụm",
+    "vi": "gây chú ý trên báo, lên tiêu đề"
+   },
+   {
+    "es": "sin rodeos",
+    "pos": "cụm",
+    "vi": "không vòng vo, nói thẳng"
+   },
+   {
+    "es": "el reparto de mercancías",
+    "pos": "cụm",
+    "vi": "việc giao nhận hàng hóa"
+   }
+  ],
+  "tip": "Bài này là mỏ subjuntivo: «si tuviera que», «si empezara», «que deje de ser», «que nadie quiera», «que no haya salido». Nghe được các dạng này rồi thì phần C1 còn lại nhẹ đi nhiều."
+ }
+];
+
+/* ---------- SPEAK_DATA: kho câu Luyện Nói ----------
+   { id, cat (tình huống), level, es, vi, tip (hướng dẫn trọng âm, cách nối âm) }
+   Nhóm tình huống mới chỉ cần đặt "cat" khác là tự hiện thành một mục lọc. */
+const SPEAK_DATA = [
+ {
+  "id": "sp-01",
+  "cat": "Chào hỏi & làm quen",
+  "level": "A1",
+  "es": "¡Buenos días! ¿Qué tal todo?",
+  "vi": "Chào buổi sáng! Mọi việc thế nào?",
+  "tip": "Trọng âm ở bue-nos DÍ-as. Chữ «d» giữa hai nguyên âm trong «días» đọc nhẹ như «th» trong tiếng Anh «this», đừng bật thành «đ»."
+ },
+ {
+  "id": "sp-02",
+  "cat": "Chào hỏi & làm quen",
+  "level": "A1",
+  "es": "Encantada de conocerte.",
+  "vi": "Rất vui được gặp bạn.",
+  "tip": "en-can-TA-da · co-no-CER-te. Nam giới nói «encantado». Âm «c» trong «conocerte» là /θ/ ở Tây Ban Nha, /s/ ở Mỹ Latinh."
+ },
+ {
+  "id": "sp-03",
+  "cat": "Chào hỏi & làm quen",
+  "level": "A1",
+  "es": "Me llamo Mai y soy de Hanói.",
+  "vi": "Tôi tên Mai và tôi đến từ Hà Nội.",
+  "tip": "«ll» trong «llamo» đọc như «y» tiếng Việt: /ya-mo/. Nối «y soy» thành một hơi, đừng ngắt."
+ },
+ {
+  "id": "sp-04",
+  "cat": "Chào hỏi & làm quen",
+  "level": "A2",
+  "es": "Llevo tres años aprendiendo español.",
+  "vi": "Tôi học tiếng Tây Ban Nha được ba năm rồi.",
+  "tip": "«ñ» trong «años» là âm mũi, gần như «nh» trong «nhanh». Nói «a-nhos», không nói «a-nos» (anos có nghĩa khác hẳn)."
+ },
+ {
+  "id": "sp-05",
+  "cat": "Chào hỏi & làm quen",
+  "level": "A2",
+  "es": "¿De dónde eres exactamente?",
+  "vi": "Bạn chính xác là người ở đâu?",
+  "tip": "DÓN-de có dấu vì là từ hỏi. «x» trong «exactamente» đọc /ks/: e-ksac-ta-MEN-te."
+ },
+ {
+  "id": "sp-06",
+  "cat": "Chào hỏi & làm quen",
+  "level": "A2",
+  "es": "Perdona, ¿puedes repetir más despacio?",
+  "vi": "Xin lỗi, bạn nhắc lại chậm hơn được không?",
+  "tip": "Câu cứu cánh khi hội thoại đi quá nhanh. «r» đầu trong «repetir» rung một nhịp, không rung dài như «rr»."
+ },
+ {
+  "id": "sp-07",
+  "cat": "Chào hỏi & làm quen",
+  "level": "A2",
+  "es": "¿Cómo se dice esto en español?",
+  "vi": "Cái này tiếng Tây Ban Nha nói thế nào?",
+  "tip": "CÓ-mo nhấn âm đầu. Nối «dice esto» thành «di-ces-to», hai nguyên âm e gặp nhau thì hòa làm một."
+ },
+ {
+  "id": "sp-08",
+  "cat": "Chào hỏi & làm quen",
+  "level": "A2",
+  "es": "Un placer. Hasta la próxima.",
+  "vi": "Rất hân hạnh. Hẹn gặp lại.",
+  "tip": "pla-CER nhấn cuối. PRÓ-xi-ma nhấn âm đầu vì có dấu. Nói gọn, đừng kéo dài âm cuối."
+ },
+ {
+  "id": "sp-09",
+  "cat": "Giao tiếp hàng ngày",
+  "level": "A2",
+  "es": "¿Me cobras, por favor?",
+  "vi": "Cho tôi thanh toán nhé?",
+  "tip": "Câu gọi thanh toán ở quán. CO-bras nhấn âm đầu. «b» ở giữa đọc mềm, môi gần như không chạm nhau."
+ },
+ {
+  "id": "sp-10",
+  "cat": "Giao tiếp hàng ngày",
+  "level": "B1",
+  "es": "¿Tienes un momento? Quería pedirte un favor.",
+  "vi": "Bạn có rảnh chút không? Tôi muốn nhờ bạn một việc.",
+  "tip": "Dùng «quería» thay «quiero» cho lịch sự. Nối «pedirte un favor» liền mạch: pe-DIR-teun-fa-VOR."
+ },
+ {
+  "id": "sp-11",
+  "cat": "Giao tiếp hàng ngày",
+  "level": "B1",
+  "es": "Se me ha hecho tardísimo, lo siento.",
+  "vi": "Tôi trễ quá rồi, xin lỗi nhé.",
+  "tip": "«h» luôn câm: «ha hecho» đọc «a-E-cho». tar-DÍ-si-mo nhấn ở DÍ."
+ },
+ {
+  "id": "sp-12",
+  "cat": "Giao tiếp hàng ngày",
+  "level": "B1",
+  "es": "No me va bien a esa hora, ¿lo dejamos para mañana?",
+  "vi": "Giờ đó không tiện cho tôi, để mai nhé?",
+  "tip": "Cách từ chối lịch sự mà không nói «no puedo». «hora» cũng có h câm: «a-esa-O-ra», ba nguyên âm nối liền."
+ },
+ {
+  "id": "sp-13",
+  "cat": "Giao tiếp hàng ngày",
+  "level": "A2",
+  "es": "Me da igual, decide tú.",
+  "vi": "Tôi sao cũng được, bạn quyết đi.",
+  "tip": "i-GUAL nhấn cuối. «tú» có dấu để nhấn mạnh người đối diện; đọc rõ, hơi lên giọng."
+ },
+ {
+  "id": "sp-14",
+  "cat": "Giao tiếp hàng ngày",
+  "level": "B1",
+  "es": "Me apetece un café, ¿te vienes?",
+  "vi": "Tôi muốn uống cà phê, bạn đi cùng không?",
+  "tip": "«apetecer» rất thông dụng ở Tây Ban Nha cho ý «thấy thèm, thấy muốn». a-pe-TE-ce. «¿te vienes?» là lời mời thân mật."
+ },
+ {
+  "id": "sp-15",
+  "cat": "Giao tiếp hàng ngày",
+  "level": "B1",
+  "es": "Déjalo, ya me encargo yo.",
+  "vi": "Thôi để đó, tôi lo.",
+  "tip": "DÉ-ja-lo nhấn âm đầu, có dấu. «j» đọc như «kh» trong «khó». «yo» ở cuối để nhấn: chính tôi."
+ },
+ {
+  "id": "sp-16",
+  "cat": "Giao tiếp hàng ngày",
+  "level": "B1",
+  "es": "Tengo que colgar, que me están llamando.",
+  "vi": "Tôi phải dập máy, có người gọi tôi.",
+  "tip": "«que» thứ hai mang nghĩa «là vì», rất hay trong khẩu ngữ. es-TÁN nhấn cuối, có dấu."
+ },
+ {
+  "id": "sp-17",
+  "cat": "Tranh luận & nêu ý kiến",
+  "level": "B1",
+  "es": "En mi opinión, el problema es otro.",
+  "vi": "Theo tôi, vấn đề nằm ở chỗ khác.",
+  "tip": "o-pi-NIÓN nhấn cuối. Ngắt một nhịp ngắn sau «opinión» rồi mới vào ý chính."
+ },
+ {
+  "id": "sp-18",
+  "cat": "Tranh luận & nêu ý kiến",
+  "level": "B1",
+  "es": "No estoy de acuerdo, y te explico por qué.",
+  "vi": "Tôi không đồng ý, và tôi sẽ nói lý do.",
+  "tip": "a-CUER-do nhấn giữa. «por qué» tách hai từ, có dấu, nhấn ở QUÉ; «porque» liền một từ mới là «vì»."
+ },
+ {
+  "id": "sp-19",
+  "cat": "Tranh luận & nêu ý kiến",
+  "level": "B2",
+  "es": "Hasta cierto punto tienes razón.",
+  "vi": "Ở một mức độ nào đó thì bạn đúng.",
+  "tip": "Cách nhượng bộ một phần trước khi phản biện. ra-ZÓN nhấn cuối; «z» là /θ/ ở Tây Ban Nha, /s/ ở Mỹ Latinh."
+ },
+ {
+  "id": "sp-20",
+  "cat": "Tranh luận & nêu ý kiến",
+  "level": "B2",
+  "es": "Lo que quiero decir es que faltan datos.",
+  "vi": "Ý tôi muốn nói là còn thiếu dữ liệu.",
+  "tip": "Câu cứu khi mình vừa nói lộn. Giữ nhịp đều, nhấn nhẹ ở DE-cir và FAL-tan."
+ },
+ {
+  "id": "sp-21",
+  "cat": "Tranh luận & nêu ý kiến",
+  "level": "B1",
+  "es": "Depende de cómo lo mires.",
+  "vi": "Tùy bạn nhìn từ góc nào.",
+  "tip": "de-PEN-de nhấn giữa. «mires» là subjuntivo sau «cómo» mang nghĩa giả định; đọc liền «lo-MI-res»."
+ },
+ {
+  "id": "sp-22",
+  "cat": "Tranh luận & nêu ý kiến",
+  "level": "B2",
+  "es": "No me parece justo generalizar así.",
+  "vi": "Tôi thấy khái quát như vậy là không công bằng.",
+  "tip": "«j» trong «justo» và «g» trong «generalizar» cùng đọc /kh/. ge-ne-ra-li-ZAR nhấn cuối."
+ },
+ {
+  "id": "sp-23",
+  "cat": "Tranh luận & nêu ý kiến",
+  "level": "B2",
+  "es": "Me temo que no es tan sencillo.",
+  "vi": "Tôi e là không đơn giản như vậy.",
+  "tip": "Cách phản biện mềm, rất hữu ích trong tranh luận. sen-CI-llo: «ll» đọc như «y», thành «sen-SI-yo»."
+ },
+ {
+  "id": "sp-24",
+  "cat": "Tranh luận & nêu ý kiến",
+  "level": "C1",
+  "es": "Pongámonos de acuerdo en lo esencial.",
+  "vi": "Ta hãy thống nhất với nhau ở những điểm cốt yếu.",
+  "tip": "pon-GÁ-mo-nos nhấn ở GÁ, có dấu vì thêm hai đại từ vào sau động từ. Nói chậm lại một chút ở từ này."
+ },
+ {
+  "id": "sp-25",
+  "cat": "Phỏng vấn & công việc",
+  "level": "B1",
+  "es": "Gracias por recibirme, encantada de estar aquí.",
+  "vi": "Cảm ơn anh/chị đã tiếp tôi, tôi rất vui được có mặt ở đây.",
+  "tip": "Câu mở đầu phỏng vấn. re-ci-BIR-me nhấn ở BIR. a-QUÍ nhấn cuối, có dấu."
+ },
+ {
+  "id": "sp-26",
+  "cat": "Phỏng vấn & công việc",
+  "level": "B2",
+  "es": "Me licencié en Lengua Española hace dos años.",
+  "vi": "Tôi tốt nghiệp ngành Ngữ văn Tây Ban Nha hai năm trước.",
+  "tip": "li-cen-CIÉ nhấn cuối, có dấu, là quá khứ đơn ngôi yo. Es-pa-ÑO-la nhấn ở ÑO."
+ },
+ {
+  "id": "sp-27",
+  "cat": "Phỏng vấn & công việc",
+  "level": "B2",
+  "es": "He trabajado como intérprete en ferias comerciales.",
+  "vi": "Tôi đã làm phiên dịch tại các hội chợ thương mại.",
+  "tip": "in-TÉR-pre-te nhấn ở TÉR, có dấu. Đừng đọc thành «in-ter-PRE-te»."
+ },
+ {
+  "id": "sp-28",
+  "cat": "Phỏng vấn & công việc",
+  "level": "B2",
+  "es": "Mi mayor fortaleza es trabajar bajo presión.",
+  "vi": "Điểm mạnh nhất của tôi là làm việc dưới áp lực.",
+  "tip": "for-ta-LE-za nhấn ở LE. pre-SIÓN nhấn cuối. Hai chữ «j» trong «trabajar bajo» đều đọc /kh/."
+ },
+ {
+  "id": "sp-29",
+  "cat": "Phỏng vấn & công việc",
+  "level": "B2",
+  "es": "Aún tengo que mejorar mi velocidad al traducir.",
+  "vi": "Tôi vẫn cần cải thiện tốc độ khi dịch.",
+  "tip": "Cách nói điểm yếu mà vẫn tích cực. ve-lo-ci-DAD nhấn cuối; chữ «d» cuối từ đọc rất nhẹ, gần như mất."
+ },
+ {
+  "id": "sp-30",
+  "cat": "Phỏng vấn & công việc",
+  "level": "B2",
+  "es": "Me interesa el puesto porque combina idiomas y economía.",
+  "vi": "Tôi hứng thú với vị trí này vì nó kết hợp ngoại ngữ và kinh tế.",
+  "tip": "e-co-no-MÍ-a nhấn ở MÍ, có dấu, ba âm tiết cuối tách rõ. i-DIO-mas nhấn giữa."
+ },
+ {
+  "id": "sp-31",
+  "cat": "Phỏng vấn & công việc",
+  "level": "B2",
+  "es": "Estoy disponible a partir del mes que viene.",
+  "vi": "Tôi có thể bắt đầu từ tháng sau.",
+  "tip": "dis-po-NI-ble nhấn ở NI. Nối «a partir del» liền một hơi: a-par-TIR-del."
+ },
+ {
+  "id": "sp-32",
+  "cat": "Phỏng vấn & công việc",
+  "level": "C1",
+  "es": "Quedo a la espera de su respuesta. Muchas gracias.",
+  "vi": "Tôi xin chờ phản hồi của anh/chị. Cảm ơn rất nhiều.",
+  "tip": "Câu kết trang trọng, dùng cả khi viết thư. res-PUES-ta nhấn giữa. Hạ giọng ở câu cuối."
+ },
+ {
+  "id": "sp-33",
+  "cat": "Thành ngữ thông dụng",
+  "level": "B1",
+  "es": "Estoy hecho polvo.",
+  "vi": "Tôi rã rời hết sức.",
+  "tip": "Nữ nói «hecha». «h» câm nên đọc «E-cho». POL-vo nhấn âm đầu. Nghĩa đen là «bị nghiền thành bụi»."
+ },
+ {
+  "id": "sp-34",
+  "cat": "Thành ngữ thông dụng",
+  "level": "B2",
+  "es": "Esto no tiene ni pies ni cabeza.",
+  "vi": "Chuyện này đầu chẳng ra đầu, đuôi chẳng ra đuôi.",
+  "tip": "Nhấn đều hai lần «ni» để tạo nhịp đối. ca-BE-za nhấn giữa."
+ },
+ {
+  "id": "sp-35",
+  "cat": "Thành ngữ thông dụng",
+  "level": "B2",
+  "es": "Me ha costado un ojo de la cara.",
+  "vi": "Cái đó làm tôi tốn cả gia tài.",
+  "tip": "O-jo nhấn âm đầu, «j» đọc /kh/. Nói hơi chậm ở «un ojo de la cara» để giữ sức nặng của thành ngữ."
+ },
+ {
+  "id": "sp-36",
+  "cat": "Thành ngữ thông dụng",
+  "level": "A2",
+  "es": "Más vale tarde que nunca.",
+  "vi": "Thà muộn còn hơn không bao giờ.",
+  "tip": "Tục ngữ có nhịp bốn phách: MÁS · VA-le · TAR-de · que-NUN-ca. Giữ nhịp thì nghe rất tự nhiên."
+ },
+ {
+  "id": "sp-37",
+  "cat": "Thành ngữ thông dụng",
+  "level": "B2",
+  "es": "Se me ha ido el santo al cielo.",
+  "vi": "Tôi quên mất mình đang nói gì rồi.",
+  "tip": "Dùng khi đang nói mà mất mạch. Nối «ha ido el» thành một chuỗi nguyên âm: «a-I-doel»."
+ },
+ {
+  "id": "sp-38",
+  "cat": "Thành ngữ thông dụng",
+  "level": "B1",
+  "es": "Hoy estoy en las nubes.",
+  "vi": "Hôm nay đầu tôi cứ để trên mây.",
+  "tip": "NU-bes nhấn âm đầu. «b» đọc mềm, gần như «v» nhẹ."
+ },
+ {
+  "id": "sp-39",
+  "cat": "Thành ngữ thông dụng",
+  "level": "B2",
+  "es": "Has dado en el clavo.",
+  "vi": "Bạn nói đúng trọng tâm rồi.",
+  "tip": "Nghĩa đen là «đóng đúng vào đinh». CLA-vo nhấn âm đầu; cụm «cl» đọc liền, đừng chèn nguyên âm vào giữa."
+ },
+ {
+  "id": "sp-40",
+  "cat": "Thành ngữ thông dụng",
+  "level": "B2",
+  "es": "No hay mal que por bien no venga.",
+  "vi": "Trong cái dở luôn có cái hay.",
+  "tip": "Tục ngữ quen thuộc. «hay» đọc «ai», h câm. Giữ giọng đều, hạ ở «venga»."
+ }
+];
+
+/* ---------- NEWS_DATA: kho bài Đọc Báo ----------
+   { id, title, cat ("Xã hội"|"Công nghệ"|"Văn hóa"|"Kinh tế"), level, dateline, lead,
+     paras:[{ es, vi }], vocab:[{ es, art, pos, vi, ex:{es,vi} }],
+     quiz:[{ q, o[], a, why }], note }
+   Bấm vào từ trong bài sẽ tra theo thứ tự: vocab của bài → VEXACT → bảng chia động từ → GLOSS_DATA. */
+const NEWS_DATA = [
+ {
+  "id": "nw-01",
+  "title": "Los pueblos que vuelven a tener escuela",
+  "cat": "Xã hội",
+  "level": "B1",
+  "dateline": "TERUEL",
+  "lead": "Catorce escuelas rurales han reabierto en la región desde el curso pasado, impulsadas por familias jóvenes que trabajan a distancia.",
+  "paras": [
+   {
+    "es": "La escuela de Valdecilla llevaba once años cerrada. Este septiembre ha vuelto a abrir con nueve alumnos, cinco de ellos hijos de familias que se instalaron en el pueblo durante los últimos dos años.",
+    "vi": "Trường làng Valdecilla đã đóng cửa mười một năm. Tháng Chín này trường mở lại với chín học sinh, trong đó năm em là con của những gia đình chuyển về làng trong hai năm qua."
+   },
+   {
+    "es": "El caso no es único. Según el recuento de la Federación de Municipios Pequeños, catorce escuelas rurales han reabierto en la región desde el curso pasado, casi todas con menos de quince alumnos y una sola maestra para varios niveles.",
+    "vi": "Đây không phải trường hợp duy nhất. Theo thống kê của Liên đoàn Các xã Nhỏ, mười bốn trường làng trong vùng đã mở lại từ năm học trước, gần như tất cả đều dưới mười lăm học sinh và chỉ một cô giáo dạy nhiều trình độ."
+   },
+   {
+    "es": "Detrás del cambio hay dos movimientos que coinciden. Por un lado, familias jóvenes que buscan alquileres más baratos y pueden trabajar a distancia. Por otro, ayuntamientos que ofrecen casa, trámites rápidos y, en algunos casos, una ayuda de mil euros por hijo escolarizado.",
+    "vi": "Đằng sau thay đổi này có hai dòng chảy trùng nhau. Một bên là những gia đình trẻ tìm nhà thuê rẻ hơn và có thể làm việc từ xa. Bên kia là các chính quyền xã đưa ra nhà ở, thủ tục nhanh và, ở một số nơi, khoản hỗ trợ một nghìn euro cho mỗi đứa trẻ đi học."
+   },
+   {
+    "es": "No todo es sencillo. La maestra de Valdecilla da clase a niños de cuatro a once años en la misma aula y reconoce que prepara el material hasta los domingos. «Lo que ganamos en atención individual lo perdemos en recursos», explica.",
+    "vi": "Không phải mọi thứ đều dễ. Cô giáo ở Valdecilla dạy trẻ từ bốn đến mười một tuổi trong cùng một lớp và thừa nhận cô soạn bài đến cả ngày Chủ nhật. «Cái chúng tôi được ở sự quan tâm từng em thì chúng tôi mất ở điều kiện vật chất», cô giải thích."
+   },
+   {
+    "es": "Los padres, en cambio, hablan de un cambio de vida. «Mi hija tarda cuatro minutos en llegar al colegio y conoce a todos los vecinos», cuenta un vecino llegado de la ciudad. La duda, admite, es qué pasará cuando los niños lleguen al instituto: el más cercano está a cuarenta kilómetros.",
+    "vi": "Ngược lại, các bậc cha mẹ nói về một sự đổi đời. «Con tôi đi bốn phút là tới trường và biết hết người trong làng», một cư dân từ thành phố chuyển về kể. Điều băn khoăn, anh thừa nhận, là chuyện gì sẽ xảy ra khi các cháu lên cấp trung học: trường gần nhất cách đây bốn mươi kilômét."
+   }
+  ],
+  "vocab": [
+   {
+    "es": "reabrir",
+    "art": "",
+    "pos": "v.",
+    "vi": "mở lại",
+    "ex": {
+     "es": "La escuela ha vuelto a abrir con nueve alumnos.",
+     "vi": "Trường đã mở lại với chín học sinh."
+    }
+   },
+   {
+    "es": "recuento",
+    "art": "el",
+    "pos": "n.m.",
+    "vi": "bản thống kê, việc kiểm đếm",
+    "ex": {
+     "es": "Según el recuento de la Federación, son catorce escuelas.",
+     "vi": "Theo thống kê của Liên đoàn, có mười bốn trường."
+    }
+   },
+   {
+    "es": "alquiler",
+    "art": "el",
+    "pos": "n.m.",
+    "vi": "tiền thuê nhà, việc thuê",
+    "ex": {
+     "es": "Buscan alquileres más baratos fuera de la ciudad.",
+     "vi": "Họ tìm nhà thuê rẻ hơn ở ngoài thành phố."
+    }
+   },
+   {
+    "es": "trabajar a distancia",
+    "art": "",
+    "pos": "cụm",
+    "vi": "làm việc từ xa",
+    "ex": {
+     "es": "Puede trabajar a distancia tres días a la semana.",
+     "vi": "Anh ấy có thể làm việc từ xa ba ngày một tuần."
+    }
+   },
+   {
+    "es": "trámite",
+    "art": "el",
+    "pos": "n.m.",
+    "vi": "thủ tục hành chính",
+    "ex": {
+     "es": "El ayuntamiento promete trámites rápidos.",
+     "vi": "Chính quyền xã hứa làm thủ tục nhanh."
+    }
+   },
+   {
+    "es": "escolarizado",
+    "art": "",
+    "pos": "adj.",
+    "vi": "đã nhập học, đang đi học",
+    "ex": {
+     "es": "Dan mil euros por hijo escolarizado.",
+     "vi": "Họ cho một nghìn euro mỗi đứa trẻ đi học."
+    }
+   },
+   {
+    "es": "aula",
+    "art": "el",
+    "pos": "n.f.",
+    "vi": "lớp học, phòng học",
+    "ex": {
+     "es": "Todos los niveles comparten la misma aula.",
+     "vi": "Tất cả các trình độ học chung một lớp."
+    }
+   },
+   {
+    "es": "recursos",
+    "art": "los",
+    "pos": "n.m.pl",
+    "vi": "điều kiện vật chất, nguồn lực",
+    "ex": {
+     "es": "Lo que perdemos es recursos, no atención.",
+     "vi": "Cái chúng tôi mất là điều kiện vật chất, không phải sự quan tâm."
+    }
+   },
+   {
+    "es": "instituto",
+    "art": "el",
+    "pos": "n.m.",
+    "vi": "trường trung học (ở Tây Ban Nha)",
+    "ex": {
+     "es": "El instituto más cercano está a cuarenta kilómetros.",
+     "vi": "Trường trung học gần nhất cách bốn mươi kilômét."
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "q": "¿Cuántos alumnos tiene la escuela de Valdecilla este curso?",
+    "o": [
+     "Cinco",
+     "Nueve",
+     "Quince"
+    ],
+    "a": 1,
+    "why": "Bài viết rõ: mở lại với chín học sinh, trong đó năm em là con các gia đình mới đến."
+   },
+   {
+    "q": "¿Qué dos factores explican las reaperturas?",
+    "o": [
+     "El turismo y las ayudas europeas",
+     "Los alquileres baratos junto al trabajo a distancia, y las ayudas municipales",
+     "La construcción de nuevas carreteras"
+    ],
+    "a": 1,
+    "why": "«Por un lado, familias jóvenes… pueden trabajar a distancia. Por otro, ayuntamientos que ofrecen casa, trámites rápidos y… una ayuda»."
+   },
+   {
+    "q": "¿Cuál es la principal duda de los padres?",
+    "o": [
+     "Que la maestra se marche del pueblo",
+     "Qué pasará cuando los niños lleguen al instituto",
+     "Que el ayuntamiento retire la ayuda"
+    ],
+    "a": 1,
+    "why": "Đoạn cuối: trường trung học gần nhất cách bốn mươi kilômét."
+   }
+  ],
+  "note": "Bài báo mô phỏng do Solite biên soạn để luyện đọc. Tên địa phương, tổ chức và số liệu là giả định."
+ },
+ {
+  "id": "nw-02",
+  "title": "Mayores y estudiantes bajo el mismo techo",
+  "cat": "Xã hội",
+  "level": "B2",
+  "dateline": "VALENCIA",
+  "lead": "Un programa de convivencia intergeneracional funciona ya en once ciudades: alojamiento barato a cambio de compañía, nunca de cuidados médicos.",
+  "paras": [
+   {
+    "es": "Rosa tiene ochenta y dos años y una casa de cuatro habitaciones que se le había quedado grande. Desde octubre comparte dos de ellas con dos estudiantes de Enfermería que pagan ciento cincuenta euros al mes.",
+    "vi": "Bà Rosa tám mươi hai tuổi và có một căn nhà bốn phòng đã trở nên quá rộng với bà. Từ tháng Mười, bà cho hai sinh viên ngành Điều dưỡng ở hai phòng với giá một trăm năm mươi euro một tháng."
+   },
+   {
+    "es": "El programa que los ha juntado funciona en once ciudades y se basa en un intercambio sencillo: alquiler muy por debajo del mercado a cambio de compañía y de algunas horas de ayuda a la semana, nunca cuidados médicos.",
+    "vi": "Chương trình kết nối họ đang hoạt động ở mười một thành phố và dựa trên một sự trao đổi đơn giản: tiền thuê thấp hơn giá thị trường rất nhiều, đổi lại là sự có người bên cạnh và vài giờ giúp việc mỗi tuần, tuyệt đối không phải chăm sóc y tế."
+   },
+   {
+    "es": "La coordinadora del proyecto insiste en ese límite. «No somos un servicio sanitario ni queremos sustituirlo. Si una persona necesita atención profesional, esto no le sirve», advierte.",
+    "vi": "Người phụ trách dự án nhấn mạnh giới hạn đó. «Chúng tôi không phải dịch vụ y tế và cũng không muốn thay thế nó. Nếu một người cần sự chăm sóc chuyên môn thì cách này không giúp được», bà cảnh báo."
+   },
+   {
+    "es": "Los resultados que publica la entidad son prudentes pero constantes: de las ciento noventa convivencias iniciadas en los últimos tres años, el setenta y ocho por ciento ha llegado al final del curso. Los casos que fracasan suelen romperse en las primeras semanas, casi siempre por horarios incompatibles.",
+    "vi": "Kết quả mà tổ chức này công bố thì dè dặt nhưng đều đặn: trong một trăm chín mươi trường hợp sống chung bắt đầu trong ba năm qua, bảy mươi tám phần trăm đã đi hết năm học. Những ca thất bại thường đổ vỡ ngay mấy tuần đầu, gần như luôn vì giờ sinh hoạt lệch nhau."
+   },
+   {
+    "es": "Lo que ni Rosa ni los estudiantes esperaban era el efecto secundario. «Yo he aprendido a usar el móvil para todo y ellos han aprendido a cocinar de verdad», resume ella. «Y he vuelto a cenar acompañada, que no es poco».",
+    "vi": "Điều mà cả bà Rosa lẫn hai sinh viên đều không ngờ là hiệu ứng kèm theo. «Tôi học được cách dùng điện thoại cho mọi việc, còn các cháu học được nấu ăn tử tế», bà tóm lại. «Và tôi được ăn tối có người bên cạnh, thế đã là nhiều rồi»."
+   }
+  ],
+  "vocab": [
+   {
+    "es": "quedarse grande",
+    "art": "",
+    "pos": "cụm",
+    "vi": "trở nên quá rộng, quá sức với ai",
+    "ex": {
+     "es": "La casa se le había quedado grande.",
+     "vi": "Căn nhà đã trở nên quá rộng với bà."
+    }
+   },
+   {
+    "es": "convivencia",
+    "art": "la",
+    "pos": "n.f.",
+    "vi": "việc chung sống",
+    "ex": {
+     "es": "La convivencia duró todo el curso.",
+     "vi": "Việc chung sống kéo dài suốt năm học."
+    }
+   },
+   {
+    "es": "por debajo del mercado",
+    "art": "",
+    "pos": "cụm",
+    "vi": "thấp hơn giá thị trường",
+    "ex": {
+     "es": "Paga un alquiler muy por debajo del mercado.",
+     "vi": "Cô ấy trả tiền thuê thấp hơn giá thị trường rất nhiều."
+    }
+   },
+   {
+    "es": "a cambio de",
+    "art": "",
+    "pos": "cụm",
+    "vi": "để đổi lấy",
+    "ex": {
+     "es": "Ayuda unas horas a cambio de alojamiento.",
+     "vi": "Cô ấy giúp vài giờ để đổi lấy chỗ ở."
+    }
+   },
+   {
+    "es": "sustituir",
+    "art": "",
+    "pos": "v.",
+    "vi": "thay thế",
+    "ex": {
+     "es": "No queremos sustituir al servicio sanitario.",
+     "vi": "Chúng tôi không muốn thay thế dịch vụ y tế."
+    }
+   },
+   {
+    "es": "entidad",
+    "art": "la",
+    "pos": "n.f.",
+    "vi": "tổ chức, đơn vị",
+    "ex": {
+     "es": "La entidad publica sus datos cada año.",
+     "vi": "Tổ chức này công bố số liệu mỗi năm."
+    }
+   },
+   {
+    "es": "fracasar",
+    "art": "",
+    "pos": "v.",
+    "vi": "thất bại",
+    "ex": {
+     "es": "Los casos que fracasan se rompen al principio.",
+     "vi": "Những ca thất bại đổ vỡ ngay từ đầu."
+    }
+   },
+   {
+    "es": "incompatible",
+    "art": "",
+    "pos": "adj.",
+    "vi": "không tương thích, lệch nhau",
+    "ex": {
+     "es": "Tenían horarios incompatibles.",
+     "vi": "Họ có giờ sinh hoạt lệch nhau."
+    }
+   },
+   {
+    "es": "efecto secundario",
+    "art": "el",
+    "pos": "n.m.",
+    "vi": "tác dụng kèm theo, hệ quả phụ",
+    "ex": {
+     "es": "El efecto secundario fue aprender el uno del otro.",
+     "vi": "Hệ quả kèm theo là họ học được từ nhau."
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "q": "¿Qué reciben los mayores en este programa?",
+    "o": [
+     "Cuidados médicos a domicilio",
+     "Compañía y algunas horas de ayuda",
+     "Una pensión complementaria"
+    ],
+    "a": 1,
+    "why": "Trao đổi là: thuê rẻ đổi lấy «compañía y… algunas horas de ayuda a la semana, nunca cuidados médicos»."
+   },
+   {
+    "q": "¿Cuántas convivencias llegaron al final del curso?",
+    "o": [
+     "El 78 %",
+     "El 190 %",
+     "El 11 %"
+    ],
+    "a": 0,
+    "why": "«El setenta y ocho por ciento ha llegado al final del curso»; 190 là tổng số ca, 11 là số thành phố."
+   },
+   {
+    "q": "¿Cuál es la causa más frecuente de los fracasos?",
+    "o": [
+     "Problemas de dinero",
+     "Horarios incompatibles",
+     "La distancia a la universidad"
+    ],
+    "a": 1,
+    "why": "«Casi siempre por horarios incompatibles»."
+   }
+  ],
+  "note": "Bài báo mô phỏng do Solite biên soạn để luyện đọc. Nhân vật, tổ chức và số liệu là giả định."
+ },
+ {
+  "id": "nw-03",
+  "title": "Una aplicación para no quedarse sin agua en la ciudad",
+  "cat": "Công nghệ",
+  "level": "B1",
+  "dateline": "SEVILLA",
+  "lead": "Un grupo de estudiantes ha creado un mapa colaborativo de fuentes públicas que avisa al servicio municipal cuando una está averiada.",
+  "paras": [
+   {
+    "es": "Un grupo de estudiantes de Informática ha presentado una aplicación que localiza las fuentes de agua potable de la ciudad y avisa cuando una de ellas está averiada.",
+    "vi": "Một nhóm sinh viên Tin học đã giới thiệu một ứng dụng định vị các vòi nước uống công cộng trong thành phố và báo khi có vòi bị hỏng."
+   },
+   {
+    "es": "La idea nació el verano pasado, durante una ola de calor. «Íbamos en bici y tardamos media hora en encontrar una fuente que funcionara», cuenta uno de los autores. Esa misma semana empezaron a apuntar en un mapa las que encontraban.",
+    "vi": "Ý tưởng nảy ra mùa hè năm ngoái, trong một đợt nắng nóng. «Chúng tôi đạp xe và mất nửa tiếng mới tìm được một vòi còn hoạt động», một trong các tác giả kể. Ngay tuần đó họ bắt đầu ghi lên bản đồ những vòi mình gặp."
+   },
+   {
+    "es": "Hoy la aplicación recoge trescientas cuarenta fuentes, cien de ellas añadidas por los propios usuarios. Cualquiera puede marcar una fuente como estropeada; cuando tres personas distintas la señalan, el aviso se envía al servicio municipal de mantenimiento.",
+    "vi": "Hiện ứng dụng thu thập ba trăm bốn mươi vòi nước, trong đó một trăm vòi do chính người dùng thêm vào. Ai cũng có thể đánh dấu một vòi là hỏng; khi ba người khác nhau cùng báo, thông tin sẽ được gửi tới đơn vị bảo trì của thành phố."
+   },
+   {
+    "es": "El ayuntamiento, que al principio no participaba, ha acabado firmando un acuerdo para recibir esos avisos. Según los datos del propio servicio, el tiempo medio de reparación ha bajado de doce a cinco días.",
+    "vi": "Chính quyền thành phố, ban đầu không tham gia, cuối cùng đã ký một thỏa thuận để nhận các thông báo đó. Theo số liệu của chính đơn vị này, thời gian sửa chữa trung bình đã giảm từ mười hai xuống năm ngày."
+   },
+   {
+    "es": "Los autores han publicado el código para que otras ciudades lo copien, y aseguran que no piensan cobrar. Su único problema, dicen entre risas, es que ahora tienen que mantenerla mientras estudian para los exámenes.",
+    "vi": "Nhóm tác giả đã công bố mã nguồn để các thành phố khác dùng lại, và khẳng định không định thu phí. Vấn đề duy nhất của họ, họ nói mà cười, là bây giờ phải vừa duy trì ứng dụng vừa ôn thi."
+   }
+  ],
+  "vocab": [
+   {
+    "es": "fuente",
+    "art": "la",
+    "pos": "n.f.",
+    "vi": "vòi nước công cộng; nguồn (tin)",
+    "ex": {
+     "es": "La aplicación localiza las fuentes de agua potable.",
+     "vi": "Ứng dụng định vị các vòi nước uống."
+    }
+   },
+   {
+    "es": "agua potable",
+    "art": "el",
+    "pos": "n.f.",
+    "vi": "nước uống được",
+    "ex": {
+     "es": "No todas las fuentes dan agua potable.",
+     "vi": "Không phải vòi nào cũng cho nước uống được."
+    }
+   },
+   {
+    "es": "averiado",
+    "art": "",
+    "pos": "adj.",
+    "vi": "bị hỏng (máy, thiết bị)",
+    "ex": {
+     "es": "Avisa cuando una fuente está averiada.",
+     "vi": "Ứng dụng báo khi có vòi bị hỏng."
+    }
+   },
+   {
+    "es": "ola de calor",
+    "art": "la",
+    "pos": "n.f.",
+    "vi": "đợt nắng nóng",
+    "ex": {
+     "es": "La idea nació durante una ola de calor.",
+     "vi": "Ý tưởng nảy ra trong một đợt nắng nóng."
+    }
+   },
+   {
+    "es": "estropeado",
+    "art": "",
+    "pos": "adj.",
+    "vi": "bị hư, bị hỏng",
+    "ex": {
+     "es": "Cualquiera puede marcar una fuente como estropeada.",
+     "vi": "Ai cũng có thể đánh dấu một vòi là hỏng."
+    }
+   },
+   {
+    "es": "mantenimiento",
+    "art": "el",
+    "pos": "n.m.",
+    "vi": "việc bảo trì",
+    "ex": {
+     "es": "El aviso llega al servicio de mantenimiento.",
+     "vi": "Thông báo đến bộ phận bảo trì."
+    }
+   },
+   {
+    "es": "firmar un acuerdo",
+    "art": "",
+    "pos": "cụm",
+    "vi": "ký một thỏa thuận",
+    "ex": {
+     "es": "El ayuntamiento ha firmado un acuerdo con ellos.",
+     "vi": "Chính quyền đã ký thỏa thuận với họ."
+    }
+   },
+   {
+    "es": "tiempo medio",
+    "art": "el",
+    "pos": "n.m.",
+    "vi": "thời gian trung bình",
+    "ex": {
+     "es": "El tiempo medio de reparación ha bajado.",
+     "vi": "Thời gian sửa chữa trung bình đã giảm."
+    }
+   },
+   {
+    "es": "cobrar",
+    "art": "",
+    "pos": "v.",
+    "vi": "thu tiền, lấy phí",
+    "ex": {
+     "es": "Aseguran que no piensan cobrar.",
+     "vi": "Họ khẳng định không định thu phí."
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "q": "¿Cuántas fuentes han añadido los propios usuarios?",
+    "o": [
+     "Trescientas cuarenta",
+     "Cien",
+     "Tres"
+    ],
+    "a": 1,
+    "why": "Tổng là 340 vòi, trong đó 100 do người dùng thêm; số 3 là số người cần báo để gửi cảnh báo."
+   },
+   {
+    "q": "¿Qué pasa cuando tres personas marcan la misma fuente?",
+    "o": [
+     "La fuente se cierra",
+     "El aviso llega al servicio de mantenimiento",
+     "La aplicación borra la fuente del mapa"
+    ],
+    "a": 1,
+    "why": "«Cuando tres personas distintas la señalan, el aviso se envía al servicio municipal de mantenimiento»."
+   },
+   {
+    "q": "¿Qué ha cambiado desde el acuerdo con el ayuntamiento?",
+    "o": [
+     "El tiempo medio de reparación bajó de doce a cinco días",
+     "La aplicación empezó a cobrar",
+     "El ayuntamiento gestiona ahora la aplicación"
+    ],
+    "a": 0,
+    "why": "Số liệu của chính đơn vị thành phố: từ 12 ngày xuống 5 ngày."
+   }
+  ],
+  "note": "Bài báo mô phỏng do Solite biên soạn để luyện đọc. Dự án và số liệu là giả định."
+ },
+ {
+  "id": "nw-04",
+  "title": "¿Sustituirá la máquina al intérprete?",
+  "cat": "Công nghệ",
+  "level": "B2",
+  "dateline": "MADRID",
+  "lead": "Los profesionales de la lengua reunidos esta semana coinciden en que el oficio no desaparece, pero sí cambia de encargo.",
+  "paras": [
+   {
+    "es": "La traducción automática ha dejado de ser un chiste. Los sistemas actuales resuelven en segundos un manual técnico con una precisión que hace diez años parecía lejana. La pregunta ya no es si funcionan, sino para qué.",
+    "vi": "Dịch máy đã không còn là chuyện đáng cười. Các hệ thống hiện nay xử lý một tài liệu kỹ thuật trong vài giây với độ chính xác mà mười năm trước còn xa vời. Câu hỏi giờ không còn là chúng có chạy được không, mà là chạy để làm gì."
+   },
+   {
+    "es": "En el congreso anual de profesionales de la lengua celebrado esta semana, el diagnóstico fue menos catastrofista de lo esperado. La mayoría de los asistentes reconoció usar herramientas automáticas a diario, sobre todo como primer borrador.",
+    "vi": "Tại hội nghị thường niên của giới làm nghề ngôn ngữ tổ chức tuần này, nhận định đưa ra ít bi quan hơn người ta tưởng. Phần lớn người tham dự thừa nhận dùng công cụ tự động hằng ngày, chủ yếu để làm bản nháp đầu tiên."
+   },
+   {
+    "es": "Lo que cambia es el encargo. «Antes me pedían traducir; ahora me piden revisar, y me piden que responda por el resultado», explicó una traductora jurada con veinte años de oficio. Ese tipo de trabajo, llamado posedición, ya supone buena parte de la facturación del sector.",
+    "vi": "Cái thay đổi là nội dung đơn hàng. «Trước họ nhờ tôi dịch; bây giờ họ nhờ tôi soát, và yêu cầu tôi chịu trách nhiệm về kết quả», một dịch giả công chứng hai mươi năm trong nghề giải thích. Loại việc đó, gọi là hậu biên tập, nay đã chiếm phần lớn doanh thu của ngành."
+   },
+   {
+    "es": "La interpretación simultánea resiste mejor. La máquina falla donde el idioma depende del contexto: una ironía, un chiste local, una pausa que significa desacuerdo. También falla cuando el orador se corrige a media frase, algo que ocurre constantemente en una negociación real.",
+    "vi": "Dịch đồng thời thì trụ vững hơn. Máy hỏng ở chỗ ngôn ngữ phụ thuộc vào ngữ cảnh: một câu nói ngược, một câu đùa địa phương, một khoảng lặng mang nghĩa không đồng tình. Máy cũng hỏng khi người nói tự sửa giữa câu, điều xảy ra liên tục trong một cuộc đàm phán thật."
+   },
+   {
+    "es": "La conclusión del encuentro fue poco heroica y bastante práctica: quien domine la herramienta y además sepa juzgar su resultado tendrá trabajo; quien compita con ella en velocidad y precio, probablemente no.",
+    "vi": "Kết luận của hội nghị không hào hùng mà khá thực tế: ai thạo công cụ và đồng thời biết đánh giá kết quả của nó thì sẽ có việc; ai đua với nó về tốc độ và giá cả thì có lẽ không."
+   }
+  ],
+  "vocab": [
+   {
+    "es": "traducción automática",
+    "art": "la",
+    "pos": "n.f.",
+    "vi": "dịch máy, dịch tự động",
+    "ex": {
+     "es": "La traducción automática ya no es un chiste.",
+     "vi": "Dịch máy giờ không còn là chuyện đáng cười."
+    }
+   },
+   {
+    "es": "precisión",
+    "art": "la",
+    "pos": "n.f.",
+    "vi": "độ chính xác",
+    "ex": {
+     "es": "Resuelve el manual con una precisión notable.",
+     "vi": "Nó xử lý tài liệu với độ chính xác đáng kể."
+    }
+   },
+   {
+    "es": "catastrofista",
+    "art": "",
+    "pos": "adj.",
+    "vi": "bi quan thái quá, tô vẽ thảm họa",
+    "ex": {
+     "es": "El diagnóstico fue menos catastrofista de lo esperado.",
+     "vi": "Nhận định ít bi quan hơn người ta tưởng."
+    }
+   },
+   {
+    "es": "borrador",
+    "art": "el",
+    "pos": "n.m.",
+    "vi": "bản nháp",
+    "ex": {
+     "es": "Usan la máquina como primer borrador.",
+     "vi": "Họ dùng máy để làm bản nháp đầu."
+    }
+   },
+   {
+    "es": "encargo",
+    "art": "el",
+    "pos": "n.m.",
+    "vi": "đơn hàng, việc được đặt làm",
+    "ex": {
+     "es": "Lo que cambia es el encargo, no el oficio.",
+     "vi": "Cái thay đổi là đơn hàng, không phải cái nghề."
+    }
+   },
+   {
+    "es": "traductor jurado",
+    "art": "el",
+    "pos": "n.m.",
+    "vi": "dịch giả công chứng, dịch thuật tuyên thệ",
+    "ex": {
+     "es": "Habló una traductora jurada con veinte años de oficio.",
+     "vi": "Một dịch giả công chứng hai mươi năm trong nghề đã phát biểu."
+    }
+   },
+   {
+    "es": "posedición",
+    "art": "la",
+    "pos": "n.f.",
+    "vi": "hậu biên tập (soát bản dịch máy)",
+    "ex": {
+     "es": "La posedición supone buena parte de la facturación.",
+     "vi": "Hậu biên tập chiếm phần lớn doanh thu."
+    }
+   },
+   {
+    "es": "facturación",
+    "art": "la",
+    "pos": "n.f.",
+    "vi": "doanh thu, tổng số hóa đơn",
+    "ex": {
+     "es": "Ese trabajo ya es buena parte de la facturación del sector.",
+     "vi": "Việc đó nay đã là phần lớn doanh thu của ngành."
+    }
+   },
+   {
+    "es": "interpretación simultánea",
+    "art": "la",
+    "pos": "n.f.",
+    "vi": "phiên dịch đồng thời",
+    "ex": {
+     "es": "La interpretación simultánea resiste mejor.",
+     "vi": "Phiên dịch đồng thời trụ vững hơn."
+    }
+   },
+   {
+    "es": "a media frase",
+    "art": "",
+    "pos": "cụm",
+    "vi": "giữa câu, khi câu còn chưa hết",
+    "ex": {
+     "es": "El orador se corrige a media frase.",
+     "vi": "Người nói tự sửa giữa câu."
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Según los asistentes, ¿para qué usan sobre todo la traducción automática?",
+    "o": [
+     "Para entregar el trabajo final",
+     "Como primer borrador",
+     "Solo para textos literarios"
+    ],
+    "a": 1,
+    "why": "«Reconoció usar herramientas automáticas a diario, sobre todo como primer borrador»."
+   },
+   {
+    "q": "¿Qué es la posedición?",
+    "o": [
+     "Traducir desde cero un texto técnico",
+     "Revisar y responder por un texto producido por la máquina",
+     "Interpretar en congresos internacionales"
+    ],
+    "a": 1,
+    "why": "Dịch giả nói: trước là dịch, nay là soát và chịu trách nhiệm về kết quả; việc đó gọi là «posedición»."
+   },
+   {
+    "q": "¿Dónde falla más la máquina, según el texto?",
+    "o": [
+     "En los manuales técnicos",
+     "Cuando el idioma depende del contexto",
+     "En los textos con muchas cifras"
+    ],
+    "a": 1,
+    "why": "«La máquina falla donde el idioma depende del contexto: una ironía, un chiste local, una pausa…»."
+   }
+  ],
+  "note": "Bài báo mô phỏng do Solite biên soạn để luyện đọc. Hội nghị, nhân vật và số liệu là giả định."
+ },
+ {
+  "id": "nw-05",
+  "title": "El cine en versión original gana terreno",
+  "cat": "Văn hóa",
+  "level": "B1",
+  "dateline": "BILBAO",
+  "lead": "Una de cada cuatro sesiones en las capitales de provincia se proyecta ya sin doblar, impulsada por la costumbre de elegir idioma en las plataformas.",
+  "paras": [
+   {
+    "es": "Hace diez años, ver una película subtitulada en España era cosa de cines pequeños y de ciudades grandes. Hoy, una de cada cuatro sesiones en las capitales de provincia se proyecta en versión original.",
+    "vi": "Mười năm trước, xem phim có phụ đề ở Tây Ban Nha là chuyện của các rạp nhỏ và thành phố lớn. Nay, một trong bốn suất chiếu ở các thủ phủ tỉnh được chiếu nguyên bản."
+   },
+   {
+    "es": "El cambio viene de las plataformas. Muchos espectadores se han acostumbrado a elegir idioma con un botón y luego piden lo mismo en la sala. Los cines han respondido, aunque con cautela: la versión original sigue llenando menos butacas que la doblada.",
+    "vi": "Thay đổi này đến từ các nền tảng trực tuyến. Nhiều khán giả đã quen chọn ngôn ngữ bằng một nút bấm rồi đòi hỏi điều tương tự khi vào rạp. Các rạp đã đáp lại, dù còn dè dặt: bản nguyên gốc vẫn lấp được ít ghế hơn bản lồng tiếng."
+   },
+   {
+    "es": "Los profesores de idiomas lo celebran. Varios institutos han empezado a organizar sesiones con subtítulos en el idioma original, una fórmula que, según los estudios de aprendizaje, ayuda más que el subtítulo traducido.",
+    "vi": "Giáo viên ngoại ngữ thì hoan nghênh. Nhiều trường trung học đã bắt đầu tổ chức các suất chiếu có phụ đề bằng chính ngôn ngữ gốc, một cách làm mà theo các nghiên cứu về học tập thì giúp ích hơn phụ đề dịch."
+   },
+   {
+    "es": "El doblaje, sin embargo, no está en peligro. España tiene una industria de voces con décadas de prestigio y un público fiel, sobre todo entre los mayores de cincuenta años y en las películas infantiles.",
+    "vi": "Tuy vậy, nghề lồng tiếng không hề lâm nguy. Tây Ban Nha có một ngành thu tiếng với hàng chục năm uy tín và một lớp khán giả trung thành, nhất là ở nhóm trên năm mươi tuổi và ở phim thiếu nhi."
+   },
+   {
+    "es": "La discusión, al final, se parece poco a una guerra. «Lo raro era no poder elegir», resume el programador de una sala de barrio. «Ahora el espectador decide, y eso siempre es mejor negocio».",
+    "vi": "Cuộc tranh luận, rốt cuộc, chẳng giống một cuộc chiến. «Cái lạ là trước đây không được chọn», người lên lịch chiếu của một rạp trong khu phố tóm lại. «Giờ khán giả quyết định, mà như vậy thì luôn kinh doanh tốt hơn»."
+   }
+  ],
+  "vocab": [
+   {
+    "es": "versión original",
+    "art": "la",
+    "pos": "n.f.",
+    "vi": "bản nguyên gốc (không lồng tiếng)",
+    "ex": {
+     "es": "La película se proyecta en versión original.",
+     "vi": "Phim được chiếu bản nguyên gốc."
+    }
+   },
+   {
+    "es": "subtitulado",
+    "art": "",
+    "pos": "adj.",
+    "vi": "có phụ đề",
+    "ex": {
+     "es": "Prefiere ver cine subtitulado.",
+     "vi": "Cô ấy thích xem phim có phụ đề."
+    }
+   },
+   {
+    "es": "sesión",
+    "art": "la",
+    "pos": "n.f.",
+    "vi": "suất chiếu, buổi chiếu",
+    "ex": {
+     "es": "Una de cada cuatro sesiones es en versión original.",
+     "vi": "Một trong bốn suất chiếu là bản nguyên gốc."
+    }
+   },
+   {
+    "es": "espectador",
+    "art": "el",
+    "pos": "n.m.",
+    "vi": "khán giả, người xem",
+    "ex": {
+     "es": "Los espectadores quieren elegir idioma.",
+     "vi": "Khán giả muốn được chọn ngôn ngữ."
+    }
+   },
+   {
+    "es": "con cautela",
+    "art": "",
+    "pos": "cụm",
+    "vi": "một cách dè dặt, thận trọng",
+    "ex": {
+     "es": "Los cines han respondido con cautela.",
+     "vi": "Các rạp đã đáp lại một cách dè dặt."
+    }
+   },
+   {
+    "es": "butaca",
+    "art": "la",
+    "pos": "n.f.",
+    "vi": "ghế (trong rạp)",
+    "ex": {
+     "es": "La versión doblada llena más butacas.",
+     "vi": "Bản lồng tiếng lấp được nhiều ghế hơn."
+    }
+   },
+   {
+    "es": "doblaje",
+    "art": "el",
+    "pos": "n.m.",
+    "vi": "việc lồng tiếng",
+    "ex": {
+     "es": "El doblaje no está en peligro.",
+     "vi": "Nghề lồng tiếng không lâm nguy."
+    }
+   },
+   {
+    "es": "prestigio",
+    "art": "el",
+    "pos": "n.m.",
+    "vi": "uy tín",
+    "ex": {
+     "es": "Es una industria con décadas de prestigio.",
+     "vi": "Đó là một ngành có hàng chục năm uy tín."
+    }
+   },
+   {
+    "es": "público fiel",
+    "art": "el",
+    "pos": "n.m.",
+    "vi": "lớp khán giả trung thành",
+    "ex": {
+     "es": "El doblaje tiene un público fiel.",
+     "vi": "Nghề lồng tiếng có lớp khán giả trung thành."
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "q": "¿Qué proporción de sesiones se proyecta en versión original?",
+    "o": [
+     "Una de cada diez",
+     "Una de cada cuatro",
+     "La mitad"
+    ],
+    "a": 1,
+    "why": "«Una de cada cuatro sesiones en las capitales de provincia»."
+   },
+   {
+    "q": "¿Qué fórmula usan los institutos?",
+    "o": [
+     "Películas dobladas con subtítulos en español",
+     "Películas con subtítulos en el idioma original",
+     "Películas sin ningún subtítulo"
+    ],
+    "a": 1,
+    "why": "«Sesiones con subtítulos en el idioma original… ayuda más que el subtítulo traducido»."
+   },
+   {
+    "q": "¿Dónde sigue siendo fuerte el doblaje?",
+    "o": [
+     "Entre los mayores de cincuenta años y en el cine infantil",
+     "En los cines de barrio pequeños",
+     "En las plataformas de internet"
+    ],
+    "a": 0,
+    "why": "«Un público fiel, sobre todo entre los mayores de cincuenta años y en las películas infantiles»."
+   }
+  ],
+  "note": "Bài báo mô phỏng do Solite biên soạn để luyện đọc. Số liệu và lời dẫn là giả định."
+ },
+ {
+  "id": "nw-06",
+  "title": "Las librerías de barrio aguantan",
+  "cat": "Văn hóa",
+  "level": "B2",
+  "dateline": "ZARAGOZA",
+  "lead": "El número de librerías independientes crece un dos por ciento, el primer dato positivo en más de una década, aunque el centro histórico sigue perdiendo tiendas.",
+  "paras": [
+   {
+    "es": "Contra todas las previsiones, el número de librerías independientes no ha caído este año. Ha crecido un dos por ciento, el primer dato positivo desde hace más de una década.",
+    "vi": "Trái với mọi dự đoán, số hiệu sách độc lập năm nay không giảm. Nó tăng hai phần trăm, con số dương đầu tiên sau hơn một thập niên."
+   },
+   {
+    "es": "El sector no celebra demasiado. El crecimiento se explica por aperturas en barrios donde antes no había ninguna, mientras las librerías del centro histórico siguen cerrando por el precio del alquiler. Es un desplazamiento, más que una recuperación.",
+    "vi": "Ngành này không mừng quá mức. Mức tăng được lý giải bằng những hiệu sách mới mở ở các khu phố trước đây không có hiệu nào, trong khi hiệu sách ở khu trung tâm cổ vẫn đóng cửa vì giá thuê. Đó là một sự dịch chuyển, hơn là một sự phục hồi."
+   },
+   {
+    "es": "Lo que sí ha cambiado es el modelo. Las que aguantan han dejado de vivir solo del libro: organizan clubes de lectura, venden café, alquilan la sala por las tardes y encargan ejemplares en veinticuatro horas para competir con la venta por internet.",
+    "vi": "Cái thật sự đã thay đổi là mô hình. Những hiệu còn trụ được đã thôi sống chỉ bằng sách: họ mở câu lạc bộ đọc, bán cà phê, cho thuê gian phòng vào buổi chiều và đặt sách về trong hai mươi bốn giờ để cạnh tranh với bán hàng qua mạng."
+   },
+   {
+    "es": "«Aquí la gente no viene a comprar rápido, viene a que le recomendemos algo», dice la dueña de una librería abierta hace tres años en un barrio de la periferia. Su catálogo es pequeño y muy seleccionado: tres mil títulos, elegidos uno a uno.",
+    "vi": "«Ở đây người ta không đến để mua cho nhanh, người ta đến để được chúng tôi gợi ý cái gì đó», bà chủ một hiệu sách mở ba năm trước ở một khu ngoại vi nói. Danh mục của bà nhỏ và được chọn rất kỹ: ba nghìn đầu sách, chọn từng cuốn một."
+   },
+   {
+    "es": "Los libreros coinciden en lo que más les ayudaría, y no es una subvención: piden que las bibliotecas públicas compren a librerías del barrio y no a grandes distribuidores. «Con eso solo, muchas sobrevivirían sin ayudas», aseguran.",
+    "vi": "Giới bán sách thống nhất với nhau về điều giúp họ nhất, và đó không phải tiền trợ cấp: họ đề nghị các thư viện công mua sách từ hiệu sách trong khu phố chứ không từ các nhà phân phối lớn. «Chỉ cần như thế, nhiều hiệu sẽ sống được mà không cần hỗ trợ», họ khẳng định."
+   }
+  ],
+  "vocab": [
+   {
+    "es": "contra todas las previsiones",
+    "art": "",
+    "pos": "cụm",
+    "vi": "trái với mọi dự đoán",
+    "ex": {
+     "es": "Contra todas las previsiones, el sector ha crecido.",
+     "vi": "Trái với mọi dự đoán, ngành này đã tăng trưởng."
+    }
+   },
+   {
+    "es": "apertura",
+    "art": "la",
+    "pos": "n.f.",
+    "vi": "việc khai trương, mở cửa hàng mới",
+    "ex": {
+     "es": "El crecimiento se explica por nuevas aperturas.",
+     "vi": "Mức tăng được lý giải bằng các cửa hàng mới mở."
+    }
+   },
+   {
+    "es": "desplazamiento",
+    "art": "el",
+    "pos": "n.m.",
+    "vi": "sự dịch chuyển",
+    "ex": {
+     "es": "Es un desplazamiento, más que una recuperación.",
+     "vi": "Đó là một sự dịch chuyển, hơn là phục hồi."
+    }
+   },
+   {
+    "es": "recuperación",
+    "art": "la",
+    "pos": "n.f.",
+    "vi": "sự phục hồi",
+    "ex": {
+     "es": "Todavía no hablan de recuperación.",
+     "vi": "Họ vẫn chưa nói đến phục hồi."
+    }
+   },
+   {
+    "es": "aguantar",
+    "art": "",
+    "pos": "v.",
+    "vi": "trụ được, chịu được",
+    "ex": {
+     "es": "Las librerías que aguantan han cambiado de modelo.",
+     "vi": "Những hiệu sách trụ được đã đổi mô hình."
+    }
+   },
+   {
+    "es": "ejemplar",
+    "art": "el",
+    "pos": "n.m.",
+    "vi": "bản sách, cuốn (một bản cụ thể)",
+    "ex": {
+     "es": "Encargan ejemplares en veinticuatro horas.",
+     "vi": "Họ đặt sách về trong hai mươi bốn giờ."
+    }
+   },
+   {
+    "es": "periferia",
+    "art": "la",
+    "pos": "n.f.",
+    "vi": "vùng ngoại vi",
+    "ex": {
+     "es": "La librería está en un barrio de la periferia.",
+     "vi": "Hiệu sách nằm ở một khu ngoại vi."
+    }
+   },
+   {
+    "es": "subvención",
+    "art": "la",
+    "pos": "n.f.",
+    "vi": "tiền trợ cấp, tiền tài trợ",
+    "ex": {
+     "es": "Lo que piden no es una subvención.",
+     "vi": "Điều họ đề nghị không phải tiền trợ cấp."
+    }
+   },
+   {
+    "es": "distribuidor",
+    "art": "el",
+    "pos": "n.m.",
+    "vi": "nhà phân phối",
+    "ex": {
+     "es": "Las bibliotecas compran a grandes distribuidores.",
+     "vi": "Các thư viện mua từ nhà phân phối lớn."
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "q": "¿Por qué el sector no celebra el crecimiento?",
+    "o": [
+     "Porque el dato es muy pequeño",
+     "Porque es un desplazamiento del centro a los barrios, no una recuperación",
+     "Porque las ventas por internet siguen subiendo"
+    ],
+    "a": 1,
+    "why": "Mở mới ở các khu phố, còn trung tâm vẫn đóng: «Es un desplazamiento, más que una recuperación»."
+   },
+   {
+    "q": "¿Cómo han cambiado su modelo las librerías que aguantan?",
+    "o": [
+     "Han bajado los precios de los libros",
+     "Han dejado de vivir solo del libro: café, clubes de lectura, alquiler de sala",
+     "Han abierto tiendas en el centro histórico"
+    ],
+    "a": 1,
+    "why": "Đoạn ba liệt kê đúng các hoạt động đó."
+   },
+   {
+    "q": "¿Qué piden los libreros?",
+    "o": [
+     "Una subvención directa",
+     "Que las bibliotecas públicas compren en librerías de barrio",
+     "Que se cierren las grandes cadenas"
+    ],
+    "a": 1,
+    "why": "«Piden que las bibliotecas públicas compren a librerías del barrio y no a grandes distribuidores»."
+   }
+  ],
+  "note": "Bài báo mô phỏng do Solite biên soạn để luyện đọc. Số liệu và lời dẫn là giả định."
+ },
+ {
+  "id": "nw-07",
+  "title": "El comercio de proximidad busca su hueco",
+  "cat": "Kinh tế",
+  "level": "B1",
+  "dateline": "MURCIA",
+  "lead": "Las tiendas de barrio han perdido un treinta por ciento de clientes en quince años, pero venden más en cada compra. El problema que nadie resuelve es el relevo.",
+  "paras": [
+   {
+    "es": "Las tiendas de barrio han perdido un treinta por ciento de clientes en quince años, pero las que siguen abiertas venden más que antes por cada compra.",
+    "vi": "Các cửa hàng trong khu phố đã mất ba mươi phần trăm khách trong mười lăm năm, nhưng những cửa hàng còn mở thì mỗi lần bán được nhiều hơn trước."
+   },
+   {
+    "es": "El informe que recoge estos datos describe un cliente distinto: compra menos veces a la semana, gasta más en cada visita y valora sobre todo el horario y la cercanía. El precio ya no es su primera razón.",
+    "vi": "Báo cáo tập hợp các số liệu này mô tả một kiểu khách khác: mua ít lần hơn trong tuần, chi nhiều hơn mỗi lần ghé và coi trọng nhất là giờ mở cửa và sự gần nhà. Giá cả không còn là lý do số một của họ."
+   },
+   {
+    "es": "Muchos comercios han reaccionado agrupándose. En doce calles de la ciudad, los pequeños negocios comparten un servicio de reparto que lleva la compra a casa en dos horas por dos euros, un coste imposible para una tienda sola.",
+    "vi": "Nhiều cửa hàng đã phản ứng bằng cách liên kết lại. Ở mười hai con phố trong thành phố, các hộ kinh doanh nhỏ dùng chung một dịch vụ giao hàng, đưa đồ tới nhà trong hai giờ với giá hai euro, một mức chi phí bất khả thi nếu chỉ một cửa hàng làm."
+   },
+   {
+    "es": "El informe advierte, no obstante, de un problema que ninguna de estas medidas resuelve: la edad de los dueños. Casi la mitad supera los cincuenta y cinco años y seis de cada diez no tienen a quién dejar el negocio.",
+    "vi": "Tuy nhiên, báo cáo cảnh báo về một vấn đề mà không biện pháp nào trong số đó giải quyết được: tuổi của các chủ cửa hàng. Gần một nửa đã trên năm mươi lăm tuổi và sáu trong mười người không có ai để giao lại cửa hàng."
+   },
+   {
+    "es": "Las asociaciones piden ayudas para el traspaso, no para la apertura. «Una tienda que cierra con clientela es un fracaso evitable», resume el portavoz del gremio. «Lo difícil no es abrir: lo difícil es que alguien quiera coger el relevo».",
+    "vi": "Các hiệp hội đề nghị hỗ trợ cho việc chuyển nhượng, không phải cho việc mở mới. «Một cửa hàng đóng cửa khi vẫn còn khách là một thất bại có thể tránh được», người phát ngôn của hội nghề tóm lại. «Cái khó không phải là mở ra: cái khó là có ai muốn nối tiếp»."
+   }
+  ],
+  "vocab": [
+   {
+    "es": "comercio de proximidad",
+    "art": "el",
+    "pos": "n.m.",
+    "vi": "cửa hàng gần nhà, bán lẻ khu phố",
+    "ex": {
+     "es": "El comercio de proximidad busca su hueco.",
+     "vi": "Bán lẻ khu phố đang tìm chỗ đứng của mình."
+    }
+   },
+   {
+    "es": "informe",
+    "art": "el",
+    "pos": "n.m.",
+    "vi": "bản báo cáo",
+    "ex": {
+     "es": "El informe recoge datos de quince años.",
+     "vi": "Báo cáo tập hợp số liệu mười lăm năm."
+    }
+   },
+   {
+    "es": "cercanía",
+    "art": "la",
+    "pos": "n.f.",
+    "vi": "sự gần, khoảng cách gần",
+    "ex": {
+     "es": "Valora el horario y la cercanía.",
+     "vi": "Khách coi trọng giờ mở cửa và sự gần nhà."
+    }
+   },
+   {
+    "es": "agruparse",
+    "art": "",
+    "pos": "v.",
+    "vi": "liên kết lại, tập hợp thành nhóm",
+    "ex": {
+     "es": "Los comercios han reaccionado agrupándose.",
+     "vi": "Các cửa hàng đã phản ứng bằng cách liên kết lại."
+    }
+   },
+   {
+    "es": "reparto",
+    "art": "el",
+    "pos": "n.m.",
+    "vi": "việc giao hàng",
+    "ex": {
+     "es": "Comparten un servicio de reparto.",
+     "vi": "Họ dùng chung một dịch vụ giao hàng."
+    }
+   },
+   {
+    "es": "no obstante",
+    "art": "",
+    "pos": "liên từ",
+    "vi": "tuy nhiên, dù vậy",
+    "ex": {
+     "es": "El informe advierte, no obstante, de un problema.",
+     "vi": "Tuy nhiên, báo cáo cảnh báo về một vấn đề."
+    }
+   },
+   {
+    "es": "traspaso",
+    "art": "el",
+    "pos": "n.m.",
+    "vi": "việc chuyển nhượng cửa hàng",
+    "ex": {
+     "es": "Piden ayudas para el traspaso.",
+     "vi": "Họ đề nghị hỗ trợ cho việc chuyển nhượng."
+    }
+   },
+   {
+    "es": "clientela",
+    "art": "la",
+    "pos": "n.f.",
+    "vi": "lượng khách quen",
+    "ex": {
+     "es": "Cierra una tienda que todavía tiene clientela.",
+     "vi": "Một cửa hàng vẫn còn khách quen mà phải đóng."
+    }
+   },
+   {
+    "es": "coger el relevo",
+    "art": "",
+    "pos": "cụm",
+    "vi": "nối tiếp, tiếp nhận việc của người trước",
+    "ex": {
+     "es": "Lo difícil es que alguien quiera coger el relevo.",
+     "vi": "Cái khó là có ai muốn nối tiếp."
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "q": "¿Cómo es el cliente que describe el informe?",
+    "o": [
+     "Compra más veces y gasta menos cada vez",
+     "Compra menos veces y gasta más en cada visita",
+     "Compra solo por internet"
+    ],
+    "a": 1,
+    "why": "«Compra menos veces a la semana, gasta más en cada visita»."
+   },
+   {
+    "q": "¿Para qué sirve el servicio compartido de doce calles?",
+    "o": [
+     "Para comprar mercancía más barata",
+     "Para llevar la compra a casa en dos horas",
+     "Para contratar un contable común"
+    ],
+    "a": 1,
+    "why": "«Un servicio de reparto que lleva la compra a casa en dos horas por dos euros»."
+   },
+   {
+    "q": "¿Qué tipo de ayuda piden las asociaciones?",
+    "o": [
+     "Ayudas para el traspaso del negocio",
+     "Ayudas para abrir tiendas nuevas",
+     "Una rebaja del alquiler"
+    ],
+    "a": 0,
+    "why": "«Piden ayudas para el traspaso, no para la apertura»."
+   }
+  ],
+  "note": "Bài báo mô phỏng do Solite biên soạn để luyện đọc. Số liệu và lời dẫn là giả định."
+ },
+ {
+  "id": "nw-08",
+  "title": "El café vietnamita entra en las cafeterías de especialidad",
+  "cat": "Kinh tế",
+  "level": "C1",
+  "dateline": "MADRID / HANÓI",
+  "lead": "Vietnam deja de ser solo un proveedor de volumen: la apuesta por el arábica y la fermentación controlada abre lotes a precios que triplican los del grano convencional.",
+  "paras": [
+   {
+    "es": "Durante décadas, Vietnam fue para el mercado europeo un proveedor de volumen: segundo exportador mundial de café, pero casi siempre robusta barata destinada a mezclas industriales y a café soluble.",
+    "vi": "Trong nhiều thập niên, với thị trường châu Âu, Việt Nam là một nhà cung ứng về khối lượng: nước xuất khẩu cà phê lớn thứ hai thế giới, nhưng gần như luôn là robusta giá rẻ dành cho các loại pha trộn công nghiệp và cà phê hòa tan."
+   },
+   {
+    "es": "Ese papel está cambiando, y no por casualidad. Un grupo creciente de productores de las tierras altas ha apostado por variedades arábica y por procesos de fermentación controlada, con precios que multiplican por tres o por cuatro los del grano convencional.",
+    "vi": "Vai trò đó đang thay đổi, và không phải tình cờ. Một nhóm ngày càng đông những người trồng ở vùng cao đã chọn các giống arábica và các quy trình lên men có kiểm soát, với giá cao gấp ba đến bốn lần giá hạt thường."
+   },
+   {
+    "es": "Las cafeterías de especialidad europeas, que hace cinco años apenas miraban hacia Asia, han empezado a incluir lotes vietnamitas en sus cartas. No tanto por precio como por perfil: notas más densas, algo de cacao, una acidez baja que encaja bien con el gusto del público del sur de Europa.",
+    "vi": "Các quán cà phê đặc sản ở châu Âu, cách đây năm năm gần như không nhìn về châu Á, đã bắt đầu đưa các lô cà phê Việt Nam vào thực đơn. Không hẳn vì giá mà vì đặc tính: hương vị dày hơn, có chút ca cao, độ chua thấp rất khớp với khẩu vị của người Nam Âu."
+   },
+   {
+    "es": "El movimiento tiene límites evidentes. La especialidad representa todavía una fracción mínima de la exportación total, y depende de cooperativas pequeñas con poca capacidad para absorber una mala cosecha o una caída brusca de precios.",
+    "vi": "Xu hướng này có những giới hạn rõ ràng. Cà phê đặc sản vẫn chỉ là một phần rất nhỏ trong tổng xuất khẩu, và phụ thuộc vào các hợp tác xã nhỏ với khả năng chịu đựng thấp trước một vụ mùa kém hoặc một đợt giá rơi đột ngột."
+   },
+   {
+    "es": "Quienes siguen el sector desde dentro insisten en que la partida no se juega en Europa, sino en el consumo interno. Las cadenas urbanas vietnamitas pagan hoy por un buen lote casi lo mismo que un importador extranjero, y lo hacen sin flete, sin aduana y sin esperar seis semanas.",
+    "vi": "Những người theo sát ngành từ bên trong nhấn mạnh rằng cuộc đấu không diễn ra ở châu Âu, mà ở tiêu dùng nội địa. Các chuỗi quán trong các thành phố Việt Nam hiện trả cho một lô hàng tốt gần bằng một nhà nhập khẩu nước ngoài, mà lại không phải cước tàu, không phải hải quan và không phải chờ sáu tuần."
+   }
+  ],
+  "vocab": [
+   {
+    "es": "proveedor",
+    "art": "el",
+    "pos": "n.m.",
+    "vi": "nhà cung ứng",
+    "ex": {
+     "es": "Era un proveedor de volumen, no de calidad.",
+     "vi": "Đó là nhà cung ứng về khối lượng, không phải chất lượng."
+    }
+   },
+   {
+    "es": "café soluble",
+    "art": "el",
+    "pos": "n.m.",
+    "vi": "cà phê hòa tan",
+    "ex": {
+     "es": "La robusta se destinaba al café soluble.",
+     "vi": "Robusta được dùng cho cà phê hòa tan."
+    }
+   },
+   {
+    "es": "tierras altas",
+    "art": "las",
+    "pos": "n.f.pl",
+    "vi": "vùng cao, cao nguyên",
+    "ex": {
+     "es": "Los productores de las tierras altas han cambiado de variedad.",
+     "vi": "Người trồng ở vùng cao đã đổi giống."
+    }
+   },
+   {
+    "es": "apostar por",
+    "art": "",
+    "pos": "v.",
+    "vi": "đặt cược vào, chọn hướng",
+    "ex": {
+     "es": "Han apostado por variedades arábica.",
+     "vi": "Họ đã chọn hướng các giống arábica."
+    }
+   },
+   {
+    "es": "lote",
+    "art": "el",
+    "pos": "n.m.",
+    "vi": "lô hàng",
+    "ex": {
+     "es": "Incluyen lotes vietnamitas en sus cartas.",
+     "vi": "Họ đưa các lô Việt Nam vào thực đơn."
+    }
+   },
+   {
+    "es": "acidez",
+    "art": "la",
+    "pos": "n.f.",
+    "vi": "độ chua",
+    "ex": {
+     "es": "Tiene una acidez baja.",
+     "vi": "Nó có độ chua thấp."
+    }
+   },
+   {
+    "es": "cooperativa",
+    "art": "la",
+    "pos": "n.f.",
+    "vi": "hợp tác xã",
+    "ex": {
+     "es": "Depende de cooperativas pequeñas.",
+     "vi": "Nó phụ thuộc vào các hợp tác xã nhỏ."
+    }
+   },
+   {
+    "es": "cosecha",
+    "art": "la",
+    "pos": "n.f.",
+    "vi": "vụ mùa, vụ thu hoạch",
+    "ex": {
+     "es": "No pueden absorber una mala cosecha.",
+     "vi": "Họ không chịu nổi một vụ mùa kém."
+    }
+   },
+   {
+    "es": "consumo interno",
+    "art": "el",
+    "pos": "n.m.",
+    "vi": "tiêu dùng nội địa",
+    "ex": {
+     "es": "La partida se juega en el consumo interno.",
+     "vi": "Cuộc đấu diễn ra ở tiêu dùng nội địa."
+    }
+   },
+   {
+    "es": "flete",
+    "art": "el",
+    "pos": "n.m.",
+    "vi": "cước vận chuyển (đường biển)",
+    "ex": {
+     "es": "Compran sin flete y sin aduana.",
+     "vi": "Họ mua mà không phải cước tàu và hải quan."
+    }
+   },
+   {
+    "es": "aduana",
+    "art": "la",
+    "pos": "n.f.",
+    "vi": "hải quan",
+    "ex": {
+     "es": "No tienen que pasar por la aduana.",
+     "vi": "Họ không phải qua hải quan."
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "q": "¿Cuál era el papel tradicional de Vietnam en el mercado europeo?",
+    "o": [
+     "Proveedor de café de especialidad",
+     "Proveedor de volumen con robusta barata",
+     "Importador de arábica brasileño"
+    ],
+    "a": 1,
+    "why": "Đoạn đầu: nước xuất khẩu lớn thứ hai, nhưng «casi siempre robusta barata destinada a mezclas industriales y a café soluble»."
+   },
+   {
+    "q": "¿Por qué incluyen las cafeterías europeas lotes vietnamitas?",
+    "o": [
+     "Sobre todo por el precio bajo",
+     "Por el perfil: notas densas, algo de cacao, acidez baja",
+     "Porque la cosecha brasileña ha fallado"
+    ],
+    "a": 1,
+    "why": "«No tanto por precio como por perfil: notas más densas, algo de cacao, una acidez baja»."
+   },
+   {
+    "q": "¿Dónde se juega la partida, según quienes siguen el sector?",
+    "o": [
+     "En el consumo interno vietnamita",
+     "En las ferias europeas",
+     "En la bolsa de materias primas"
+    ],
+    "a": 0,
+    "why": "«La partida no se juega en Europa, sino en el consumo interno»."
+   }
+  ],
+  "note": "Bài báo mô phỏng do Solite biên soạn để luyện đọc. Số liệu và lời dẫn là giả định; nếu bạn cần số liệu thật cho bài học, hãy tra cứu nguồn chính thức."
+ }
+];
 
 /* ===== DAN DU LIEU BO SUNG NGAY DUOI DONG NAY (dán dữ liệu bổ sung ngay dưới dòng này) ===== */
 
@@ -53308,7 +58308,17 @@ var PERSONS = ['yo', 'tú', 'él / ella / usted', 'nosotros / nosotras', 'vosotr
 var LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 
 /* ---------- trạng thái lưu trong localStorage ---------- */
-function defaults() { return { prog: {}, srs: {}, saved: [], streak: { d: 0, n: 0 }, hist: { tr: {}, ip: {} }, set: { accent: 'es-ES', rate: 1 }, level: 'A1', stats: { xp: 0, pracOk: 0, pracNo: 0, vq: { t: 0, s: 0 }, trDone: 0, ipDone: 0, flKnown: 0 } }; }
+function defaults() {
+  return {
+    prog: {}, srs: {}, saved: [], streak: { d: 0, n: 0 },
+    hist: { tr: {}, ip: {}, ls: {}, sp: {}, nw: {} },
+    set: { accent: 'es-ES', rate: 1 }, level: 'A1',
+    stats: {
+      xp: 0, pracOk: 0, pracNo: 0, vq: { t: 0, s: 0 }, trDone: 0, ipDone: 0, flKnown: 0,
+      lsDict: { t: 0, s: 0 }, spDone: 0, spAvg: { t: 0, s: 0 }, nwQuiz: { t: 0, s: 0 }
+    }
+  };
+}
 var S = defaults();
 /* khoá lưu của hồ sơ đang mở; chưa chọn hồ sơ thì không đọc ghi gì cả */
 function stateKey() { return (typeof UDB !== 'undefined' && UDB.cur) ? uKeyOf(UDB.cur) : null; }
@@ -53537,6 +58547,23 @@ function buildIndex() {
     var kindName = { colocacion: 'Colocación', locucion: 'Locución', refran: 'Refrán' }[e.kind];
     SEARCH.push({ es: e.es, vi: e.vi + (e.eq ? ' · ' + e.eq : '') + (e.meaning ? ' · ' + e.meaning : ''), pos: kindName, src: 'Kho diễn đạt', kind: 'expr', save: { es: e.es, vi: e.vi, pos: kindName, ex: e.ex, src: 'expr' } });
   });
+  /* từ vựng của Luyện Nghe và Đọc Báo cũng vào chỉ mục tra từ và Mi Libreta */
+  function idxVocab(w, srcLabel, saveSrc) {
+    var ent = { es: w.es, art: w.art || '', pos: w.pos, vi: w.vi, ex: w.ex || null };
+    var tk = wordsOf(w.es);
+    if (tk.length === 1) { if (!VEXACT[tk[0]]) VEXACT[tk[0]] = ent; }
+    else tk.forEach(function (t) { if (!VPHRASE[t]) VPHRASE[t] = Object.assign({ phrase: w.es }, ent); });
+    SEARCH.push({ es: (w.art ? w.art + ' ' : '') + w.es, vi: w.vi, pos: w.pos, src: srcLabel, kind: 'vocab', save: { es: w.es, vi: w.vi, pos: w.pos, art: w.art || '', ex: w.ex || null, src: saveSrc } });
+  }
+  if (typeof LISTEN_DATA !== 'undefined') LISTEN_DATA.forEach(function (l) {
+    l.vocab.forEach(function (w) { idxVocab(w, 'Luyện Nghe · ' + l.title, 'ls:' + l.id); });
+  });
+  if (typeof NEWS_DATA !== 'undefined') NEWS_DATA.forEach(function (a) {
+    a.vocab.forEach(function (w) { idxVocab(w, 'Đọc Báo · ' + a.title, 'nw:' + a.id); });
+  });
+  if (typeof SPEAK_DATA !== 'undefined') SPEAK_DATA.forEach(function (s) {
+    SEARCH.push({ es: s.es, vi: s.vi, pos: 'câu mẫu', src: 'Luyện Nói · ' + s.cat, kind: 'phrase', save: { es: s.es, vi: s.vi, pos: 'câu mẫu', src: 'sp:' + s.id } });
+  });
   TRANSLATION_DATA.forEach(function (t) {
     t.terms.forEach(function (tm) { SEARCH.push({ es: tm[0], vi: tm[1] + (tm[2] ? ' · ' + tm[2] : ''), pos: 'thuật ngữ', src: 'Dịch · ' + t.title, kind: 'term', save: { es: tm[0], vi: tm[1], pos: 'thuật ngữ', src: 'tr:' + t.id } }); });
   });
@@ -53552,7 +58579,33 @@ function buildIndex() {
   });
   SEARCH.forEach(function (r) { r.n = norm(r.es + ' ' + r.vi); });
 }
+/* dạng gốc có thể có của một từ: số nhiều → số ít, giống nữ → giống nam */
+function morphCands(t) {
+  var c = [], add = function (x) { if (x && x.length > 2 && c.indexOf(x) < 0 && x !== t) c.push(x); };
+  if (/ces$/.test(t)) add(t.slice(0, -3) + 'z');
+  if (/os$/.test(t)) { add(t.slice(0, -1)); add(t.slice(0, -2) + 'o'); }
+  if (/as$/.test(t)) { add(t.slice(0, -1)); add(t.slice(0, -2) + 'o'); }
+  if (/es$/.test(t)) { add(t.slice(0, -2)); add(t.slice(0, -1)); }
+  if (/s$/.test(t)) add(t.slice(0, -1));
+  if (/a$/.test(t)) add(t.slice(0, -1) + 'o');
+  return c;
+}
 function lookup(tok) {
+  var r = lookup1(tok);
+  if (r.vi) return r;
+  var cands = morphCands(tok.toLowerCase());
+  for (var i = 0; i < cands.length; i++) {
+    var d = lookup1(cands[i]);
+    if (d.vi) {
+      d.form = tok;
+      d.lemma = d.lemma || cands[i];
+      d.note = (d.note ? d.note + ' ' : '') + 'Ở đây là dạng biến đổi của «' + (d.lemma || cands[i]) + '» (số nhiều hoặc giống nữ).';
+      return d;
+    }
+  }
+  return r;
+}
+function lookup1(tok) {
   var t = tok.toLowerCase(), r = { form: tok, vi: '', pos: '', lemma: '', note: '' };
   var g = GLOSS_DATA[t]; if (g) { r.vi = g[0]; r.pos = g[1]; r.lemma = g[2] || ''; return r; }
   var ve = VEXACT[t]; if (ve) { r.vi = ve.vi; r.pos = ve.pos; r.art = ve.art; r.ex = ve.ex; r.lemma = ve.es.split(/\s*\/\s*/)[0] === t ? '' : ve.es; return r; }
@@ -53725,7 +58778,9 @@ function enterApp() {
   updateUserChip(); render();
 }
 function resetViews() {
-  VS.learn = {}; VS.verbs = {}; VS.expr = {}; VS.lab = {}; V = VS[R] || VS.learn;
+  if (typeof spStop === 'function') spStop();
+  VS.learn = {}; VS.verbs = {}; VS.expr = {}; VS.listen = {}; VS.speak = {}; VS.news = {}; VS.lab = {};
+  V = VS[R] || VS.learn;
 }
 
 /* ---- learn.js ---- */
@@ -54125,10 +59180,474 @@ function viewLib() {
   return h;
 }
 
+/* ---- listen.js ---- */
+/* ===================== E. LUYỆN NGHE: trình phát, chép chính tả, nghe hiểu ===================== */
+/* Dữ liệu: LISTEN_DATA. Trạng thái nằm trong VS.listen (biến V khi R === 'listen').
+   V = { id, mode:'dict'|'comp', rate, sub (0 ẩn | 1 chỉ TBN | 2 song ngữ),
+         dict:{ i, res[] }, comp:{ pick[] }, topic, lvf } */
+
+var LS_RATES = [[0.75, '🐢 Chậm 0.75x'], [1, '▶ Chuẩn 1.0x'], [1.25, '🐇 Nhanh 1.25x']];
+var LS_KINDS = { dialogo: 'Hội thoại', noticia: 'Bản tin', mono: 'Độc thoại', entrevista: 'Phỏng vấn' };
+var LS_SUBS = [[2, 'Song ngữ'], [1, 'Chỉ tiếng TBN'], [0, 'Ẩn phụ đề']];
+
+function lsFind(id) { for (var i = 0; i < LISTEN_DATA.length; i++) if (LISTEN_DATA[i].id === id) return LISTEN_DATA[i]; return null; }
+function lsHist(id) { if (!S.hist.ls) S.hist.ls = {}; return S.hist.ls[id] || (S.hist.ls[id] = {}); }
+function lsRate() { return V.rate || 1; }
+
+/* ---------- danh sách bài nghe ---------- */
+function viewListen() {
+  if (V.id) return lsOpen(lsFind(V.id));
+  var topics = ['Tất cả'].concat(LISTEN_DATA.map(function (l) { return l.topic; }).filter(function (x, i, a) { return a.indexOf(x) === i; }));
+  var ft = V.topic || 'Tất cả', fl = V.lvf || 'Tất cả';
+  var h = '<h2>Luyện Nghe</h2><p class="hint">Mỗi bài có hai chế độ: <b>chép chính tả</b> từng câu và <b>nghe hiểu</b> cả đoạn kèm câu hỏi. Bài dùng giọng đọc của thiết bị, bạn đổi được tốc độ ngay trong bài.</p>';
+  if (!canSpeak('es')) h += '<p class="warn">Thiết bị này chưa có giọng đọc tiếng Tây Ban Nha, nên phần phát âm thanh sẽ không chạy. Bạn vẫn đọc được văn bản và làm câu hỏi. Cách thêm giọng: mở nút 🔊 ở góc trên.</p>';
+  h += '<div class="chips">' + topics.map(function (t) { return '<button class="chipb' + (t === ft ? ' on' : '') + '" data-act="lsTopic" data-t="' + esc(t) + '">' + esc(t) + '</button>'; }).join('') + '</div>';
+  h += '<div class="chips">' + ['Tất cả'].concat(LEVELS).map(function (t) { return '<button class="chipb' + (t === fl ? ' on' : '') + '" data-act="lsLv" data-v="' + t + '">' + t + '</button>'; }).join('') + '</div>';
+  var list = LISTEN_DATA.filter(function (l) { return (ft === 'Tất cả' || l.topic === ft) && (fl === 'Tất cả' || l.level === fl); });
+  if (!list.length) return h + '<p class="muted">Chưa có bài nào khớp bộ lọc này.</p>';
+  h += '<div class="grid2">';
+  list.forEach(function (l) {
+    var hs = (S.hist.ls || {})[l.id] || {}, done = [];
+    if (hs.dict && hs.dict.total) done.push('chính tả ' + Math.round(hs.dict.ok / hs.dict.total * 100) + '%');
+    if (hs.comp && hs.comp.total) done.push('nghe hiểu ' + hs.comp.score + '/' + hs.comp.total);
+    h += '<article class="lcard"><div class="lc-top"><span class="chip dir">' + esc(LS_KINDS[l.kind] || l.kind) + '</span><span class="chip pos">' + esc(l.topic) + '</span><span class="chip">' + l.level + '</span></div>' +
+      '<h3>' + esc(l.title) + '</h3><p class="small clamp">' + esc(l.intro) + '</p>' +
+      '<p class="small dim">' + l.lines.length + ' câu · ' + l.vocab.length + ' từ vựng</p>' +
+      (done.length ? '<p class="okline">✓ ' + done.join(' · ') + '</p>' : '') +
+      '<button class="btn" data-act="lsOpen" data-id="' + l.id + '">Mở bài nghe</button></article>';
+  });
+  return h + '</div>';
+}
+
+/* ---------- thanh tốc độ ---------- */
+function lsRateBar() {
+  return '<div class="seg lsrate" role="group" aria-label="Tốc độ đọc">' + LS_RATES.map(function (r) {
+    return '<button class="' + (lsRate() === r[0] ? 'on' : '') + '" data-act="lsRate" data-r="' + r[0] + '">' + r[1] + '</button>';
+  }).join('') + '</div>';
+}
+
+/* ---------- mở một bài nghe ---------- */
+function lsOpen(l) {
+  if (!l) { V.id = null; return viewListen(); }
+  var mode = V.mode || 'dict';
+  var h = '<div class="lhead"><button class="btn ghost sm" data-act="lsBack">← Danh sách</button><div><span class="chip dir">' + esc(LS_KINDS[l.kind] || l.kind) + '</span> <span class="chip pos">' + esc(l.topic) + '</span> <span class="chip">' + l.level + '</span><h2>' + esc(l.title) + '</h2></div></div>';
+  h += '<p class="hint">' + esc(l.intro) + '</p>';
+  if (l.note) h += '<p class="small muted">' + esc(l.note) + '</p>';
+  h += '<nav class="tabs">' +
+    '<button class="tab' + (mode === 'dict' ? ' on' : '') + '" data-act="lsMode" data-m="dict">Nghe chép chính tả</button>' +
+    '<button class="tab' + (mode === 'comp' ? ' on' : '') + '" data-act="lsMode" data-m="comp">Nghe hiểu hội thoại</button></nav>';
+  return h + (mode === 'dict' ? lsDictView(l) : lsCompView(l));
+}
+
+/* ---------- chế độ 1: nghe chép chính tả ---------- */
+function lsDictView(l) {
+  if (!V.dict) V.dict = { i: 0, res: [] };
+  var d = V.dict, n = l.lines.length;
+  if (d.i >= n) return lsDictSummary(l);
+  var line = l.lines[d.i], r = d.res[d.i];
+  var h = '<section class="lsbox">';
+  h += '<div class="row between"><b>Câu ' + (d.i + 1) + ' / ' + n + '</b><span class="small dim">' + d.res.filter(function (x) { return x && x.ok; }).length + ' câu đúng</span></div>';
+  h += '<div class="tbar"><i style="width:' + Math.round(d.i / n * 100) + '%"></i></div>';
+  if (line.sp) h += '<p class="small dim">Người nói: <b>' + esc(line.sp) + '</b></p>';
+  h += '<div class="lsplay">' + spk(line.es, 'es', lsRate(), 'big', '🔊 Nghe câu này') + spk(line.es, 'es', 0.75, '', '🐢 Nghe lại thật chậm') + '</div>' + lsRateBar();
+  h += '<p class="hint">Nghe rồi gõ lại đúng chính tả, có dấu và dấu câu. Dùng bàn phím ký tự đặc biệt bên dưới nếu cần.</p>';
+  h += '<label class="lbl" for="lsIn">Câu bạn nghe được</label><textarea id="lsIn" class="inp" rows="2" placeholder="Gõ câu tiếng Tây Ban Nha…"' + (r ? ' disabled' : '') + '>' + esc(r ? r.val : (d.val || '')) + '</textarea>' + (r ? '' : kbdHtml('lsIn'));
+  if (!r) {
+    h += '<div class="row"><button class="btn warm" data-act="lsCheck">Kiểm tra câu này</button><button class="btn ghost" data-act="lsSkip">Bỏ qua câu này</button></div>';
+    return h + '</section>';
+  }
+  h += '<div class="fb ' + (r.ok ? 'ok' : 'no') + '">' + (r.ok ? '✓ Chính xác từng chữ.' : (r.accentOnly ? '≈ Đúng từ nhưng sai dấu. Hãy để ý các dấu á, é, í, ó, ú, ñ.' : '✗ Còn lệch. Phần tô màu bên dưới cho bạn thấy chỗ lệch.')) + '</div>';
+  h += '<div class="diff">' + diffView(r.diff) + '</div>';
+  h += '<p class="legend"><span class="d-ok">từ đúng</span> <span class="d-miss">từ thiếu (trong câu gốc mà bạn không gõ)</span> <span class="d-extra">từ thừa (bạn gõ thêm)</span></p>';
+  h += '<div class="cmp"><div><h4>Câu gốc</h4><p class="srctxt">' + esc(line.es) + ' ' + spk(line.es, 'es', 0.85, 'xs') + '</p></div><div><h4>Nghĩa tiếng Việt</h4><p class="vi">' + esc(line.vi) + '</p></div></div>';
+  h += '<div class="row"><button class="btn warm" data-act="lsNext">' + (d.i + 1 >= n ? 'Xem kết quả' : 'Câu tiếp theo →') + '</button><button class="btn ghost" data-act="lsRetry">Làm lại câu này</button></div>';
+  return h + '</section>';
+}
+function lsDictSummary(l) {
+  var d = V.dict, ok = d.res.filter(function (x) { return x && x.ok; }).length, n = l.lines.length;
+  var pct = Math.round(ok / n * 100);
+  var h = '<section class="lsbox c"><h3>Xong phần chép chính tả</h3><p class="fw">' + pct + '%</p><p>Bạn gõ đúng <b>' + ok + '</b> trên <b>' + n + '</b> câu.</p>';
+  h += '<p class="small dim">' + (pct >= 80 ? 'Rất tốt. Bạn thử lại ở tốc độ 1.25x để đẩy thêm một bậc.' : pct >= 50 ? 'Khá ổn. Hãy nghe lại những câu sai ở tốc độ 0.75x rồi làm lại.' : 'Bài này còn khó với bạn. Hãy sang chế độ nghe hiểu để đọc phụ đề trước, rồi quay lại chép chính tả.') + '</p>';
+  h += '<div class="row c"><button class="btn warm" data-act="lsRestart">Làm lại từ câu đầu</button><button class="btn" data-act="lsMode" data-m="comp">Sang phần nghe hiểu</button><button class="btn ghost" data-act="lsBack">Chọn bài khác</button></div>';
+  h += '<div class="tw"><table class="gt"><thead><tr><th>#</th><th>Câu gốc</th><th>Bạn gõ</th><th></th></tr></thead><tbody>' +
+    l.lines.map(function (ln, i) {
+      var r = d.res[i];
+      return '<tr><td>' + (i + 1) + '</td><td>' + esc(ln.es) + '</td><td>' + (r ? (r.val.trim() ? esc(r.val) : '<span class="muted">(bỏ qua)</span>') : '<span class="muted">—</span>') + '</td><td>' + (r && r.ok ? '<span class="good">✓</span>' : '<span class="bad">✗</span>') + '</td></tr>';
+    }).join('') + '</tbody></table></div>';
+  return h + '</section>';
+}
+
+/* ---------- chế độ 2: nghe hiểu hội thoại ---------- */
+function lsCompView(l) {
+  if (!V.comp) V.comp = { pick: [] };
+  var sub = V.sub == null ? 2 : V.sub, c = V.comp;
+  var h = '<section class="lsbox">';
+  h += '<div class="lsplay">' + '<button class="btn warm" data-act="lsPlayAll" data-r="' + lsRate() + '">▶ Nghe cả bài</button>' + '<button class="btn ghost" data-act="lsPlayAll" data-r="0.75">🐢 Nghe cả bài thật chậm</button>' + '<button class="btn ghost sm" data-act="lsStop">■ Dừng</button></div>' + lsRateBar();
+  h += '<div class="seg lssub" role="group" aria-label="Phụ đề">' + LS_SUBS.map(function (s) { return '<button class="' + (sub === s[0] ? 'on' : '') + '" data-act="lsSub" data-v="' + s[0] + '">' + s[1] + '</button>'; }).join('') + '</div>';
+  h += '<p class="hint">Lần đầu nên chọn <b>Ẩn phụ đề</b> và nghe cả bài. Sau đó mở phụ đề để đối chiếu. Bấm vào từng từ trong phụ đề để tra nghĩa.</p>';
+  var names = []; l.lines.forEach(function (x) { if (x.sp && names.indexOf(x.sp) < 0) names.push(x.sp); });
+  h += '<div class="' + (l.kind === 'dialogo' || l.kind === 'entrevista' ? 'dlg' : 'script') + '">';
+  l.lines.forEach(function (ln, i) {
+    var side = ln.sp ? (names.indexOf(ln.sp) % 2 ? 'r' : 'l') : 'l';
+    if (ln.sp) {
+      h += '<div class="line ' + side + '"><div class="who">' + esc(ln.sp) + '</div><div class="bub">' +
+        (sub ? '<p class="es">' + tokenize(ln.es) + '</p>' : '<p class="es hidden-sub">Câu ' + (i + 1) + ' · phụ đề đang ẩn</p>') +
+        (sub === 2 ? '<p class="vi">' + esc(ln.vi) + '</p>' : '') +
+        '<div class="lbtn">' + spk(ln.es, 'es', lsRate(), 'sm', '🔊') + spk(ln.es, 'es', 0.75, 'sm', '🐢') + '</div></div></div>';
+    } else {
+      h += '<div class="sline">' + (sub ? '<p class="es">' + tokenize(ln.es) + '</p>' : '<p class="es hidden-sub">Câu ' + (i + 1) + ' · phụ đề đang ẩn</p>') +
+        (sub === 2 ? '<p class="vi">' + esc(ln.vi) + '</p>' : '') + '<div class="lbtn">' + spk(ln.es, 'es', lsRate(), 'sm', '🔊') + spk(ln.es, 'es', 0.75, 'sm', '🐢') + '</div></div>';
+    }
+  });
+  h += '</div></section>';
+
+  /* câu hỏi kiểm tra mức độ hiểu */
+  h += '<section class="lsbox"><h3>Ba câu hỏi kiểm tra</h3>';
+  l.quiz.forEach(function (q, qi) {
+    var pick = c.pick[qi];
+    h += '<div class="q"><p><b>' + (qi + 1) + '.</b> ' + esc(q.q) + '</p><div class="opts">' +
+      q.o.map(function (o, oi) {
+        var cls = 'opt';
+        if (pick != null) { if (oi === q.a) cls += ' right'; else if (oi === pick) cls += ' wrong'; }
+        return '<button class="' + cls + '"' + (pick != null ? ' disabled' : '') + ' data-act="lsPick" data-q="' + qi + '" data-o="' + oi + '">' + esc(o) + '</button>';
+      }).join('') + '</div>' +
+      (pick != null ? '<p class="why"><b>' + (pick === q.a ? '✓ Đúng.' : '✗ Chưa đúng.') + '</b> ' + esc(q.why) + '</p>' : '') + '</div>';
+  });
+  var answered = l.quiz.filter(function (q, i) { return c.pick[i] != null; }).length;
+  if (answered === l.quiz.length) {
+    var sc = l.quiz.filter(function (q, i) { return c.pick[i] === q.a; }).length;
+    h += '<div class="fb ' + (sc === l.quiz.length ? 'ok' : 'no') + '">Kết quả: <b>' + sc + '/' + l.quiz.length + '</b> câu đúng.</div>' +
+      '<div class="row"><button class="btn ghost" data-act="lsQReset">Làm lại câu hỏi</button><button class="btn" data-act="lsMode" data-m="dict">Sang phần chép chính tả</button></div>';
+  }
+  h += '</section>';
+
+  /* từ vựng của bài */
+  h += '<section class="lsbox"><div class="row between"><h3>Từ vựng trong bài</h3><button class="btn sm ghost" data-act="lsSaveAll" data-id="' + l.id + '">☆ Lưu tất cả vào Mi Libreta</button></div><div class="tw"><table class="gt"><thead><tr><th>Tiếng Tây Ban Nha</th><th>Loại từ</th><th>Tiếng Việt</th><th></th></tr></thead><tbody>' +
+    l.vocab.map(function (w, i) {
+      var sv = isSaved(w.es, w.vi);
+      return '<tr><td>' + esc(w.es) + ' ' + spk(w.es, 'es', 0.9, 'xs') + '</td><td>' + esc(w.pos) + '</td><td>' + esc(w.vi) + '</td><td><button class="star' + (sv ? ' on' : '') + '" data-act="lsSaveW" data-id="' + l.id + '" data-i="' + i + '" aria-label="Lưu từ">' + (sv ? '★' : '☆') + '</button></td></tr>';
+    }).join('') + '</tbody></table></div>';
+  h += '<div class="note tip"><b>Mẹo nghe.</b> ' + esc(l.tip) + '</div></section>';
+  return h;
+}
+
+/* ---------- hành động ---------- */
+function lsCheckNow() {
+  var l = lsFind(V.id), d = V.dict, el = $('#lsIn'); if (!l || !d || !el) return;
+  var v = el.value;
+  if (!v.trim()) { toast('Bạn hãy gõ câu mình nghe được trước đã, hoặc bấm «Bỏ qua câu này».'); return; }
+  var df = wordDiff(v, l.lines[d.i].es);
+  d.res[d.i] = { val: v, diff: df, ok: df.exact, accentOnly: df.accentOnly };
+  d.val = '';
+  if (!S.stats.lsDict) S.stats.lsDict = { t: 0, s: 0 };
+  S.stats.lsDict.t++; if (df.exact) S.stats.lsDict.s++;
+  addXp(df.exact ? 10 : (df.accentOnly ? 5 : 2));
+  lsSaveHist(l); touch(); render();
+}
+function lsSaveHist(l) {
+  var d = V.dict, c = V.comp, h = lsHist(l.id);
+  if (d) {
+    var done = d.res.filter(function (x) { return !!x; }).length;
+    h.dict = { ok: d.res.filter(function (x) { return x && x.ok; }).length, total: done || l.lines.length };
+  }
+  if (c && c.pick.filter(function (x) { return x != null; }).length === l.quiz.length) {
+    h.comp = { score: l.quiz.filter(function (q, i) { return c.pick[i] === q.a; }).length, total: l.quiz.length };
+  }
+  h.ts = Date.now(); save();
+}
+
+/* ---- speak.js ---- */
+/* ===================== F. LUYỆN NÓI: nghe mẫu, ghi âm, chấm phát âm ===================== */
+/* Dữ liệu: SPEAK_DATA. Trạng thái trong VS.speak:
+   V = { cat, i, listening, heard, res:{pct,hit[],extra[]}, err, manual } */
+
+var SR = window.SpeechRecognition || window.webkitSpeechRecognition || null;
+var spRec = null, spTimer = null;
+
+function spCats() { return SPEAK_DATA.map(function (s) { return s.cat; }).filter(function (x, i, a) { return a.indexOf(x) === i; }); }
+function spList() { var c = V.cat || spCats()[0]; return SPEAK_DATA.filter(function (s) { return s.cat === c; }); }
+function spHist(id) { if (!S.hist.sp) S.hist.sp = {}; return S.hist.sp[id] || null; }
+/* Micro cần https hoặc localhost. Mở file HTML trực tiếp (file://) thì thường không chạy. */
+function spSecure() { return location.protocol === 'https:' || /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname); }
+function spWhyNoMic() {
+  if (!SR) return 'Trình duyệt này không có chức năng nhận giọng nói (SpeechRecognition). Chrome và Edge trên máy tính hỗ trợ tốt nhất.';
+  if (location.protocol === 'file:') return 'Bạn đang mở trực tiếp file HTML trên máy, nên micro thường bị chặn. Khi web đã đưa lên mạng (địa chỉ https) thì nút ghi âm sẽ chạy.';
+  if (!spSecure()) return 'Micro chỉ hoạt động khi trang chạy qua https, hoặc khi mở ở localhost.';
+  return '';
+}
+
+/* ---------- so khớp câu đọc với câu gốc ---------- */
+function spAlign(heardWords, tgtWords) {
+  var a = heardWords, b = tgtWords, m = a.length, n = b.length, i, j;
+  var dp = []; for (i = 0; i <= m; i++) dp.push(new Array(n + 1).fill(0));
+  for (i = m - 1; i >= 0; i--) for (j = n - 1; j >= 0; j--) dp[i][j] = a[i] === b[j] ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
+  var hit = new Array(n).fill(false), extra = [];
+  i = 0; j = 0;
+  while (i < m && j < n) {
+    if (a[i] === b[j]) { hit[j] = true; i++; j++; }
+    else if (dp[i + 1][j] >= dp[i][j + 1]) { extra.push(a[i]); i++; }
+    else { j++; }
+  }
+  while (i < m) extra.push(a[i++]);
+  return { hit: hit, extra: extra };
+}
+function spScore(heard, target) {
+  var hw = strictWords(heard).map(norm).filter(Boolean);
+  var twRaw = String(target).replace(/[¿?¡!.,;:«»"“”()]/g, ' ').split(/\s+/).filter(Boolean);
+  var tw = twRaw.map(function (w) { return norm(w); });
+  var al = spAlign(hw, tw);
+  var ok = al.hit.filter(Boolean).length;
+  return { pct: tw.length ? Math.round(ok / tw.length * 100) : 0, hit: al.hit, extra: al.extra, words: twRaw, ok: ok, total: tw.length };
+}
+
+/* ---------- giao diện ---------- */
+function viewSpeak() {
+  var cats = spCats(), cat = V.cat || cats[0];
+  if (V.cat !== cat) V.cat = cat;
+  var list = spList(), i = Math.min(V.i || 0, list.length - 1); V.i = i;
+  var it = list[i];
+  var why = spWhyNoMic();
+  var h = '<h2>Luyện Nói</h2><p class="hint">Bấm <b>Nghe mẫu</b>, đọc nhẩm theo, rồi bấm <b>Ghi âm</b> và đọc to. Máy sẽ chuyển giọng bạn thành chữ, so với câu gốc và tô màu từng từ.</p>';
+  if (why) h += '<p class="warn">' + why + ' Bạn vẫn luyện được bằng <b>chế độ tự kiểm</b> trong mỗi câu: đọc to lên rồi gõ lại đúng những gì mình vừa nói, máy sẽ chấm như thường.</p>';
+  h += '<div class="chips">' + cats.map(function (c) { return '<button class="chipb' + (c === cat ? ' on' : '') + '" data-act="spCat" data-c="' + esc(c) + '">' + esc(c) + '</button>'; }).join('') + '</div>';
+
+  /* thẻ luyện câu hiện tại */
+  h += '<section class="spcard">';
+  h += '<div class="row between"><span class="small dim">Câu ' + (i + 1) + ' / ' + list.length + ' · ' + esc(cat) + '</span><span class="chip">' + it.level + '</span></div>';
+  h += '<p class="sp-es">' + esc(it.es) + '</p>';
+  h += '<div class="stress sp-stress">' + stressHtml(it.es) + '</div>';
+  h += '<p class="vi sp-vi">' + esc(it.vi) + '</p>';
+  h += '<div class="note tip sp-tip"><b>Phát âm.</b> ' + esc(it.tip) + '</div>';
+  h += '<div class="lsplay">' + spk(it.es, 'es', 1, 'big', '🔊 Nghe mẫu 1.0x') + spk(it.es, 'es', 0.75, '', '🐢 Nghe mẫu 0.75x') + '</div>';
+
+  if (SR) {
+    h += '<div class="row"><button class="btn warm mic' + (V.listening ? ' rec' : '') + '" data-act="spMic">' + (V.listening ? '● Đang nghe… bấm để dừng' : '🎤 Ghi âm và đọc theo') + '</button></div>';
+    if (V.listening) h += '<p class="pulse small">Hãy đọc to và rõ câu trên. Máy sẽ tự dừng khi bạn nói xong.</p>';
+  }
+  h += '<details class="spman"' + (SR && !why ? '' : ' open') + '><summary>Chế độ tự kiểm · không cần micro</summary>' +
+    '<label class="lbl" for="spIn">Đọc to câu trên, rồi gõ lại đúng những gì bạn vừa nói</label>' +
+    '<textarea id="spIn" class="inp" rows="2" placeholder="Gõ lại câu bạn vừa đọc…">' + esc(V.typed || '') + '</textarea>' + kbdHtml('spIn') +
+    '<div class="row"><button class="btn warm" data-act="spCheck">Chấm điểm</button></div></details>';
+  if (V.err) h += '<div class="fb no">' + esc(V.err) + '</div>';
+  if (V.res) {
+    var r = V.res, lvl = r.pct >= 85 ? 'ok' : r.pct >= 60 ? 'mid' : 'no';
+    h += '<div class="spres ' + lvl + '"><div class="sppct">' + r.pct + '%</div><div class="spmeta"><b>' + r.ok + '/' + r.total + '</b> từ khớp' +
+      '<small>' + (r.pct >= 85 ? 'Rất tốt, gần như trùng khớp.' : r.pct >= 60 ? 'Khá ổn. Hãy nghe lại mẫu và đọc chậm hơn ở những từ màu đỏ.' : 'Còn lệch nhiều. Bạn thử nghe mẫu 0.75x rồi đọc từng từ một.') + '</small></div></div>';
+    h += '<div class="spwords">' + r.words.map(function (w, k) { return '<span class="' + (r.hit[k] ? 'd-ok' : 'd-no') + '">' + esc(w) + '</span>'; }).join(' ') + '</div>';
+    h += '<p class="legend"><span class="d-ok">từ máy nhận đúng</span> <span class="d-no">từ chưa rõ hoặc đọc thiếu</span></p>';
+    if (V.heard) h += '<p class="small"><b>Máy nghe được:</b> «' + esc(V.heard) + '»</p>';
+    if (r.extra.length) h += '<p class="small dim">Từ thừa so với câu gốc: ' + r.extra.map(esc).join(', ') + '</p>';
+    h += '<p class="small muted">Công cụ nhận giọng nói chỉ so được từ, không đo được ngữ điệu hay độ dài âm. Điểm thấp có thể do micro hoặc tạp âm, không hẳn do bạn đọc sai.</p>';
+  }
+  var hs = spHist(it.id);
+  if (hs) h += '<p class="small dim">Điểm tốt nhất của bạn ở câu này: <b>' + hs.best + '%</b> · đã luyện ' + hs.n + ' lần.</p>';
+  h += '<div class="row"><button class="btn ghost' + (i === 0 ? ' dis' : '') + '" data-act="spGo" data-i="' + (i - 1) + '">← Câu trước</button><button class="btn" data-act="spGo" data-i="' + (i + 1) + '">Câu tiếp →</button><button class="btn ghost sm" data-act="spSaveW" data-id="' + it.id + '">☆ Lưu câu vào Mi Libreta</button></div>';
+  h += '</section>';
+
+  /* bảng tiến độ cả nhóm */
+  var dn = list.filter(function (s) { return !!spHist(s.id); }).length;
+  h += '<section class="lsbox"><div class="row between"><h3>Tiến độ nhóm «' + esc(cat) + '»</h3><span class="small dim">' + dn + '/' + list.length + ' câu đã luyện</span></div><div class="tw"><table class="gt"><thead><tr><th>#</th><th>Câu</th><th>Tiếng Việt</th><th>Điểm tốt nhất</th><th></th></tr></thead><tbody>' +
+    list.map(function (s, k) {
+      var hh = spHist(s.id);
+      return '<tr' + (k === i ? ' class="cur"' : '') + '><td>' + (k + 1) + '</td><td>' + esc(s.es) + '</td><td>' + esc(s.vi) + '</td><td>' + (hh ? '<b>' + hh.best + '%</b>' : '<span class="muted">—</span>') + '</td><td><button class="btn sm ghost" data-act="spGo" data-i="' + k + '">Luyện</button></td></tr>';
+    }).join('') + '</tbody></table></div></section>';
+  return h;
+}
+
+/* ---------- ghi âm ---------- */
+function spStop() {
+  if (spTimer) { clearTimeout(spTimer); spTimer = null; }
+  if (spRec) { try { spRec.onend = null; spRec.onresult = null; spRec.onerror = null; spRec.stop(); } catch (e) { } spRec = null; }
+  if (V && V.listening) V.listening = false;
+}
+function spMicToggle() {
+  if (!SR) { toast('Trình duyệt này không hỗ trợ nhận giọng nói.'); return; }
+  if (V.listening) { spStop(); render(); return; }
+  stopAll();
+  var list = spList(), it = list[V.i || 0];
+  V.err = null; V.res = null; V.heard = ''; V.listening = true; render();
+  try {
+    spRec = new SR();
+    spRec.lang = S.set.accent || 'es-ES';
+    spRec.interimResults = false;
+    spRec.maxAlternatives = 3;
+    spRec.continuous = false;
+  } catch (e) { V.listening = false; V.err = 'Không khởi động được micro trên trình duyệt này.'; render(); return; }
+  spRec.onresult = function (ev) {
+    var best = '', bestPct = -1;
+    for (var k = 0; k < ev.results[0].length; k++) {
+      var alt = ev.results[0][k].transcript, p = spScore(alt, it.es).pct;
+      if (p > bestPct) { bestPct = p; best = alt; }
+    }
+    V.heard = best; V.res = spScore(best, it.es); V.listening = false;
+    spRecord(it, V.res.pct); spStop(); render();
+  };
+  spRec.onerror = function (ev) {
+    var m = { 'not-allowed': 'Trình duyệt chưa được cấp quyền dùng micro. Hãy bấm vào biểu tượng ổ khóa trên thanh địa chỉ và cho phép micro, rồi thử lại.', 'service-not-allowed': 'Trình duyệt chặn dịch vụ nhận giọng nói. Bạn thử Chrome hoặc Edge nhé.', 'no-speech': 'Mình không nghe thấy gì cả. Bạn thử nói to hơn và gần micro hơn.', 'audio-capture': 'Không tìm thấy micro nào trên thiết bị này.', 'network': 'Nhận giọng nói cần kết nối mạng. Hãy kiểm tra internet rồi thử lại.', 'aborted': '' };
+    V.err = m[ev.error] != null ? m[ev.error] : 'Ghi âm bị lỗi (' + ev.error + '). Bạn thử lại hoặc dùng chế độ tự kiểm.';
+    V.listening = false; spStop(); render();
+  };
+  spRec.onend = function () { if (V && V.listening) { V.listening = false; render(); } };
+  try { spRec.start(); } catch (e) { V.listening = false; V.err = 'Không bắt đầu được ghi âm. Bạn thử lại sau một giây.'; render(); return; }
+  spTimer = setTimeout(function () { if (V && V.listening) { spStop(); render(); } }, 12000);
+}
+function spCheckTyped() {
+  var list = spList(), it = list[V.i || 0], el = $('#spIn');
+  var v = el ? el.value : (V.typed || '');
+  if (!v.trim()) { toast('Bạn hãy gõ lại câu mình vừa đọc to.'); return; }
+  V.typed = v; V.heard = v; V.err = null; V.res = spScore(v, it.es);
+  spRecord(it, V.res.pct); render();
+}
+function spRecord(it, pct) {
+  if (!S.hist.sp) S.hist.sp = {};
+  var h = S.hist.sp[it.id];
+  if (!h) { h = S.hist.sp[it.id] = { best: pct, n: 1 }; S.stats.spDone = (S.stats.spDone || 0) + 1; }
+  else { h.n++; if (pct > h.best) h.best = pct; }
+  h.ts = Date.now();
+  if (!S.stats.spAvg) S.stats.spAvg = { t: 0, s: 0 };
+  S.stats.spAvg.t++; S.stats.spAvg.s += pct;
+  addXp(pct >= 85 ? 12 : pct >= 60 ? 7 : 3);
+  save(); touch();
+}
+
+/* ---- news.js ---- */
+/* ===================== G. ĐỌC BÁO: đọc, tra từ, lưu sổ từ vựng, bài tập ===================== */
+/* Dữ liệu: NEWS_DATA. Trạng thái trong VS.news:
+   V = { cat, lvf, id, pv:{<chỉ số đoạn>:true}, allVi, pick:[] } */
+
+var NW_CATS = ['Xã hội', 'Công nghệ', 'Văn hóa', 'Kinh tế'];
+
+function nwFind(id) { for (var i = 0; i < NEWS_DATA.length; i++) if (NEWS_DATA[i].id === id) return NEWS_DATA[i]; return null; }
+function nwHist(id) { if (!S.hist.nw) S.hist.nw = {}; return S.hist.nw[id] || (S.hist.nw[id] = {}); }
+function nwSavedCount() { return S.saved.filter(function (s) { return String(s.src || '').indexOf('nw:') === 0; }).length; }
+
+/* ---------- chỉ mục từ vựng riêng của từng bài ---------- */
+function nwIndex(a) {
+  if (a._ix) return a._ix;
+  var ix = { one: {}, part: {} };
+  a.vocab.forEach(function (w) {
+    var tk = wordsOf(w.es);
+    if (tk.length === 1) { if (!ix.one[tk[0]]) ix.one[tk[0]] = w; }
+    else tk.forEach(function (t) { if (!ix.one[t] && !ix.part[t]) ix.part[t] = w; });
+  });
+  a._ix = ix; return ix;
+}
+function nwLook(tok, a) {
+  var t = tok.toLowerCase(), ix = nwIndex(a);
+  var w = ix.one[t];
+  if (w) return { es: w.es, art: w.art, pos: w.pos, vi: w.vi, ex: w.ex, src: 'bài báo' };
+  w = ix.part[t];
+  if (w) return { es: w.es, art: w.art, pos: w.pos, vi: w.vi, ex: w.ex, src: 'bài báo', phrase: w.es };
+  var r = lookup(tok);
+  if (r.vi) return { es: r.lemma || tok, art: r.art || '', pos: r.pos, vi: r.vi, ex: r.ex, note: r.note, src: 'từ điển chung' };
+  return null;
+}
+function tokenizeNews(text, id) {
+  return text.replace(/([A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+)|([^A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+)/g, function (m, w, o) {
+    return w ? '<button type="button" class="w" data-act="nword" data-w="' + esc(w) + '" data-n="' + id + '">' + esc(w) + '</button>' : esc(o);
+  });
+}
+function nwPop(tok, id) {
+  var a = nwFind(id), pop = $('#pop'); if (!a || !pop) return;
+  var r = nwLook(tok, a), body;
+  if (!r) {
+    body = '<div class="pw"><b>' + esc(tok) + '</b></div><p class="muted">Từ này chưa có trong từ điển của app. Bạn thử tra dạng nguyên mẫu, hoặc tìm trong Mi Libreta.</p>' +
+      '<div class="pbtn">' + spk(tok, 'es', 0.85, '', '🔊 Nghe') + '<button class="btn sm ghost" data-act="closePop">Đóng</button></div>';
+  } else {
+    var sv = isSaved(r.es, r.vi);
+    body = '<div class="pw">' + (r.art ? '<span class="art">' + esc(r.art) + '</span> ' : '') + '<b>' + esc(tok) + '</b>' +
+      (norm(r.es) !== norm(tok) ? '<span class="muted">← ' + esc(r.es) + '</span>' : '') + posChip(r.pos) + '</div>' +
+      '<p class="pvi">' + esc(r.vi) + '</p>' +
+      (r.phrase && norm(r.phrase) !== norm(tok) ? '<p class="pnote">Nằm trong cụm «' + esc(r.phrase) + '».</p>' : '') +
+      (r.note ? '<p class="pnote">' + esc(r.note) + '</p>' : '') +
+      (r.ex ? '<p class="pex">' + esc(r.ex.es) + '<br><span>' + esc(r.ex.vi) + '</span></p>' : '') +
+      '<p class="small dim">Nguồn nghĩa: ' + esc(r.src) + '</p>' +
+      '<div class="pbtn">' + spk(tok, 'es', 0.85, '', '🔊 Nghe') +
+      '<button class="btn sm' + (sv ? ' ghost' : ' warm') + '" data-act="nwSaveTok" data-w="' + esc(tok) + '" data-n="' + id + '">' + (sv ? '★ Đã có trong sổ từ vựng' : '+ Lưu vào sổ từ vựng cá nhân') + '</button>' +
+      '<button class="btn sm ghost" data-act="closePop">Đóng</button></div>';
+  }
+  pop.innerHTML = '<div class="popcard" role="dialog" aria-label="Nghĩa của từ">' + body + '</div>'; pop.hidden = false;
+}
+
+/* ---------- danh sách bài báo ---------- */
+function viewNews() {
+  if (V.id) return nwOpen(nwFind(V.id));
+  var fc = V.cat || 'Tất cả', fl = V.lvf || 'Tất cả';
+  var h = '<h2>Đọc Báo</h2><p class="hint">Bấm vào bất kỳ từ nào trong bài để xem nghĩa và lưu vào sổ từ vựng cá nhân. Mỗi đoạn có nút bật/tắt bản dịch riêng, cuối bài có từ vựng trọng tâm và ba câu đọc hiểu.</p>';
+  h += '<p class="small muted">Toàn bộ bài trong mục này do Solite tự biên soạn theo văn phong báo chí để học tiếng. Đây không phải bản tin thật: tên người, tên tổ chức và số liệu đều là giả định.</p>';
+  h += '<div class="chips">' + ['Tất cả'].concat(NW_CATS).map(function (c) { return '<button class="chipb' + (c === fc ? ' on' : '') + '" data-act="nwCat" data-c="' + esc(c) + '">' + esc(c) + '</button>'; }).join('') + '</div>';
+  h += '<div class="chips">' + ['Tất cả'].concat(LEVELS).map(function (t) { return '<button class="chipb' + (t === fl ? ' on' : '') + '" data-act="nwLv" data-v="' + t + '">' + t + '</button>'; }).join('') + '</div>';
+  var list = NEWS_DATA.filter(function (a) { return (fc === 'Tất cả' || a.cat === fc) && (fl === 'Tất cả' || a.level === fl); });
+  if (!list.length) return h + '<p class="muted">Chưa có bài nào khớp bộ lọc này.</p>';
+  h += '<div class="grid2">';
+  list.forEach(function (a) {
+    var hs = (S.hist.nw || {})[a.id] || {}, wc = a.paras.reduce(function (n, p) { return n + p.es.split(/\s+/).length; }, 0);
+    h += '<article class="lcard nwcard"><div class="lc-top"><span class="chip dir">' + esc(a.cat) + '</span><span class="chip">' + a.level + '</span><span class="chip pos">' + wc + ' từ</span></div>' +
+      '<h3>' + esc(a.title) + '</h3><p class="nwdate">' + esc(a.dateline) + '</p><p class="small clamp">' + esc(a.lead) + '</p>' +
+      (hs.score != null ? '<p class="okline">✓ Đã làm bài tập: ' + hs.score + '/' + hs.total + '</p>' : hs.read ? '<p class="muted">Đã đọc</p>' : '') +
+      '<button class="btn" data-act="nwOpen" data-id="' + a.id + '">Đọc bài</button></article>';
+  });
+  return h + '</div>';
+}
+
+/* ---------- đọc một bài ---------- */
+function nwOpen(a) {
+  if (!a) { V.id = null; return viewNews(); }
+  if (!V.pv) V.pv = {};
+  if (!V.pick) V.pick = [];
+  var hs = nwHist(a.id); if (!hs.read) { hs.read = true; hs.ts = Date.now(); save(); }
+  var allVi = !!V.allVi;
+  var h = '<div class="lhead"><button class="btn ghost sm" data-act="nwBack">← Danh sách</button><div><span class="chip dir">' + esc(a.cat) + '</span> <span class="chip">' + a.level + '</span><h2>' + esc(a.title) + '</h2></div></div>';
+  h += '<div class="toolbar"><button class="btn sm' + (allVi ? ' warm' : ' ghost') + '" data-act="nwAllVi">' + (allVi ? '✓ Đang hiện bản dịch cả bài' : 'Hiện bản dịch cả bài') + '</button>' +
+    '<button class="btn sm ghost" data-act="nwPlay" data-id="' + a.id + '">🔊 Nghe cả bài</button>' +
+    '<button class="btn sm ghost" data-act="lsStop">■ Dừng</button></div>';
+  h += '<article class="nwart"><p class="nwdate">' + esc(a.dateline) + '</p><p class="nwlead">' + tokenizeNews(a.lead, a.id) + '</p>';
+  a.paras.forEach(function (p, i) {
+    var on = allVi || V.pv[i];
+    h += '<div class="nwp"><p class="es">' + tokenizeNews(p.es, a.id) + '</p>' +
+      '<div class="nwpbtn">' + spk(p.es, 'es', 1, 'xs') +
+      '<button class="btn xs ' + (on ? 'warm' : 'ghost') + '" data-act="nwVi" data-i="' + i + '">' + (on ? 'Ẩn dịch đoạn này' : 'Dịch đoạn này') + '</button></div>' +
+      (on ? '<p class="vi nwvi">' + esc(p.vi) + '</p>' : '') + '</div>';
+  });
+  h += '</article>';
+  if (a.note) h += '<p class="small muted nwnote">' + esc(a.note) + '</p>';
+
+  /* từ vựng trọng tâm */
+  h += '<section class="lsbox"><div class="row between"><h3>Từ vựng trọng tâm</h3><button class="btn sm ghost" data-act="nwSaveAll" data-id="' + a.id + '">☆ Lưu tất cả vào sổ từ vựng</button></div>' +
+    '<p class="small dim">Sổ từ vựng của bạn nằm trong <b>Phòng thực hành → Mi Libreta</b>, lưu riêng theo hồ sơ đang đăng nhập. Hiện bạn đã lưu <b>' + nwSavedCount() + '</b> từ từ mục Đọc Báo.</p>';
+  h += '<div class="grid2">' + a.vocab.map(function (w, i) {
+    var sv = isSaved(w.es, w.vi);
+    return '<article class="vcard"><header>' + (w.art ? '<span class="art">' + esc(w.art) + '</span>' : '') + '<span class="vw">' + esc(w.es) + '</span>' + spk(w.es, 'es', 0.9, 'sm') +
+      '<button class="star' + (sv ? ' on' : '') + '" data-act="nwSaveW" data-id="' + a.id + '" data-i="' + i + '" aria-label="Lưu từ">' + (sv ? '★' : '☆') + '</button></header>' +
+      '<div class="stress">' + stressHtml(w.es) + '</div><div class="vmeta">' + posChip(w.pos) + '</div><p class="vi">' + esc(w.vi) + '</p>' +
+      '<p class="vex">' + esc(w.ex.es) + ' ' + spk(w.ex.es, 'es', 1, 'xs') + '<br><span>' + esc(w.ex.vi) + '</span></p></article>';
+  }).join('') + '</div></section>';
+
+  /* bài tập đọc hiểu */
+  h += '<section class="lsbox"><h3>Bài tập đọc hiểu</h3>';
+  a.quiz.forEach(function (q, qi) {
+    var pick = V.pick[qi];
+    h += '<div class="q"><p><b>' + (qi + 1) + '.</b> ' + esc(q.q) + '</p><div class="opts">' +
+      q.o.map(function (o, oi) {
+        var cls = 'opt';
+        if (pick != null) { if (oi === q.a) cls += ' right'; else if (oi === pick) cls += ' wrong'; }
+        return '<button class="' + cls + '"' + (pick != null ? ' disabled' : '') + ' data-act="nwPick" data-q="' + qi + '" data-o="' + oi + '">' + esc(o) + '</button>';
+      }).join('') + '</div>' +
+      (pick != null ? '<p class="why"><b>' + (pick === q.a ? '✓ Đúng.' : '✗ Chưa đúng.') + '</b> ' + esc(q.why) + '</p>' : '') + '</div>';
+  });
+  var ans = a.quiz.filter(function (q, i) { return V.pick[i] != null; }).length;
+  if (ans === a.quiz.length) {
+    var sc = a.quiz.filter(function (q, i) { return V.pick[i] === q.a; }).length;
+    h += '<div class="fb ' + (sc === a.quiz.length ? 'ok' : 'no') + '">Kết quả: <b>' + sc + '/' + a.quiz.length + '</b> câu đúng.</div>' +
+      '<div class="row"><button class="btn ghost" data-act="nwQReset">Làm lại bài tập</button><button class="btn" data-act="nwBack">Đọc bài khác</button></div>';
+  }
+  return h + '</section>';
+}
+
 /* ---- main.js ---- */
 /* ===================== ĐIỀU HƯỚNG, SỰ KIỆN, KHỞI ĐỘNG ===================== */
-var ROUTES = ['learn', 'verbs', 'expr', 'lab'];
-var R = 'learn', VS = { learn: {}, verbs: {}, expr: {}, lab: {} }, V = VS.learn;
+var ROUTES = ['learn', 'verbs', 'expr', 'listen', 'speak', 'news', 'lab'];
+var R = 'learn', VS = { learn: {}, verbs: {}, expr: {}, listen: {}, speak: {}, news: {}, lab: {} }, V = VS.learn;
 
 function sunSvg() {
   return '<svg class="sun" viewBox="0 0 120 120" aria-hidden="true"><g stroke="#F2A900" stroke-width="6" stroke-linecap="round">' +
@@ -54136,7 +59655,9 @@ function sunSvg() {
     '</g><circle cx="60" cy="60" r="31" fill="#FFC933"/><circle cx="49" cy="55" r="4" fill="#3B2A20"/><circle cx="71" cy="55" r="4" fill="#3B2A20"/><path d="M48 68 Q60 80 72 68" stroke="#3B2A20" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="42" cy="66" r="5" fill="#E8836B" opacity=".55"/><circle cx="78" cy="66" r="5" fill="#E8836B" opacity=".55"/></svg>';
 }
 function render() {
-  var html = R === 'learn' ? viewLearn() : R === 'verbs' ? viewVerbs() : R === 'expr' ? viewExpr() : (V.fl ? flashUI() : viewLab());
+  var html = R === 'learn' ? viewLearn() : R === 'verbs' ? viewVerbs() : R === 'expr' ? viewExpr()
+    : R === 'listen' ? viewListen() : R === 'speak' ? viewSpeak() : R === 'news' ? viewNews()
+      : (V.fl ? flashUI() : viewLab());
   $('#app').innerHTML = html;
   $$('#nav button').forEach(function (b) { var on = b.dataset.r === R; b.classList.toggle('on', on); if (on) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
   $$('#accSeg button').forEach(function (b) { b.classList.toggle('on', b.dataset.v === S.set.accent); });
@@ -54144,7 +59665,7 @@ function render() {
 }
 function setRoute(r, fromHash) {
   if (ROUTES.indexOf(r) < 0) r = 'learn';
-  if (r !== R) { if (R === 'lab') ipStop(); stopAll(); R = r; V = VS[R]; }
+  if (r !== R) { if (R === 'lab') ipStop(); if (R === 'speak') spStop(); stopAll(); R = r; V = VS[R]; }
   if (!fromHash && location.hash !== '#' + r) { try { location.hash = r; } catch (e) { } }
   render(); window.scrollTo(0, 0);
 }
@@ -54183,7 +59704,8 @@ var ACT = {
   },
   userMenu: function () {
     var u = curUser(); if (!u) return;
-    var xp = statOf('xp'), vq = (S.stats && S.stats.vq) || { t: 0, s: 0 };
+    var xp = statOf('xp'), st = S.stats || {}, vq = st.vq || { t: 0, s: 0 };
+    var ld = st.lsDict || { t: 0, s: 0 }, sa = st.spAvg || { t: 0, s: 0 }, nq = st.nwQuiz || { t: 0, s: 0 };
     var done = 0; for (var k in S.prog) if (S.prog[k].done && Object.keys(S.prog[k].done).length >= 5) done++;
     var tot = 0; CURRICULUM_DATA.forEach(function (lv) { tot += lv.lessons.length; });
     $('#pop').innerHTML = '<div class="popcard"><div class="pu-head">' +
@@ -54196,6 +59718,11 @@ var ACT = {
       '<div><b>' + statOf('pracOk') + '</b><small>câu đúng</small></div>' +
       '<div><b>' + (vq.t ? Math.round(vq.s / vq.t * 100) : 0) + '%</b><small>chia động từ đúng</small></div>' +
       '<div><b>' + statOf('trDone') + ' + ' + statOf('ipDone') + '</b><small>bài biên / phiên dịch</small></div>' +
+      '<div><b>' + (ld.t ? Math.round(ld.s / ld.t * 100) : 0) + '%</b><small>nghe chép chính tả đúng</small></div>' +
+      '<div><b>' + (sa.t ? Math.round(sa.s / sa.t) : 0) + '%</b><small>điểm phát âm trung bình</small></div>' +
+      '<div><b>' + statOf('spDone') + '</b><small>câu đã luyện nói</small></div>' +
+      '<div><b>' + (nq.t ? nq.s + '/' + nq.t : 0) + '</b><small>câu đọc hiểu đúng</small></div>' +
+      '<div><b>' + nwSavedCount() + '</b><small>từ lưu từ Đọc Báo</small></div>' +
       '</div>' +
       '<div class="pu-ren"><label for="uRen">Đổi tên hiển thị</label><div class="gate-row"><input id="uRen" type="text" maxlength="24" value="' + esc(u.name) + '"><button class="btn sm" data-act="uRename">Lưu tên</button></div></div>' +
       '<div class="pbtn"><button class="btn sm warm" data-act="uSwitch">Đổi người dùng</button><button class="btn sm ghost" data-act="uOut">Đăng xuất</button><button class="btn sm ghost" data-act="closePop">Đóng</button></div>' +
@@ -54292,6 +59819,111 @@ var ACT = {
     else saveWord({ es: e.es, vi: e.vi, pos: kn, ex: e.ex, src: 'expr' });
     $('#exList').innerHTML = exListHtml();
   },
+  /* --- luyện nghe --- */
+  lsTopic: function (el) { V.topic = el.dataset.t; render(); },
+  lsLv: function (el) { V.lvf = el.dataset.v; render(); },
+  lsOpen: function (el) { stopAll(); V.id = el.dataset.id; V.mode = 'dict'; V.dict = null; V.comp = null; V.sub = 2; V.rate = V.rate || 1; render(); window.scrollTo(0, 0); },
+  lsBack: function () { stopAll(); V.id = null; V.dict = null; V.comp = null; render(); window.scrollTo(0, 0); },
+  lsMode: function (el) { stopAll(); V.mode = el.dataset.m; render(); window.scrollTo(0, 0); },
+  lsRate: function (el) { V.rate = parseFloat(el.dataset.r); render(); },
+  lsStop: function () { stopAll(); },
+  lsCheck: function () { lsCheckNow(); },
+  lsSkip: function () {
+    var l = lsFind(V.id), d = V.dict; if (!l || !d) return;
+    d.res[d.i] = { val: '', diff: wordDiff('', l.lines[d.i].es), ok: false, accentOnly: false };
+    d.val = ''; lsSaveHist(l); render();
+  },
+  lsNext: function () { var d = V.dict; if (!d) return; d.i++; d.val = ''; render(); window.scrollTo(0, 0); },
+  lsRetry: function () { var d = V.dict; if (!d) return; d.res[d.i] = null; d.val = ''; render(); },
+  lsRestart: function () { V.dict = { i: 0, res: [] }; render(); window.scrollTo(0, 0); },
+  lsPlayAll: function (el) {
+    var l = lsFind(V.id); if (!l) return;
+    var r = parseFloat(el.dataset.r) || 1;
+    speakList(l.lines.map(function (x) { return { text: x.es, o: { lang: 'es', rate: r } }; })); touch();
+  },
+  lsSub: function (el) { V.sub = +el.dataset.v; render(); },
+  lsPick: function (el) {
+    var l = lsFind(V.id), qi = +el.dataset.q, oi = +el.dataset.o;
+    if (!l || !V.comp || V.comp.pick[qi] != null) return;
+    V.comp.pick[qi] = oi;
+    var ok = oi === l.quiz[qi].a;
+    if (!S.stats.vq) S.stats.vq = { t: 0, s: 0 };
+    S.stats[ok ? 'pracOk' : 'pracNo'] = (S.stats[ok ? 'pracOk' : 'pracNo'] || 0) + 1;
+    addXp(ok ? 10 : 2); lsSaveHist(l); touch(); render();
+  },
+  lsQReset: function () { V.comp = { pick: [] }; render(); },
+  lsSaveW: function (el) {
+    var l = lsFind(el.dataset.id), w = l.vocab[+el.dataset.i];
+    if (isSaved(w.es, w.vi)) { S.saved = S.saved.filter(function (s) { return !(s.es === w.es && s.vi === w.vi); }); save(); toast('Đã bỏ khỏi Mi Libreta.'); }
+    else saveWord({ es: w.es, vi: w.vi, pos: w.pos, src: 'ls:' + l.id });
+    render();
+  },
+  lsSaveAll: function (el) {
+    var l = lsFind(el.dataset.id), n = 0;
+    l.vocab.forEach(function (w) { if (saveWordQuiet({ es: w.es, vi: w.vi, pos: w.pos, src: 'ls:' + l.id })) n++; });
+    save(); touch(); toast(n ? 'Đã lưu ' + n + ' từ vào Mi Libreta.' : 'Các từ này đã có trong Mi Libreta.'); render();
+  },
+  /* --- luyện nói --- */
+  spCat: function (el) { spStop(); V.cat = el.dataset.c; V.i = 0; V.res = null; V.heard = ''; V.err = null; V.typed = ''; render(); },
+  spGo: function (el) {
+    var k = +el.dataset.i, list = spList(); if (k < 0 || k >= list.length) return;
+    spStop(); stopAll(); V.i = k; V.res = null; V.heard = ''; V.err = null; V.typed = ''; render(); window.scrollTo(0, 0);
+  },
+  spMic: function () { spMicToggle(); },
+  spCheck: function () { spCheckTyped(); },
+  spSaveW: function (el) {
+    var it = SPEAK_DATA.filter(function (x) { return x.id === el.dataset.id; })[0]; if (!it) return;
+    if (isSaved(it.es, it.vi)) { S.saved = S.saved.filter(function (s) { return !(s.es === it.es && s.vi === it.vi); }); save(); toast('Đã bỏ khỏi Mi Libreta.'); }
+    else saveWord({ es: it.es, vi: it.vi, pos: 'câu mẫu', src: 'sp:' + it.id });
+    render();
+  },
+  /* --- đọc báo --- */
+  nwCat: function (el) { V.cat = el.dataset.c; render(); },
+  nwLv: function (el) { V.lvf = el.dataset.v; render(); },
+  nwOpen: function (el) { stopAll(); V.id = el.dataset.id; V.pv = {}; V.allVi = false; V.pick = []; render(); window.scrollTo(0, 0); },
+  nwBack: function () { stopAll(); V.id = null; V.pick = []; V.pv = {}; render(); window.scrollTo(0, 0); },
+  nwAllVi: function () { V.allVi = !V.allVi; render(); },
+  nwVi: function (el) { var i = el.dataset.i; V.pv[i] = !V.pv[i]; render(); },
+  nwPlay: function (el) {
+    var a = nwFind(el.dataset.id); if (!a) return;
+    var items = [{ text: a.lead, o: { lang: 'es', rate: 1 } }].concat(a.paras.map(function (p) { return { text: p.es, o: { lang: 'es', rate: 1 } }; }));
+    speakList(items); touch();
+  },
+  nword: function (el) { nwPop(el.dataset.w, el.dataset.n); },
+  nwSaveTok: function (el) {
+    var a = nwFind(el.dataset.n), tok = el.dataset.w; if (!a) return;
+    var r = nwLook(tok, a); if (!r) { toast('Từ này chưa có nghĩa để lưu.'); return; }
+    if (isSaved(r.es, r.vi)) { toast('Từ này đã có trong sổ từ vựng.'); }
+    else saveWord({ es: r.es, vi: r.vi, pos: r.pos, art: r.art || '', ex: r.ex || null, src: 'nw:' + a.id });
+    nwPop(tok, a.id); render();
+  },
+  nwSaveW: function (el) {
+    var a = nwFind(el.dataset.id), w = a.vocab[+el.dataset.i];
+    if (isSaved(w.es, w.vi)) { S.saved = S.saved.filter(function (s) { return !(s.es === w.es && s.vi === w.vi); }); save(); toast('Đã bỏ khỏi sổ từ vựng.'); }
+    else saveWord({ es: w.es, vi: w.vi, pos: w.pos, art: w.art, ex: w.ex, src: 'nw:' + a.id });
+    render();
+  },
+  nwSaveAll: function (el) {
+    var a = nwFind(el.dataset.id), n = 0;
+    a.vocab.forEach(function (w) { if (saveWordQuiet({ es: w.es, vi: w.vi, pos: w.pos, art: w.art, ex: w.ex, src: 'nw:' + a.id })) n++; });
+    save(); touch(); toast(n ? 'Đã lưu ' + n + ' từ vào sổ từ vựng.' : 'Các từ này đã có trong sổ từ vựng.'); render();
+  },
+  nwPick: function (el) {
+    var a = nwFind(V.id), qi = +el.dataset.q, oi = +el.dataset.o;
+    if (!a || V.pick[qi] != null) return;
+    V.pick[qi] = oi;
+    var ok = oi === a.quiz[qi].a;
+    if (!S.stats.nwQuiz) S.stats.nwQuiz = { t: 0, s: 0 };
+    S.stats.nwQuiz.t++; if (ok) S.stats.nwQuiz.s++;
+    addXp(ok ? 10 : 2);
+    if (a.quiz.filter(function (q, i) { return V.pick[i] != null; }).length === a.quiz.length) {
+      var hs = nwHist(a.id);
+      hs.score = a.quiz.filter(function (q, i) { return V.pick[i] === q.a; }).length;
+      hs.total = a.quiz.length; hs.ts = Date.now();
+    }
+    save(); touch(); render();
+  },
+  nwQReset: function () { V.pick = []; render(); },
   /* --- phòng thực hành --- */
   lsub: function (el) { ipStop(); V.lsub = el.dataset.s; V.trId = null; V.ip = null; V.fl = null; render(); },
   trTopic: function (el) { V.trTopic = el.dataset.t; render(); },
@@ -54349,6 +59981,8 @@ document.addEventListener('input', function (e) {
   if (id === 'trIn') { V.trText = t.value; var h = S.hist.tr[V.trId] || (S.hist.tr[V.trId] = {}); h.text = t.value; h.ts = Date.now(); save(); }
   else if (id === 'dictIn' && V.pr) V.pr.val = t.value;
   else if (id === 'vqIn' && V.vq) V.vq.val = t.value;
+  else if (id === 'lsIn' && V.dict) V.dict.val = t.value;
+  else if (id === 'spIn') V.typed = t.value;
   else if (id === 'ipPad' && V.ip) V.ip.notes = t.value;
   else if (id === 'ipAns' && V.ip) V.ip.ans = t.value;
   else if (id === 'libQ') { V.libQ = t.value; $('#libRes').innerHTML = libResHtml(); }
