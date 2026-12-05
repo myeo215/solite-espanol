@@ -1,6 +1,6 @@
 /* Service worker của Solite Español.
    Mục tiêu: mở được khi không có mạng, và tự cập nhật khi bạn tải bản mới lên. */
-const VERSION = 'solite-v5';
+const VERSION = 'solite-v6';
 const CORE = ['./', './index.html', './manifest.webmanifest',
   './icon-192.png', './icon-512.png', './icon-maskable-512.png',
   './apple-touch-icon.png', './favicon-32.png'];

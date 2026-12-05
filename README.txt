@@ -7,6 +7,19 @@ vì mọi dịch vụ hosting đều tìm đúng tên đó làm trang chủ.
 Bản này có bảy mục: Lộ trình, Chia động từ, Kho diễn đạt, Luyện Nghe,
 Luyện Nói, Đọc Báo và Phòng thực hành.
 
+LUYỆN NGHE, KHO DIỄN ĐẠT VÀ TRANH LUẬN (bản mới)
+Luyện Nghe được thiết kế lại theo cấp A1–C1 với 34 bài (hội thoại, bản tin,
+phỏng vấn, thông báo, tin nhắn thoại, độc thoại). Mỗi bài mới đi qua bốn
+bước: chuẩn bị từ khóa, nghe lần 1 lấy ý chính, nghe lần 2 trả lời chi tiết
+và phần sau khi nghe (từ vựng, mẹo, câu hỏi tự nói). Tab Podcast gồm loạt
+"Café con acento" 6 tập do ứng dụng tự soạn, đọc bằng giọng máy; tab Podcast
+thật chỉ là thư mục liên kết tới 8 chương trình có thật, mở trên trang của họ.
+Kho diễn đạt nay có 338 mục; ô tìm kiếm nhận cả dạng chia của động từ, gõ
+không dấu và gõ nghĩa tiếng Việt. Luyện Nói có thêm chế độ Tranh luận (từ
+B1): chọn phe, 3 hiệp, máy dò luận điểm và từ nối. Mọi hội thoại, tập
+podcast và số liệu mẫu là nội dung tự soạn, không phải bản tin hay thống kê
+thật; máy chỉ đối chiếu từ khóa nên ngữ pháp và độ thuyết phục vẫn do bạn tự chấm.
+
 LUYỆN NÓI THEO CẤP A1–C1 (bản mới)
 Mục Luyện Nói không chỉ còn phần đọc theo để tập phát âm. Chọn cấp từ A1
 đến C1, rồi luyện diễn đạt ý của mình qua các dạng bài: nhập vai theo tình
