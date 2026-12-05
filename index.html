@@ -382,6 +382,16 @@ body.gated{overflow:hidden}
 .nwpbtn{display:flex;gap:.35rem;align-items:center;margin:.25rem 0 0}
 .nwvi{background:#FBF2E2;border-radius:10px;padding:.4rem .7rem;margin-top:.35rem!important;font-size:.97rem}
 .nwnote{border-top:1px dashed var(--line);padding-top:.5rem}
+/* ---- Tin hôm nay ---- */
+.nwfeed{display:flex;flex-direction:column;gap:.6rem;margin:.6rem 0}
+.nwitem{background:var(--paper);border:2px solid var(--line);border-radius:var(--r);padding:.7rem .9rem;box-shadow:var(--sh)}
+.nwi-top{display:flex;align-items:center;gap:.5rem;margin-bottom:.25rem}
+.nwi-t{font-size:1.1rem;line-height:1.35;margin:.1em 0 .25em}
+.nwi-s{font-size:.97rem;line-height:1.6;color:#5C4536;margin:.2em 0 .5em}
+.nwi-b{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+.nwi-b .btn{text-decoration:none;display:inline-block}
+.chipb small{font-weight:700;opacity:.65;font-size:.78rem}
+p.warn{display:block}
 @media(max-width:760px){
   .nlong{display:none}
   .nshort{display:inline}
@@ -393,6 +403,8 @@ body.gated{overflow:hidden}
   .nwlead{font-size:1.02rem}
   .lsbox{padding:.8rem .75rem}
   .btn.mic{min-width:100%}
+  .nwi-t{font-size:1.02rem}
+  .nwitem{padding:.65rem .7rem}
   .top-in{flex-wrap:wrap;gap:.4rem;padding:.4rem .7rem}
   .brand{font-size:1.1rem}.brand small{display:none}
   .tools{margin-left:auto}
@@ -59533,11 +59545,13 @@ function nwIndex(a) {
   a._ix = ix; return ix;
 }
 function nwLook(tok, a) {
-  var t = tok.toLowerCase(), ix = nwIndex(a);
-  var w = ix.one[t];
-  if (w) return { es: w.es, art: w.art, pos: w.pos, vi: w.vi, ex: w.ex, src: 'bài báo' };
-  w = ix.part[t];
-  if (w) return { es: w.es, art: w.art, pos: w.pos, vi: w.vi, ex: w.ex, src: 'bài báo', phrase: w.es };
+  var t = tok.toLowerCase();
+  if (a) {
+    var ix = nwIndex(a), w = ix.one[t];
+    if (w) return { es: w.es, art: w.art, pos: w.pos, vi: w.vi, ex: w.ex, src: 'bài báo' };
+    w = ix.part[t];
+    if (w) return { es: w.es, art: w.art, pos: w.pos, vi: w.vi, ex: w.ex, src: 'bài báo', phrase: w.es };
+  }
   var r = lookup(tok);
   if (r.vi) return { es: r.lemma || tok, art: r.art || '', pos: r.pos, vi: r.vi, ex: r.ex, note: r.note, src: 'từ điển chung' };
   return null;
@@ -59548,7 +59562,8 @@ function tokenizeNews(text, id) {
   });
 }
 function nwPop(tok, id) {
-  var a = nwFind(id), pop = $('#pop'); if (!a || !pop) return;
+  var a = id === NW_HOY ? null : nwFind(id), pop = $('#pop');
+  if (!pop || (!a && id !== NW_HOY)) return;
   var r = nwLook(tok, a), body;
   if (!r) {
     body = '<div class="pw"><b>' + esc(tok) + '</b></div><p class="muted">Từ này chưa có trong từ điển của app. Bạn thử tra dạng nguyên mẫu, hoặc tìm trong Mi Libreta.</p>' +
@@ -59572,8 +59587,16 @@ function nwPop(tok, id) {
 /* ---------- danh sách bài báo ---------- */
 function viewNews() {
   if (V.id) return nwOpen(nwFind(V.id));
+  var tab = V.tab || 'curso';
+  var h = '<h2>Đọc Báo</h2><nav class="tabs">' +
+    '<button class="tab' + (tab === 'curso' ? ' on' : '') + '" data-act="nwTab" data-t="curso">Bài học song ngữ</button>' +
+    '<button class="tab' + (tab === 'hoy' ? ' on' : '') + '" data-act="nwTab" data-t="hoy">Tin hôm nay</button></nav>';
+  return h + (tab === 'hoy' ? nwTodayView() : nwCourseView());
+}
+
+function nwCourseView() {
   var fc = V.cat || 'Tất cả', fl = V.lvf || 'Tất cả';
-  var h = '<h2>Đọc Báo</h2><p class="hint">Bấm vào bất kỳ từ nào trong bài để xem nghĩa và lưu vào sổ từ vựng cá nhân. Mỗi đoạn có nút bật/tắt bản dịch riêng, cuối bài có từ vựng trọng tâm và ba câu đọc hiểu.</p>';
+  var h = '<p class="hint">Bấm vào bất kỳ từ nào trong bài để xem nghĩa và lưu vào sổ từ vựng cá nhân. Mỗi đoạn có nút bật/tắt bản dịch riêng, cuối bài có từ vựng trọng tâm và ba câu đọc hiểu.</p>';
   h += '<p class="small muted">Toàn bộ bài trong mục này do Solite tự biên soạn theo văn phong báo chí để học tiếng. Đây không phải bản tin thật: tên người, tên tổ chức và số liệu đều là giả định.</p>';
   h += '<div class="chips">' + ['Tất cả'].concat(NW_CATS).map(function (c) { return '<button class="chipb' + (c === fc ? ' on' : '') + '" data-act="nwCat" data-c="' + esc(c) + '">' + esc(c) + '</button>'; }).join('') + '</div>';
   h += '<div class="chips">' + ['Tất cả'].concat(LEVELS).map(function (t) { return '<button class="chipb' + (t === fl ? ' on' : '') + '" data-act="nwLv" data-v="' + t + '">' + t + '</button>'; }).join('') + '</div>';
@@ -59642,6 +59665,111 @@ function nwOpen(a) {
       '<div class="row"><button class="btn ghost" data-act="nwQReset">Làm lại bài tập</button><button class="btn" data-act="nwBack">Đọc bài khác</button></div>';
   }
   return h + '</section>';
+}
+
+/* ===================== Tin hôm nay: lấy RSS qua Cloudflare Worker ===================== */
+/* Worker chỉ trả về tiêu đề, tóm tắt ngắn và đường dẫn về bài gốc. Phần thân bài nằm
+   ở trang của báo, không sao chép về đây. Địa chỉ Worker lưu chung cho cả máy,
+   không theo từng hồ sơ, nên đổi người dùng vẫn giữ nguyên. */
+var NW_HOY = '_hoy';
+var NWAPI = 'solite.es.news.api';
+
+function nwApi() { try { return localStorage.getItem(NWAPI) || ''; } catch (e) { return ''; } }
+function nwApiSet(u) { try { if (u) localStorage.setItem(NWAPI, u); else localStorage.removeItem(NWAPI); } catch (e) { } }
+
+function nwAgo(iso) {
+  if (!iso) return '';
+  var t = new Date(iso).getTime(); if (isNaN(t)) return '';
+  var m = Math.round((Date.now() - t) / 60000);
+  if (m < 1) return 'vừa xong';
+  if (m < 60) return m + ' phút trước';
+  if (m < 24 * 60) return Math.round(m / 60) + ' giờ trước';
+  var d = new Date(t), hh = ('0' + d.getHours()).slice(-2), mm = ('0' + d.getMinutes()).slice(-2);
+  if (m < 48 * 60) return 'hôm qua ' + hh + ':' + mm;
+  return d.getDate() + '/' + (d.getMonth() + 1) + ' ' + hh + ':' + mm;
+}
+function nwClock(ms) { var d = new Date(ms); return ('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2); }
+
+function nwFetch(force) {
+  var api = nwApi(); if (!api) return;
+  var F = VS.news;
+  if (F.feed && F.feed.loading) return;
+  F.feed = { loading: true };
+  if (R === 'news') render();
+  var url = api + (api.indexOf('?') >= 0 ? '&' : '?') + 'n=60';
+  var opts = force ? { cache: 'reload' } : {};
+  fetch(url, opts).then(function (r) {
+    if (!r.ok) throw new Error('máy chủ trả về mã ' + r.status);
+    return r.json();
+  }).then(function (d) {
+    if (!d || !Array.isArray(d.items)) throw new Error('dữ liệu trả về không đúng dạng');
+    VS.news.feed = { data: d, ts: Date.now() };
+    if (R === 'news') render();
+  }).catch(function (e) {
+    var msg = String((e && e.message) || e);
+    if (!navigator.onLine) msg = 'Máy bạn đang không có mạng.';
+    VS.news.feed = { err: msg };
+    if (R === 'news') render();
+  });
+}
+
+function nwSetupHtml() {
+  return '<section class="lsbox"><h3>Chưa nối nguồn tin</h3>' +
+    '<p>Mục này lấy tin trực tiếp từ RSS của báo Tây Ban Nha. Vì trình duyệt không cho trang tĩnh gọi thẳng sang báo, bạn cần một lớp trung gian nhỏ chạy trên Cloudflare. Hướng dẫn nằm trong file <b>HUONG-DAN-WORKER.txt</b> đi kèm, làm một lần khoảng mười phút và miễn phí.</p>' +
+    '<label class="lbl" for="nwApiIn">Địa chỉ Worker của bạn</label>' +
+    '<input id="nwApiIn" class="inp" type="url" inputmode="url" autocomplete="off" spellcheck="false" placeholder="https://solite-noticias.ten-cua-ban.workers.dev">' +
+    '<div class="row"><button class="btn warm" data-act="nwApiSave">Lưu và lấy tin</button></div>' +
+    '<p class="small dim">Địa chỉ này lưu trong trình duyệt của bạn, không gửi đi đâu cả. Mỗi máy nhập một lần.</p></section>';
+}
+
+function nwTodayView() {
+  var api = nwApi();
+  if (!api) return nwSetupHtml();
+  var F = VS.news.feed;
+  if (!F) { F = VS.news.feed = { loading: true }; setTimeout(function () { VS.news.feed = null; nwFetch(false); }, 0); }
+
+  var h = '<div class="toolbar"><button class="btn sm warm" data-act="nwReload">↻ Lấy tin mới</button>';
+  if (F.ts) h += '<span class="small dim">Cập nhật lúc ' + nwClock(F.ts) + '</span>';
+  h += '<button class="btn sm ghost" data-act="nwApiEdit">Đổi nguồn</button></div>';
+
+  if (F.loading) return h + '<section class="lsbox c"><p class="pulse">Đang lấy tin từ báo Tây Ban Nha…</p></section>';
+  if (F.err) {
+    return h + '<section class="lsbox"><div class="fb no"><b>Không lấy được tin.</b> ' + esc(F.err) + '</div>' +
+      '<p class="small">Bạn thử kiểm tra: máy có mạng không, địa chỉ Worker đã dán đúng chưa (phải mở được trên trình duyệt và ra chữ JSON), và Worker còn chạy không.</p>' +
+      '<div class="row"><button class="btn warm" data-act="nwReload">Thử lại</button><button class="btn ghost" data-act="nwApiEdit">Đổi địa chỉ Worker</button></div></section>';
+  }
+
+  var d = F.data, items = d.items || [];
+  var srcs = (d.sources || []).filter(function (x) { return x.n > 0; });
+  var dead = (d.sources || []).filter(function (x) { return !x.ok; });
+  var fs = V.src || 'Tất cả';
+  if (fs !== 'Tất cả' && !srcs.some(function (x) { return x.id === fs; })) fs = V.src = 'Tất cả';
+
+  h += '<p class="hint">Tin lấy thẳng từ RSS, đổi theo thời gian thực. Bấm vào từ trong tiêu đề hoặc tóm tắt để tra nghĩa và lưu vào sổ từ vựng. Bấm <b>Đọc bài gốc</b> để sang trang của báo.</p>';
+  if (srcs.length > 1) {
+    h += '<div class="chips">' + [{ id: 'Tất cả', name: 'Tất cả', n: items.length }].concat(srcs).map(function (x) {
+      return '<button class="chipb' + (x.id === fs ? ' on' : '') + '" data-act="nwSrc" data-s="' + esc(x.id) + '">' + esc(x.name) + ' <small>' + x.n + '</small></button>';
+    }).join('') + '</div>';
+  }
+  if (dead.length) h += '<p class="small warn">Hiện không đọc được: ' + dead.map(function (x) { return esc(x.name) + (x.err ? ' (' + esc(x.err) + ')' : ''); }).join(' · ') + '. Các nguồn còn lại vẫn chạy bình thường.</p>';
+
+  var list = fs === 'Tất cả' ? items : items.filter(function (x) { return x.src === fs; });
+  if (!list.length) return h + '<section class="lsbox c"><p class="muted">Không có tin nào lúc này. Bạn thử bấm «Lấy tin mới».</p></section>';
+
+  h += '<div class="nwfeed">';
+  list.forEach(function (it) {
+    h += '<article class="nwitem">' +
+      '<div class="nwi-top"><span class="chip dir">' + esc(it.srcName || it.src) + '</span>' +
+      (it.d ? '<span class="small dim">' + esc(nwAgo(it.d)) + '</span>' : '') + '</div>' +
+      '<h3 class="nwi-t">' + tokenizeNews(it.t, NW_HOY) + '</h3>' +
+      (it.s ? '<p class="nwi-s">' + tokenizeNews(it.s, NW_HOY) + '</p>' : '') +
+      '<div class="nwi-b">' + spk(it.t, 'es', 1, 'sm', '🔊 Nghe tiêu đề') +
+      '<a class="btn sm ghost" href="' + esc(it.u) + '" target="_blank" rel="noopener noreferrer">Đọc bài gốc ↗</a></div>' +
+      '</article>';
+  });
+  h += '</div>';
+  h += '<p class="small muted nwnote">Phần này chỉ hiển thị tiêu đề, tóm tắt ngắn và đường dẫn do chính các báo phát qua RSS. Bản quyền nội dung thuộc về từng tờ báo; bài đầy đủ đọc trên trang của họ. Bản dịch từng đoạn, từ vựng trọng tâm và bài tập đọc hiểu chỉ có ở tab «Bài học song ngữ».</p>';
+  return h;
 }
 
 /* ---- main.js ---- */
@@ -59891,11 +60019,35 @@ var ACT = {
   },
   nword: function (el) { nwPop(el.dataset.w, el.dataset.n); },
   nwSaveTok: function (el) {
-    var a = nwFind(el.dataset.n), tok = el.dataset.w; if (!a) return;
+    var id = el.dataset.n, tok = el.dataset.w;
+    var a = id === NW_HOY ? null : nwFind(id);
+    if (!a && id !== NW_HOY) return;
     var r = nwLook(tok, a); if (!r) { toast('Từ này chưa có nghĩa để lưu.'); return; }
     if (isSaved(r.es, r.vi)) { toast('Từ này đã có trong sổ từ vựng.'); }
-    else saveWord({ es: r.es, vi: r.vi, pos: r.pos, art: r.art || '', ex: r.ex || null, src: 'nw:' + a.id });
-    nwPop(tok, a.id); render();
+    else saveWord({ es: r.es, vi: r.vi, pos: r.pos, art: r.art || '', ex: r.ex || null, src: a ? 'nw:' + a.id : 'nw:hoy' });
+    nwPop(tok, id); render();
+  },
+  /* --- Tin hôm nay --- */
+  nwTab: function (el) { stopAll(); V.tab = el.dataset.t; V.id = null; render(); window.scrollTo(0, 0); },
+  nwSrc: function (el) { V.src = el.dataset.s; render(); },
+  nwReload: function () { nwFetch(true); },
+  nwApiEdit: function () {
+    var cur = nwApi();
+    $('#pop').innerHTML = '<div class="popcard"><h3>Nguồn tin</h3>' +
+      '<p class="small">Địa chỉ Cloudflare Worker lấy RSS. Để trống rồi lưu là ngắt kết nối.</p>' +
+      '<input id="nwApiIn" class="inp" type="url" inputmode="url" autocomplete="off" spellcheck="false" value="' + esc(cur) + '" placeholder="https://solite-noticias.ten-cua-ban.workers.dev">' +
+      '<div class="pbtn"><button class="btn sm warm" data-act="nwApiSave">Lưu</button><button class="btn sm ghost" data-act="closePop">Đóng</button></div></div>';
+    $('#pop').hidden = false;
+  },
+  nwApiSave: function () {
+    var i = $('#nwApiIn'); if (!i) return;
+    var v = String(i.value || '').trim().replace(/\/+$/, '');
+    /* https cho bản chạy thật; cho phép http ở localhost để dùng với «wrangler dev» */
+    var okUrl = /^https:\/\/[^\s]+$/i.test(v) || /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?(\/[^\s]*)?$/i.test(v);
+    if (v && !okUrl) { toast('Địa chỉ phải bắt đầu bằng https:// và không có khoảng trắng.'); i.focus(); return; }
+    nwApiSet(v); $('#pop').hidden = true; VS.news.feed = null; V.src = 'Tất cả';
+    if (v) { toast('Đã lưu nguồn tin. Đang lấy tin…'); nwFetch(true); }
+    else { toast('Đã ngắt nguồn tin.'); render(); }
   },
   nwSaveW: function (el) {
     var a = nwFind(el.dataset.id), w = a.vocab[+el.dataset.i];
@@ -59994,6 +60146,7 @@ document.addEventListener('keydown', function (e) {
   if (e.key === 'Enter' && document.activeElement && document.activeElement.id === 'uName') { e.preventDefault(); ACT.uNew(); return; }
   if (e.key === 'Enter' && document.activeElement && document.activeElement.id === 'uRen') { e.preventDefault(); ACT.uRename(); return; }
   if (e.key === 'Enter' && document.activeElement && document.activeElement.id === 'vqIn' && V.vq && !V.vq.fb) { ACT.vqCheck(); return; }
+  if (e.key === 'Enter' && document.activeElement && document.activeElement.id === 'nwApiIn') { e.preventDefault(); ACT.nwApiSave(); return; }
   if (!UDB.cur) return;
   if (/INPUT|TEXTAREA/.test(tag) || !V.fl) return;
   if (e.key === ' ' || (e.key === 'Enter' && document.activeElement && document.activeElement.classList.contains('card3d'))) { var c = $('.card3d'); if (c) { e.preventDefault(); ACT.flip(c); } }

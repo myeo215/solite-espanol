@@ -7,6 +7,13 @@ vì mọi dịch vụ hosting đều tìm đúng tên đó làm trang chủ.
 Bản này có bảy mục: Lộ trình, Chia động từ, Kho diễn đạt, Luyện Nghe,
 Luyện Nói, Đọc Báo và Phòng thực hành.
 
+Mục Đọc Báo có thêm tab "Tin hôm nay" lấy tin thật từ báo Tây Ban Nha.
+Tab đó cần một Cloudflare Worker nhỏ, hướng dẫn nằm ở hai file gửi riêng
+là worker.js và HUONG-DAN-WORKER.txt. KHÔNG upload hai file đó lên GitHub
+Pages: chúng chạy trên Cloudflare, không thuộc về trang web này. Nếu bạn
+bỏ qua phần đó thì web vẫn chạy đủ, chỉ riêng tab Tin hôm nay hiện lời
+nhắc cài đặt.
+
 Gồm có:
   index.html                 trang web, chứa toàn bộ ứng dụng và dữ liệu
   manifest.webmanifest       thông tin để cài lên màn hình chính điện thoại
@@ -64,8 +71,9 @@ Chỉ cần tải lại file index.html mới lên (Netlify thì thả lại th�
 GitHub thì upload đè). Service worker được đặt ở chế độ ưu tiên mạng cho
 trang chính, nên người dùng sẽ nhận bản mới ngay lần mở kế tiếp.
 
-Nếu bạn sửa cả sw.js, hãy tăng số ở dòng  const VERSION = 'solite-v2';
-lên  'solite-v3'  để các máy cũ dọn sạch bộ nhớ đệm cũ.
+Nếu bạn tự sửa sw.js, hãy tăng số ở dòng  const VERSION = 'solite-vN';
+lên một số lớn hơn, để các máy cũ dọn sạch bộ nhớ đệm cũ. Mỗi lần mình gửi
+bản mới thì mình đã tăng sẵn, bạn không phải làm gì.
 
 Nếu mở link mà vẫn thấy bản cũ: trên máy tính bấm Ctrl+Shift+R, trên
 điện thoại đóng hẳn tab rồi mở lại.
