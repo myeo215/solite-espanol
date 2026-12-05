@@ -1,0 +1,19 @@
+{
+  "name": "Solite Español · Học tiếng Tây Ban Nha A1–C1",
+  "short_name": "Solite",
+  "description": "Lộ trình A1–C1, chia động từ, kho diễn đạt và phòng luyện biên – phiên dịch Tây Ban Nha – Việt.",
+  "lang": "vi",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FFF7E8",
+  "theme_color": "#C65D3B",
+  "categories": ["education", "books"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
